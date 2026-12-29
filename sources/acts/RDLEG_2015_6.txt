@@ -1,0 +1,241 @@
+# BOE-A-2015-11722 | Real Decreto Legislativo 6/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley sobre Tráfico, Circulación de Vehículos a Motor y Seguridad Vial.
+# as in force on 2026-12-29; last update of the source: 20261222
+
+## 11 | Artículo 11. Obligaciones del titular del vehículo y del conductor habitual. | from 2016-01-31
+1. El titular de un vehículo tiene las siguientes obligaciones:
+a) Facilitar a la Administración la identificación del conductor del vehículo en el momento de cometerse una infracción. Los datos facilitados deben incluir el número del permiso o licencia de conducción que permita la identificación en el Registro de Conductores e Infractores del organismo autónomo Jefatura Central de Tráfico.
+Si el conductor no figura inscrito en el aludido Registro de Conductores e Infractores, el titular deberá disponer de copia de la autorización administrativa que le habilite a conducir en España y facilitarla a la Administración cuando le sea requerida. Si el titular fuese una empresa de alquiler de vehículos sin conductor, la copia de la autorización administrativa podrá sustituirse por la copia del contrato de arrendamiento.
+b) Impedir que el vehículo sea conducido por quien nunca haya obtenido el permiso o la licencia de conducción correspondiente.
+2. El titular del vehículo puede comunicar al Registro de Vehículos del organismo autónomo Jefatura Central de Tráfico la identidad del conductor habitual del mismo. En este supuesto, el titular queda exonerado de las obligaciones anteriores, que se trasladan al conductor habitual.
+3. Las obligaciones establecidas en el apartado 1 y la comunicación descrita en el apartado anterior corresponden al arrendatario a largo plazo del vehículo, en el supuesto de que haya constancia de éste en el Registro de Vehículos del organismo autónomo Jefatura Central de Tráfico.
+4. El titular del vehículo en régimen de arrendamiento a largo plazo debe comunicar al Registro de Vehículos del organismo autónomo Jefatura Central de Tráfico la identidad del arrendatario.
+
+## 13 | Artículo 13. Normas generales de conducción. | from 2022-03-21
+1. El conductor debe estar en todo momento en condiciones de controlar su vehículo. Al aproximarse a otros usuarios de la vía, debe adoptar las precauciones necesarias para su seguridad, especialmente cuando se trate de niños, ancianos, personas ciegas o en general personas con discapacidad o con problemas de movilidad.
+2. El conductor de un vehículo está obligado a mantener su propia libertad de movimientos, el campo necesario de visión y la atención permanente a la conducción, que garanticen su propia seguridad, la del resto de ocupantes del vehículo y la de los demás usuarios de la vía. A estos efectos, deberá cuidar especialmente de mantener la posición adecuada y que la mantengan el resto de los pasajeros, y la adecuada colocación de los objetos o animales transportados para que no haya interferencias entre el conductor y cualquiera de ellos.
+3. Queda prohibido conducir utilizando cualquier tipo de casco de audio o auricular conectado a aparatos receptores o reproductores de sonido u otros dispositivos que disminuyan la atención permanente a la conducción, excepto durante la realización de las pruebas de aptitud en circuito abierto para la obtención del permiso de conducción en los términos que reglamentariamente se determine.
+Se prohíbe la utilización durante la conducción de dispositivos de telefonía móvil, navegadores o cualquier otro medio o sistema de comunicación, excepto cuando el desarrollo de la comunicación tenga lugar sin emplear las manos ni usar cascos, auriculares o instrumentos similares.
+No se considerará dentro de la prohibición la utilización de dispositivos inalámbricos certificados u homologados para la utilización en el casco de protección de los conductores de motocicletas y ciclomotores, con fines de comunicación o navegación, siempre que no afecten a la seguridad en la conducción.
+Quedan exentos de dicha prohibición los agentes de la autoridad en el ejercicio de las funciones que tengan encomendadas, así como los vehículos de las Fuerzas Armadas cuando circulen en convoy.
+Reglamentariamente se podrán establecer otras excepciones a las prohibiciones previstas en los párrafos anteriores, así como los dispositivos que se considera que disminuyen la atención a la conducción, conforme se produzcan los avances de la tecnología.
+4. El conductor y los ocupantes de los vehículos están obligados a utilizar el cinturón de seguridad, cascos y demás elementos de protección y dispositivos de seguridad en las condiciones y con las excepciones que, en su caso, se determine reglamentariamente. Los conductores profesionales, cuando presten servicio público a terceros, no se considerarán responsables del incumplimiento de esta norma por parte de los ocupantes del vehículo.
+Por razones de seguridad vial, se podrá prohibir la ocupación de los asientos delanteros o traseros del vehículo por los menores en función de su edad o talla, en los términos que se determine reglamentariamente.
+5. Queda prohibido circular con menores de doce años como pasajeros de ciclomotores o motocicletas, con o sin sidecar, por cualquier clase de vía. Excepcionalmente, se permite esta circulación a partir de los siete años, siempre que los conductores sean el padre, la madre, el tutor o una persona mayor de edad autorizada por ellos, utilicen casco homologado y se cumplan las condiciones específicas de seguridad establecidas reglamentariamente.
+6. Se prohíbe instalar o llevar en los vehículos inhibidores de radares o cinemómetros o cualesquiera otros instrumentos encaminados a eludir o a interferir en el correcto funcionamiento de los sistemas de vigilancia del tráfico, así como emitir o hacer señales con dicha finalidad. Asimismo se prohíbe llevar en el vehículo mecanismos de detección de radares o cinemómetros.
+Quedan excluidos de esta prohibición los mecanismos de aviso que informan de la posición de los sistemas de vigilancia del tráfico.
+
+## 14 | Artículo 14. Bebidas alcohólicas y drogas. | from 2022-03-21
+1. No puede circular por las vías objeto de esta Ley el conductor de cualquier vehículo con tasas de alcohol superiores a las que reglamentariamente se determine. En ningún caso el conductor menor de edad podrá circular por las vías con una tasa de alcohol en sangre superior a 0 gramos por litro o de alcohol en aire espirado superior a 0 miligramos por litro.
+Tampoco puede hacerlo el conductor de cualquier vehículo con presencia de drogas en el organismo, de las que se excluyen aquellas sustancias que se utilicen bajo prescripción facultativa y con una finalidad terapéutica, siempre que se esté en condiciones de utilizar el vehículo conforme a la obligación de diligencia, precaución y no distracción establecida en el artículo 10.
+2. El conductor de un vehículo está obligado a someterse a las pruebas para la detección de alcohol o de la presencia de drogas en el organismo, que se practicarán por los agentes de la autoridad encargados de la vigilancia del tráfico en el ejercicio de las funciones que tienen encomendadas. Igualmente quedan obligados los demás usuarios de la vía cuando se hallen implicados en un accidente de tráfico o hayan cometido una infracción conforme a lo tipificado en esta ley.
+3. Las pruebas para la detección de alcohol consistirán en la verificación del aire espirado mediante dispositivos autorizados, y para la detección de la presencia de drogas en el organismo, en una prueba salival mediante un dispositivo autorizado y en un posterior análisis de una muestra salival en cantidad suficiente.
+No obstante, cuando existan razones justificadas que impidan realizar estas pruebas, se podrá ordenar el reconocimiento médico del sujeto o la realización de los análisis clínicos que los facultativos del centro sanitario al que sea trasladado estimen más adecuados.
+4. El procedimiento, las condiciones y los términos en que se realizarán las pruebas para la detección de alcohol o de drogas se determinarán reglamentariamente.
+5. A efectos de contraste, a petición del interesado, se podrán repetir las pruebas para la detección de alcohol o de drogas, que consistirán preferentemente en análisis de sangre, salvo causas excepcionales debidamente justificadas. Cuando la prueba de contraste arroje un resultado positivo será abonada por el interesado.
+El personal sanitario está obligado, en todo caso, a dar cuenta del resultado de estas pruebas al Jefe de Tráfico de la provincia donde se haya cometido el hecho o, cuando proceda, a los órganos competentes para sancionar de las comunidades autónomas que hayan recibido el traspaso de funciones y servicios en materia de tráfico y circulación de vehículos a motor, o a las autoridades municipales competentes.
+
+## 21 | Artículo 21. Límites de velocidad. | from 2022-03-21
+1. El conductor está obligado a respetar los límites de velocidad establecidos y a tener en cuenta, además, sus propias condiciones físicas y psíquicas, las características y el estado de la vía, del vehículo y de su carga, las condiciones meteorológicas, ambientales y de circulación y, en general, cuantas circunstancias concurran en cada momento, a fin de adecuar la velocidad de su vehículo a las mismas, de manera que siempre pueda detenerlo dentro de los límites de su campo de visión y ante cualquier obstáculo que pueda presentarse.
+2. Las velocidades máximas y mínimas autorizadas para la circulación de vehículos serán las fijadas de acuerdo con las condiciones que reglamentariamente se determinen, con carácter general, para los conductores, los vehículos y las vías objeto de esta ley, en función de sus propias características. Los lugares con prohibiciones u obligaciones específicas de velocidad serán señalizados, con carácter permanente o temporal. En defecto de señalización específica se cumplirá la genérica establecida para cada vía.
+3. Se establecerá también reglamentariamente un límite máximo, con carácter general, para la velocidad autorizada en las vías urbanas y en travesías. Este límite podrá ser rebajado en las travesías especialmente peligrosas, por acuerdo de la autoridad municipal con el titular de la vía, y en las vías urbanas, por decisión del órgano competente de la corporación municipal.
+4. ⟦(Suprimido)⟧
+5. Se podrá circular por debajo de los límites mínimos de velocidad en los casos los ciclos, vehículos de tracción animal, transportes y vehículos especiales, o cuando las circunstancias de tráfico impidan el mantenimiento de una velocidad superior a la mínima sin riesgo para la circulación, así como en los supuestos de protección o acompañamiento a otros vehículos, en los términos que reglamentariamente se determine.
+6. El titular de la vía deberá comunicar a las autoridades competentes en materia de gestión del tráfico, con una antelación mínima de un mes, los cambios que realice en las limitaciones de velocidad.
+
+## 47 | Artículo 47. Cinturón, casco y restantes elementos de seguridad. | from 2022-03-21
+El conductor y ocupantes de vehículos a motor y ciclomotores están obligados a utilizar el cinturón de seguridad, el casco y demás elementos de protección en los términos que reglamentariamente se determine.
+El conductor de un vehículo de movilidad personal estará obligado a utilizar casco de protección en los términos que reglamentariamente se determine.
+El conductor y, en su caso, los ocupantes de bicicletas y ciclos en general estarán obligados a utilizar el casco de protección en las vías urbanas, interurbanas y travesías, en los términos que reglamentariamente se determine siendo obligatorio su uso por los menores de dieciséis años, y también por quienes circulen por vías interurbanas.
+Reglamentariamente se fijarán las excepciones a lo previsto en este apartado.
+
+## 63 | Artículo 63. Asignación de puntos. | from 2022-03-21
+1. Al titular de un permiso o licencia de conducción se le asignará un crédito inicial de doce puntos.
+2. Excepcionalmente se asignará un crédito inicial de ocho puntos en los siguientes casos:
+a) Titular de un permiso o licencia de conducción con una antigüedad no superior a tres años, salvo que ya fuera titular de otro permiso de conducción con aquella antigüedad.
+b) Titular de un permiso o licencia de conducción que, tras perder su asignación total de puntos, ha obtenido nuevamente el permiso o la licencia de conducción.
+3. El crédito de puntos es único para todas las autorizaciones administrativas de las que sea titular el conductor.
+4. Quienes mantengan la totalidad de los puntos al no haber sido sancionados en firme en vía administrativa por la comisión de infracciones, recibirán como bonificación dos puntos durante los tres primeros años y un punto por los tres siguientes, pudiendo llegar a acumular hasta un máximo de quince puntos en lugar de los doce iniciales.
+5. La superación de cursos de conducción segura y eficiente a los que se hace referencia en el anexo VIII, siempre que se cumplan los requisitos establecidos y se tenga saldo positivo, compensará con dos puntos adicionales hasta un máximo de quince puntos y con una frecuencia máxima de un curso de cada tipo cada dos años.
+
+## 64 | Artículo 64. Pérdida de puntos. | from 2022-03-21
+1. El número de puntos inicialmente asignado al titular de un permiso o licencia de conducción se verá reducido por cada sanción firme en vía administrativa que se le imponga por la comisión de infracciones graves o muy graves que lleven aparejada la pérdida de puntos, de acuerdo con el baremo establecido en los anexos II y IV.
+2. Cuando la Administración notifique la resolución por la que se sancione una infracción que lleve aparejada la pérdida de puntos, indicará expresamente cuál es el número de puntos que se restan y la forma expresa de conocer su saldo de puntos.
+3. La pérdida parcial o total, así como la recuperación de los puntos asignados, afectará al permiso o licencia de conducción cualquiera que sea su clase.
+4. Los conductores no perderán más de ocho puntos por acumulación de infracciones en un solo día, salvo que concurra alguna de las infracciones muy graves a que se refieren los párrafos a), c), d), e), f), g), h) e i) del artículo 77, en cuyo caso perderán el número total de puntos que correspondan.
+5. Cuando un conductor sea sancionado en firme en vía administrativa por la comisión de alguna de las infracciones graves o muy graves que se relacionan en los anexos II y IV, los puntos que corresponda descontar del crédito que posea en su permiso de conducción quedarán descontados de forma automática en el momento en que se proceda a la anotación de la citada infracción en el registro de conductores e infractores del Organismo Autónomo Jefatura Central de Tráfico quedando constancia en dicho registro del crédito total de puntos de que disponga el titular de la autorización. Transcurrido un año desde la firmeza de la sanción sin que la infracción de la que trae causa haya sido anotada, no procederá la detracción de puntos.
+6. La antigüedad permanece en los posteriores permisos o licencias de conducción obtenidos a consecuencia de la total extinción de los puntos inicialmente asignados a cada titular.
+
+## 65 | Artículo 65. Recuperación de puntos. | from 2022-03-21
+1. Transcurridos dos años sin haber sido sancionados en firme en vía administrativa por la comisión de infracciones que lleven aparejada la pérdida de puntos, el titular de un permiso o licencia de conducción afectado por la pérdida parcial de puntos recuperará la totalidad del crédito inicial de doce puntos.
+2. Los titulares de un permiso o licencia de conducción a los que se hace referencia en los párrafos a) y b) del apartado 2 del artículo 63, transcurrido el plazo de dos años sin haber sido sancionados en firme en vía administrativa por la comisión de infracciones que impliquen la pérdida de puntos, pasarán a disponer de un total de doce puntos.
+3. La pérdida de puntos únicamente se producirá cuando el hecho del que se deriva la detracción de puntos se produzca con ocasión de la conducción de un vehículo para el que se exija permiso o licencia de conducción.
+4. El titular de un permiso o licencia de conducción que haya perdido una parte del crédito inicial de puntos asignado, podrá optar a su recuperación parcial, hasta un máximo de seis puntos, por una sola vez cada dos años, realizando y superando con aprovechamiento un curso de sensibilización y reeducación vial, con la excepción de los conductores profesionales que podrán realizar el citado curso con frecuencia anual.
+En todo caso, la duración de los citados cursos será como máximo de quince horas.
+
+## 71 | Artículo 71. Pérdida de vigencia por pérdida del crédito de puntos y obtención de un nuevo permiso o licencia de conducción. | from 2016-01-31
+1. El organismo autónomo Jefatura Central de Tráfico declarará la pérdida de vigencia del permiso o licencia de conducción cuando su titular haya perdido la totalidad de los puntos asignados, como consecuencia de la aplicación del baremo recogido en los anexos II y IV. Una vez constatada la pérdida total de los puntos que tuviera asignados, la Administración, en el plazo de quince días, notificará al interesado el acuerdo por el que se declara la pérdida de vigencia de su permiso o licencia de conducción.
+En este caso, su titular no podrá obtener un nuevo permiso o una nueva licencia de conducción hasta transcurridos seis meses desde la notificación del acuerdo. Este plazo se reducirá a tres meses en el caso de conductores profesionales.
+Si durante los tres años siguientes a la obtención del nuevo permiso o licencia de conducción fuera acordada su pérdida de vigencia por haber perdido nuevamente la totalidad de los puntos asignados, no se podrá obtener un nuevo permiso o licencia de conducción hasta transcurridos doce meses desde la notificación del acuerdo. Este plazo se reducirá a seis meses en el caso de conductores profesionales.
+2. El titular de un permiso o licencia de conducción cuya pérdida de vigencia haya sido declarada como consecuencia de la pérdida total de los puntos asignados podrá obtener nuevamente un permiso o licencia de conducción de la misma clase de la que era titular, transcurridos los plazos señalados en el apartado anterior, previa realización y superación con aprovechamiento de un curso de sensibilización y reeducación vial y posterior superación de las pruebas que reglamentariamente se determinen.
+3. Los cursos de sensibilización y reeducación vial tendrán la duración, el contenido y los requisitos que se determinen por el Ministro del Interior.
+La duración de los cursos de sensibilización y reeducación vial será como máximo de 30 horas, cuando se pretenda obtener un nuevo permiso o licencia de conducción.
+
+## 75 | Artículo 75. Infracciones leves. | from 2021-12-22
+Son infracciones leves las conductas tipificadas en esta ley referidas a:
+a) Circular en una bicicleta sin hacer uso del alumbrado reglamentario.
+b) No hacer uso de los elementos y prendas reflectantes por parte de los usuarios de bicicletas.
+b) bis. El impago de peaje, tasa o precio público, cuando estos fueran exigibles.
+b) ter. Incumplir la obligación de los conductores de estar en todo momento en condiciones de controlar su vehículo.
+c) Incumplir las normas contenidas en esta Ley que no se califiquen expresamente como infracciones graves o muy graves en los artículos siguientes, especialmente en el caso de los conductores de bicicletas siempre que no comprometan la seguridad de los usuarios de la vía.
+
+## 76 | Artículo 76. Infracciones graves. | from 2023-06-30
+Son infracciones graves, cuando no sean constitutivas de delito, las conductas tipificadas en esta ley referidas a:
+a) No respetar los límites de velocidad reglamentariamente establecidos o circular en un tramo a una velocidad media superior a la reglamentariamente establecida, de acuerdo con lo recogido en el anexo IV.
+b) Realizar obras en la vía sin comunicarlas con anterioridad a su inicio a la autoridad responsable de la regulación, ordenación y gestión del tráfico, así como no seguir las instrucciones de dicha autoridad referentes a las obras
+c) Incumplir las disposiciones de esta ley en materia de preferencia de paso, adelantamientos, cambios de dirección o sentido y marcha atrás, sentido de la circulación, utilización de carriles y arcenes y, en general, toda vulneración de las ordenaciones especiales de tráfico por razones de seguridad o fluidez de la circulación.
+d) Parar o estacionar en el carril bus, en carriles o vías ciclistas, en curvas, cambios de rasante, zonas de estacionamiento para uso exclusivo de personas con discapacidad, túneles, pasos inferiores, intersecciones o en cualquier otro lugar peligroso o en el que se obstaculice gravemente la circulación o constituya un riesgo, especialmente para los peatones.
+e) Circular sin hacer uso del alumbrado reglamentario.
+f) Conducir utilizando cualquier tipo de casco de audio o auricular conectado a aparatos receptores o reproductores de sonido u otros dispositivos que disminuyan la atención permanente a la conducción.
+g) Utilizar, sujetándolo con la mano, o manteniéndolo ajustado entre el casco y la cabeza del usuario, dispositivos de telefonía móvil mientras se conduce, conducir utilizando manualmente dispositivos de telefonía móvil en condiciones distintas a las anteriores, conducir utilizando manualmente navegadores o cualquier otro medio o sistema de comunicación, así como llevar en los vehículos mecanismos de detección de radares o cinemómetros.
+h) No hacer uso, o no hacerlo de forma adecuada, del cinturón de seguridad, sistemas de retención infantil, casco y demás elementos de protección obligatorios.»
+i) Circular con menores de doce años como pasajeros de ciclomotores o motocicletas, o con menores en los asientos delanteros o traseros, cuando no esté permitido.
+j) No respetar las señales o las órdenes de la autoridad encargada de la regulación, ordenación, gestión, vigilancia y disciplina del tráfico, o de sus agentes.
+k) No respetar la luz roja de un semáforo.
+l) No respetar la señal de stop o la señal de ceda el paso.
+ll) Conducir un vehículo siendo titular de una autorización que carece de validez por no haber cumplido los requisitos administrativos exigidos reglamentariamente en España.
+m) Conducción negligente.
+n) Arrojar a la vía o en sus inmediaciones objetos que puedan obstaculizar la libre circulación.
+ñ) No mantener la distancia de seguridad con el vehículo precedente.
+o) Circular con un vehículo que incumpla las condiciones técnicas reglamentariamente establecidas, salvo que sea calificada como muy grave, así como las infracciones relativas a las normas que regulan la inspección técnica de vehículos.
+p) Incumplir la obligación de todo conductor de verificar que las placas de matrícula del vehículo no presentan obstáculos que impidan o dificulten su lectura e identificación.
+q) No facilitar al agente de la autoridad encargado de la vigilancia del tráfico en el ejercicio de las funciones que tenga encomendadas su identidad, ni los datos del vehículo solicitados por los afectados en un accidente de circulación, estando implicado en el mismo.
+r) Conducir vehículos con la carga mal acondicionada o con peligro de caída.
+s) Conducir un vehículo teniendo el permiso de conducción suspendido como medida cautelar o teniendo prohibido su uso.
+t) Circular con un vehículo cuyo permiso de circulación está suspendido.
+u) La ocupación excesiva del vehículo que suponga aumentar en un 50 por ciento el número de plazas autorizadas, excluida la del conductor.
+v) Incumplir la obligación de impedir que el vehículo sea conducido por quien nunca haya obtenido el permiso o la licencia de conducción correspondiente.
+w) Incumplir las normas sobre el régimen de autorización y funcionamiento de los centros de enseñanza y formación, de los centros de sensibilización y reeducación vial, y de los centros de reconocimiento de conductores acreditados por el Ministerio del Interior o por los órganos competentes de las comunidades autónomas, salvo que puedan calificarse como infracciones muy graves.
+x) Circular por autopistas, autovías, vías interurbanas, travesías o túneles urbanos con vehículos que lo tienen prohibido.
+y) No instalar los dispositivos de alerta al conductor en los garajes o aparcamientos en los términos legal y reglamentariamente previstos.
+z) Circular en posición paralela con vehículos que lo tienen prohibido.
+z1) Incumplir la normativa sobre los cursos de conducción segura y eficiente cuya realización conlleve la recuperación o bonificación de puntos, salvo que puedan calificarse como muy graves.
+z2) Incumplir las normas de actuación por los operadores cuya actividad esté vinculada con el ejercicio de las competencias del organismo autónomo Jefatura Central de Tráfico, salvo que puedan calificarse como muy graves.
+z3) No respetar las restricciones de circulación derivadas de la aplicación de los protocolos ante episodios de contaminación y de las zonas de bajas emisiones.
+
+## 77 | Artículo 77. Infracciones muy graves. | from 2023-06-30
+Son infracciones muy graves, cuando no sean constitutivas de delito, las conductas tipificadas en esta ley referidas a:
+a) No respetar los límites de velocidad reglamentariamente establecidos o circular en un tramo a una velocidad media superior a la reglamentariamente establecida, de acuerdo con lo recogido en el anexo IV.
+b) Circular con un vehículo cuya carga ha caído a la vía, por su mal acondicionamiento, creando grave peligro para el resto de los usuarios.
+c) Conducir con tasas de alcohol superiores a las que reglamentariamente se establezcan, o con presencia en el organismo de drogas.
+d) Incumplir la obligación de todos los conductores de vehículos, y de los demás usuarios de la vía cuando se hallen implicados en algún accidente de tráfico o hayan cometido una infracción, de someterse a las pruebas que se establezcan para la detección de alcohol o de la presencia de drogas en el organismo.
+e) Conducción temeraria.
+f) Circular en sentido contrario al establecido.
+g) Participar en competiciones y carreras de vehículos no autorizadas.
+h) Conducir vehículos que tengan instalados inhibidores de radares o cinemómetros o cualesquiera otros mecanismos encaminados a interferir en el correcto funcionamiento de los sistemas de vigilancia del tráfico.
+i) Aumentar en más del 50 por ciento los tiempos de conducción o minorar en más del 50 por ciento los tiempos de descanso establecidos en la legislación sobre transporte terrestre.
+j) Incumplir el titular o el arrendatario del vehículo con el que se haya cometido la infracción la obligación de identificar verazmente al conductor responsable de dicha infracción, cuando sean debidamente requeridos para ello en el plazo establecido. En el supuesto de las empresas de alquiler de vehículos sin conductor la obligación de identificar se ajustará a las previsiones al respecto del artículo 11.
+k) Conducir un vehículo careciendo del permiso o licencia de conducción correspondiente.
+l) Circular con un vehículo que carezca de la autorización administrativa correspondiente, con una autorización que no sea válida por no cumplir los requisitos exigidos reglamentariamente, o incumpliendo las condiciones de la autorización administrativa que habilita su circulación.
+ll) Circular con un vehículo que incumpla las condiciones técnicas que afecten gravemente a la seguridad vial.
+m) Participar o colaborar en la colocación o puesta en funcionamiento de elementos que alteren el normal funcionamiento del uso del tacógrafo o del limitador de velocidad.
+n) Realizar en la vía obras sin la autorización correspondiente, así como la retirada, ocultación, alteración o deterioro de la señalización permanente u ocasional.
+ñ) No instalar la señalización de obras o hacerlo incumpliendo la normativa vigente, poniendo en grave riesgo la seguridad vial.
+o) Incumplir las normas que regulan las actividades industriales que afectan de manera directa a la seguridad vial.
+p) Instalar inhibidores de radares o cinemómetros en los vehículos o cualesquiera otros mecanismos encaminados a interferir en el correcto funcionamiento de los sistemas de vigilancia del tráfico.
+q) Incumplir las normas sobre el régimen de autorización y funcionamiento de los centros de enseñanza y formación, de los centros de sensibilización y reeducación vial y de acreditación los centros de reconocimiento de conductores autorizados o acreditados por el Ministerio del Interior o por los órganos competentes de las comunidades autónomas, que afecten a la cualificación de los profesores o facultativos, al estado de los vehículos utilizados en la enseñanza, al cumplimiento del régimen lectivo, a elementos esenciales que incidan directamente en la seguridad vial, o que supongan un impedimento a las labores de control, inspección o auditoría.
+r) Causar daños a la infraestructura de la vía, o alteraciones a la circulación debidos a la masa o a las dimensiones del vehículo, cuando se carezca de la correspondiente autorización administrativa o se hayan incumplido las condiciones de la misma, con independencia de la obligación de la reparación del daño causado.
+s) Incumplir las normas sobre los cursos de conducción segura y eficiente cuya realización conlleve la recuperación o bonificación de puntos, que afecten a la cualificación de los profesores o facultativos, al estado de los vehículos utilizados, a elementos esenciales que incidan directamente en la seguridad vial, o que supongan un impedimento a las labores de control, inspección o auditoría.
+t) Incumplir las normas de actuación por los operadores cuya actividad esté vinculada con el ejercicio de las competencias del organismo autónomo Jefatura Central de Tráfico que sean reiteración de errores de tramitación administrativa, o que supongan un impedimento a las labores de control, inspección o auditoría.
+u) Utilizar dispositivos de intercomunicación no autorizados reglamentariamente, en las pruebas para la obtención y recuperación de permisos o licencias de conducción u otras autorizaciones administrativas para conducir, o colaborar o asistir con la utilización de dichos dispositivos.
+v) Incumplir las normas en materia de auxilio en vías públicas.
+w) Incumplir las normas sobre el uso de los alcoholímetros antiarranque.
+x) Arrojar a la vía o sus inmediaciones objetos que puedan producir incendios o accidentes.
+
+## 80 | Artículo 80. Tipos. | from 2022-03-21
+1. Las infracciones leves serán sancionadas con multa de hasta 100 euros; las graves, con multa de 200 euros, y las muy graves, con multa de 500 euros. No obstante, las infracciones consistentes en no respetar los límites de velocidad se sancionarán en la cuantía prevista en el anexo IV.
+2. Sin perjuicio de lo dispuesto anteriormente, en la imposición de sanciones deberá tenerse en cuenta que:
+a) Las infracciones previstas en el artículo 77. c) y d) serán sancionadas con multa de 1.000 euros. En el supuesto de conducción con tasas de alcohol superiores a las que reglamentariamente se establezcan, esta sanción únicamente se impondrá al conductor que ya hubiera sido sancionado en el año inmediatamente anterior por exceder la tasa de alcohol permitida, así como al que circule con una tasa que supere el doble de la permitida.
+b) La multa por la infracción prevista en el artículo 77. j) será el doble de la prevista para la infracción originaria que la motivó, si es infracción leve, y el triple, si es infracción grave o muy grave.
+c) La infracción recogida en el artículo 77. h) se sancionará con multa de 6.000 euros.
+d) Las infracciones recogidas en el artículo 77.n), ñ), o), p), q), r), s) y t) se sancionarán con multa de entre 3.000 y 20.000 euros.
+3. En el supuesto de la infracción recogida en el artículo 77. q) se podrá imponer la sanción de suspensión de la correspondiente autorización por el período de hasta un año. Durante el tiempo que dure la suspensión su titular no podrá obtener otra autorización para las mismas actividades.
+La realización de actividades durante el tiempo de suspensión de la autorización llevará aparejada además una nueva suspensión por un período de seis meses al cometerse el primer quebrantamiento, y de un año si se produjese un segundo o sucesivos quebrantamientos.
+4. En el caso de la infracción recogida en el artículo 77.u), el aspirante no podrá presentarse a las pruebas para la obtención o recuperación del permiso o licencia de conducción u otra autorización administrativa para conducir en el plazo de seis meses.
+
+## 81 | Artículo 81. Graduación. | from 2022-03-21
+La cuantía de las multas establecidas en el artículo 80.1 y en el anexo IV podrá incrementarse en un 30 por ciento, en atención a la gravedad y trascendencia del hecho, los antecedentes del infractor y a su condición de reincidente, el peligro potencial creado para él mismo y para los demás usuarios de la vía y al criterio de proporcionalidad.
+Los criterios de graduación establecidos anteriormente serán asimismo de aplicación a las sanciones por las infracciones previstas en el artículo 77, párrafos n) a t), ambos incluidos.
+
+## 82 | Artículo 82. Responsables. | from 2016-01-31
+La responsabilidad por las infracciones a lo dispuesto en esta ley recaerá directamente en el autor del hecho en que consista la infracción. No obstante:
+a) El conductor de cualquier vehículo para el que se exija el uso de casco por conductor y pasajero será responsable por la no utilización del casco de protección por el pasajero, así como por transportar pasajeros que no cuenten con la edad mínima exigida.
+Asimismo, el conductor del vehículo será responsable por la no utilización de los sistemas de retención infantil, con la excepción prevista en el artículo 13.4 cuando se trate de conductores profesionales.
+b) Cuando la autoría de los hechos cometidos corresponda a un menor de dieciocho años, responderán solidariamente con él de la multa impuesta sus padres, tutores, acogedores y guardadores legales o de hecho, por este orden, en razón al incumplimiento de la obligación impuesta a éstos que conlleva un deber de prevenir la infracción administrativa que se impute a los menores.
+c) En los supuestos en que no tenga lugar la detención del vehículo y éste tuviese designado un conductor habitual, la responsabilidad recaerá en éste, salvo que acredite que era otro el conductor o la sustracción del vehículo.
+d) En los supuestos en que no tenga lugar la detención del vehículo y éste no tuviese designado un conductor habitual, será responsable el conductor identificado por el titular o el arrendatario a largo plazo, de acuerdo con las obligaciones impuestas en el artículo 11.
+e) En las empresas de arrendamiento de vehículos a corto plazo será responsable el arrendatario del vehículo. En caso de que éste manifestara no ser el conductor, o fuese persona jurídica, le corresponderán las obligaciones que para el titular establece el artículo 11. La misma responsabilidad corresponderá a los titulares de los talleres mecánicos o establecimientos de compraventa de vehículos por las infracciones cometidas con los vehículos mientras se encuentren allí depositados.
+f) El titular, o el arrendatario a largo plazo, en el supuesto de que constase en el Registro de Vehículos del organismo autónomo Jefatura Central de Tráfico, será en todo caso responsable de las infracciones relativas a la documentación del vehículo, a los reconocimientos periódicos y a su estado de conservación, cuando las deficiencias afecten a las condiciones de seguridad del vehículo.
+g) El titular o el arrendatario, en el supuesto de que constase en el Registro de Vehículos del organismo autónomo Jefatura Central de Tráfico, será responsable de las infracciones por estacionamiento o por impago de los peajes de las vías que lo tengan regulado, salvo en los supuestos en que el vehículo tuviese designado un conductor habitual o se indique un conductor responsable del hecho.
+
+## 89 | Artículo 89. Notificación de la denuncia. | from 2016-01-31
+1. Las denuncias se notificarán en el acto al denunciado.
+2. No obstante, la notificación podrá efectuarse en un momento posterior siempre que se dé alguna de las siguientes circunstancias:
+a) Que la denuncia se formule en circunstancias en que la detención del vehículo pueda originar un riesgo para la circulación. En este caso, el agente deberá indicar los motivos concretos que la impiden.
+b) Que la denuncia se formule estando el vehículo estacionado, cuando el conductor no esté presente.
+c) Que se haya tenido conocimiento de la infracción a través de medios de captación y reproducción de imágenes que permitan la identificación del vehículo.
+d) Que el agente denunciante se encuentre realizando labores de vigilancia, control, regulación o disciplina del tráfico y carezca de medios para proceder al seguimiento del vehículo.
+
+## 93 | Artículo 93. Clases de procedimientos sancionadores. | from 2022-03-21
+1. Notificada la denuncia, ya sea en el acto o en un momento posterior, el denunciado dispondrá de un plazo de veinte días naturales para realizar el pago voluntario con reducción de la sanción de multa, o para formular las alegaciones y proponer o aportar las pruebas que estime oportunas.
+En el supuesto de que no se haya producido la detención del vehículo, el titular, el arrendatario a largo plazo o el conductor habitual, en su caso, dispondrán de un plazo de veinte días naturales para identificar al conductor responsable de la infracción, contra el que se iniciará el procedimiento sancionador. Esta identificación se efectuará por medios telemáticos si la notificación se hubiese realizado a través de la Dirección Electrónica Vial (DEV).
+Si se efectúa el pago de la multa en las condiciones indicadas en el párrafo primero, se seguirá el procedimiento sancionador abreviado, y en caso de no hacerlo, el procedimiento sancionador ordinario.
+2. El procedimiento sancionador abreviado no será de aplicación a las infracciones previstas en el artículo 77.h), j), n), ñ), o), p), q), r), s) y t).
+3. El incumplimiento de la obligación de asegurar el vehículo que se establece en la normativa sobre responsabilidad civil y seguro en la circulación de vehículos a motor, podrá sancionarse conforme a uno de los dos procedimientos sancionadores que se establecen en esta ley.
+4. Además de en los registros, oficinas y dependencias previstos en la normativa de procedimiento administrativo común, las alegaciones, escritos y recursos que se deriven de los procedimientos sancionadores en materia de tráfico podrán presentarse en los registros, oficinas y dependencias expresamente designados en la correspondiente denuncia o resolución sancionadora.
+Cuando se presenten en los registros, oficinas o dependencias no designados expresamente, éstos los remitirán a los órganos competentes en materia de tráfico a la mayor brevedad posible.
+
+## 94 | Artículo 94. Procedimiento sancionador abreviado. | from 2016-01-31
+Una vez realizado el pago voluntario de la multa, ya sea en el acto de entrega de la denuncia o dentro del plazo de veinte días naturales contados desde el día siguiente al de su notificación, concluirá el procedimiento sancionador con las siguientes consecuencias:
+a) La reducción del 50 por ciento del importe de la sanción.
+b) La renuncia a formular alegaciones. En el caso de que se formulen se tendrán por no presentadas.
+c) La terminación del procedimiento, sin necesidad de dictar resolución expresa, el día en que se realice el pago.
+d) El agotamiento de la vía administrativa, siendo recurrible únicamente ante el orden jurisdiccional contencioso-administrativo.
+e) El plazo para interponer el recurso contencioso-administrativo se iniciará el día siguiente a aquel en que tenga lugar el pago.
+f) La firmeza de la sanción en la vía administrativa desde el momento del pago, produciendo plenos efectos desde el día siguiente.
+g) La sanción no computará como antecedente en el Registro de Conductores e Infractores del organismo autónomo Jefatura Central de Tráfico, siempre que se trate de infracciones graves que no lleven aparejada pérdida de puntos.
+
+## 95 | Artículo 95. Procedimiento sancionador ordinario. | from 2022-03-21
+1. Notificada la denuncia, el interesado dispondrá de un plazo de veinte días naturales para formular las alegaciones que tenga por conveniente y proponer o aportar las pruebas que estime oportunas.
+2. Si las alegaciones formuladas aportan datos nuevos o distintos de los constatados por el agente denunciante, y siempre que se estime necesario por el instructor, se dará traslado de aquéllas al agente para que informe en el plazo de quince días naturales.
+En todo caso, el instructor podrá acordar que se practiquen las pruebas que estime pertinentes para la averiguación y calificación de los hechos y para la determinación de las posibles responsabilidades. La denegación de la práctica de las pruebas deberá ser motivada, dejando constancia en el procedimiento sancionador.
+3. Concluida la instrucción del procedimiento sancionador, el órgano instructor elevará propuesta de resolución al órgano competente para sancionar para que dicte la resolución que proceda. Únicamente se dará traslado de la propuesta al interesado, para que pueda formular nuevas alegaciones en el plazo de quince días naturales, si figuran en el procedimiento sancionador o se han tenido en cuenta en la resolución otros hechos u otras alegaciones y pruebas diferentes a las aducidas por el interesado.
+4. Si el denunciado no formula alegaciones ni abona el importe de la multa en el plazo de veinte días naturales siguientes al de la notificación de la denuncia, ésta surtirá el efecto de acto resolutorio del procedimiento sancionador en los siguientes casos:
+a) Infracciones leves en todos los casos.
+b) Infracciones graves que no supongan la detracción de puntos cuya notificación no se haya podido efectuar en el acto de la denuncia.
+c) Infracciones graves y muy graves cuya notificación se efectuase en el acto de la denuncia, supongan o no la detracción de puntos.
+En estos supuestos, la sanción podrá ejecutarse transcurridos treinta días naturales desde la notificación de la denuncia.
+5. La terminación del procedimiento pone fin a la vía administrativa y la sanción se podrá ejecutar desde el día siguiente al transcurso de los treinta días antes indicados.
+
+## 111 | Artículo 111. Responsables subsidiarios del pago de multas. | from 2016-01-31
+1. Los titulares de los vehículos con los que se haya cometido una infracción serán responsables subsidiarios en caso de impago de la multa impuesta al conductor, salvo en los siguientes supuestos:
+a) Robo, hurto o cualquier otro uso en el que quede acreditado que el vehículo fue utilizado en contra de su voluntad.
+b) Cuando el titular sea una empresa de alquiler sin conductor.
+c) Cuando el vehículo tenga designado un arrendatario a largo plazo en el momento de cometerse la infracción. En este caso, la responsabilidad recaerá en aquel.
+d) Cuando el vehículo tenga designado un conductor habitual en el momento de cometerse la infracción. En este caso, la responsabilidad recaerá en aquel.
+2. La declaración de responsabilidad subsidiaria y sus consecuencias, incluida la posibilidad de adoptar medidas cautelares, se regirán por lo dispuesto en la normativa tributaria.
+3. El responsable que haya satisfecho la multa tiene derecho de reembolso contra el infractor por la totalidad de lo que haya satisfecho.
+
+## 112 | Artículo 112. Prescripción y caducidad. | from 2016-01-31
+1. El plazo de prescripción de las infracciones previstas en esta ley será de tres meses para las infracciones leves y de seis meses para las infracciones graves y muy graves.
+El plazo de prescripción comenzará a contar a partir del mismo día en que los hechos se hubieran cometido.
+2. La prescripción se interrumpe por cualquier actuación administrativa de la que tenga conocimiento el denunciado o esté encaminada a averiguar su identidad o domicilio y se practique con otras administraciones, instituciones u organismos. También se interrumpe por la notificación efectuada de acuerdo con los artículos 89, 90 y 91.
+El plazo de prescripción se reanudará si el procedimiento se paraliza durante más de un mes por causa no imputable al denunciado.
+3. Si no se hubiera producido la resolución sancionadora transcurrido un año desde la iniciación del procedimiento, se producirá su caducidad y se procederá al archivo de las actuaciones, a solicitud de cualquier interesado o de oficio por el órgano competente para dictar resolución.
+Cuando la paralización del procedimiento se hubiera producido a causa del conocimiento de los hechos por la jurisdicción penal, el plazo de caducidad se suspenderá y, una vez haya adquirido firmeza la resolución judicial, se reanudará el cómputo del plazo de caducidad por el tiempo que restaba en el momento de acordar la suspensión.
+4. El plazo de prescripción de las sanciones consistentes en multa será de cuatro años y el de la suspensión prevista en el artículo 80 será de un año, computados desde el día siguiente a aquel en que adquiera firmeza la sanción en vía administrativa.
+El cómputo y la interrupción del plazo de prescripción del derecho de la Administración para exigir el pago de las sanciones en vía de apremio consistentes en multa se regirán por lo dispuesto en la normativa tributaria.
+
+## da-7 | Disposición adicional séptima. Responsabilidad en accidentes de tráfico por atropellos de especies cinegéticas. | from 2016-01-31
+En accidentes de tráfico ocasionados por atropello de especies cinegéticas en las vías públicas será responsable de los daños a personas o bienes el conductor del vehículo, sin que pueda reclamarse por el valor de los animales que irrumpan en aquéllas.
+No obstante, será responsable de los daños a personas o bienes el titular del aprovechamiento cinegético o, en su defecto, el propietario del terreno cuando el accidente de tráfico sea consecuencia directa de una acción de caza colectiva de una especie de caza mayor llevada a cabo el mismo día o que haya concluido doce horas antes de aquél.
+También podrá ser responsable el titular de la vía pública en la que se produzca el accidente como consecuencia de no haber reparado la valla de cerramiento en plazo, en su caso, o por no disponer de la señalización específica de animales sueltos en tramos con alta accidentalidad por colisión de vehículos con los mismos.

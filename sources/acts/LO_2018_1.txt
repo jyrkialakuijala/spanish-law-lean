@@ -1,0 +1,6 @@
+# BOE-A-2018-15138 | Ley Orgánica 1/2018, de 5 de noviembre, de reforma del Estatuto de Autonomía de Canarias.
+# as in force on 2026-12-29; last update of the source: 20261209
+
+## 55 | Artículo 55. Moción de censura. | from 2018-11-06
+El Parlamento puede exigir la responsabilidad política solidaria del Gobierno mediante la adopción, por mayoría absoluta, de la moción de censura. Toda moción de censura debe incluir el nombre del candidato o candidata a la Presidencia y ser presentada, al menos, por el quince por ciento de los miembros del Parlamento.
+Los signatarios de una moción de censura rechazada no podrán presentar otra durante el mismo período de sesiones.

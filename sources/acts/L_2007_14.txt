@@ -1,0 +1,60 @@
+# BOE-A-2007-12945 | Ley 14/2007, de 3 de julio, de Investigación biomédica.
+# as in force on 2026-12-29; last update of the source: 20251219
+
+## 4 | Artículo 4. Consentimiento informado y derecho a la información. | from 2007-07-05
+1. Se respetará la libre autonomía de las personas que puedan participar en una investigación biomédica o que puedan aportar a ella sus muestras biológicas, para lo que será preciso que hayan prestado previamente su consentimiento expreso y escrito una vez recibida la información adecuada.
+La información se proporcionará por escrito y comprenderá la naturaleza, importancia, implicaciones y riesgos de la investigación, en los términos que establece esta Ley.
+La información se prestará a las personas con discapacidad en condiciones y formatos accesibles apropiados a sus necesidades.
+Si el sujeto de la investigación no pudiera escribir, el consentimiento podrá ser prestado por cualquier medio admitido en derecho que permita dejar constancia de su voluntad.
+2. Se otorgará el consentimiento por representación cuando la persona esté incapacitada legalmente o sea menor de edad, siempre y cuando no existan otras alternativas para la investigación.
+La prestación del consentimiento por representación será proporcionada a la investigación a desarrollar y se efectuará con respeto a la dignidad de la persona y en beneficio de su salud.
+Las personas incapacitadas y los menores participarán en la medida de lo posible y según su edad y capacidades en la toma de decisiones a lo largo del proceso de investigación.
+3. Las personas que participen en una investigación biomédica podrán revocar su consentimiento en cualquier momento, sin perjuicio de las limitaciones que establece esta Ley. Las personas o entidades que hayan recibido dicho consentimiento dispondrán las medidas que sean necesarias para el efectivo ejercicio de este derecho.
+4. La falta de consentimiento o la revocación del consentimiento previamente otorgado no supondrá perjuicio alguno en la asistencia sanitaria del sujeto.
+5. Toda persona tiene derecho a ser informada de sus datos genéticos y otros de carácter personal que se obtengan en el curso de una investigación biomédica, según los términos en que manifestó su voluntad. El mismo derecho se reconoce a la persona que haya aportado, con la finalidad indicada, muestras biológicas, o cuando se hayan obtenido otros materiales biológicos a partir de aquéllos.
+Se respetará el derecho de la persona a decidir que no se le comuniquen los datos a los que se refiere el apartado anterior, incluidos los descubrimientos inesperados que se pudieran producir. No obstante, cuando esta información, según criterio del médico responsable, sea necesaria para evitar un grave perjuicio para su salud o la de sus familiares biológicos, se informará a un familiar próximo o a un representante, previa consulta del comité asistencial si lo hubiera. En todo caso, la comunicación se limitará exclusivamente a los datos necesarios para estas finalidades.
+
+## 7 | Artículo 7. Gratuidad. | from 2007-07-05
+La donación y la utilización de muestras biológicas humanas será gratuita, cualquiera que sea su origen específico, sin que en ningún caso las compensaciones que se prevén en esta Ley puedan comportar un carácter lucrativo o comercial.
+La donación implica, asimismo, la renuncia por parte de los donantes a cualquier derecho de naturaleza económica o de otro tipo sobre los resultados que pudieran derivarse de manera directa o indirecta de las investigaciones que se lleven a cabo con dichas muestras biológicas.
+
+## 14 | Artículo 14. Principios generales. | from 2007-07-05
+1. La investigación en seres humanos sólo podrá llevarse a cabo en ausencia de una alternativa de eficacia comparable.
+2. La investigación no deberá implicar para el ser humano riesgos y molestias desproporcionados en relación con los beneficios potenciales que se puedan obtener.
+3. Sin perjuicio de lo establecido en el apartado anterior, cuando la investigación no tenga la posibilidad de producir resultados de beneficio directo para la salud del sujeto participante en la misma sólo podrá ser iniciada en el caso de que represente un riesgo y una carga mínimos para dicho sujeto, a juicio del Comité de Ética de la Investigación que deba evaluar la investigación.
+
+## 18 | Artículo 18. Compensaciones por daños y su aseguramiento. | from 2007-07-05
+1. Las personas que hayan sufrido daños como consecuencia de su participación en un proyecto de investigación, recibirán la compensación que corresponda, de acuerdo con lo establecido en los apartados siguientes.
+2. La realización de una investigación que comporte un procedimiento invasivo en seres humanos exigirá el aseguramiento previo de los daños y perjuicios que pudieran derivarse de aquélla para la persona en la que se lleve a efecto.
+3. Cuando, por cualquier circunstancia, el seguro no cubra enteramente los daños causados, el promotor de la investigación, el investigador responsable de la misma y el hospital o centro en el que se hubiere realizado responderán solidariamente de aquéllos, aunque no medie culpa, incumbiéndoles la carga de la prueba. Ni la autorización administrativa ni el informe del Comité de Ética de la Investigación les eximirán de responsabilidad.
+4. Se presume, salvo prueba en contrario, que los daños que afecten a la salud de la persona sujeta a la investigación, durante su realización y en el año siguiente a su terminación, se han producido como consecuencia de la investigación. Sin embargo, una vez concluido el año, el sujeto de aquélla estará obligado a probar el daño y el nexo entre la investigación y el daño producido.
+5. En los demás aspectos relativos a la responsabilidad por daños y a su aseguramiento se aplicará lo dispuesto en la legislación sobre garantías y uso racional de los medicamentos y productos sanitarios.
+
+## 20 | Artículo 20. Protección de las personas que no tengan capacidad para expresar su consentimiento. | from 2007-07-05
+1. La investigación sobre una persona menor o incapaz de obrar, salvo que, en atención a su grado de discernimiento, la resolución judicial de incapacitación le autorizase para prestar su consentimiento a la investigación, únicamente podrá ser realizada si concurren las siguientes condiciones:
+a) Que los resultados de la investigación puedan producir beneficios reales o directos para su salud.
+b) Que no se pueda realizar una investigación de eficacia comparable en individuos capaces de otorgar su consentimiento.
+c) Que la persona que vaya a participar en la investigación haya sido informada por escrito de sus derechos y de los límites prescritos en esta Ley y la normativa que la desarrolle para su protección, a menos que esa persona no esté en situación de recibir la información.
+d) Que los representantes legales de la persona que vaya a participar en la investigación hayan prestado su consentimiento por escrito, después de haber recibido la información establecida en el artículo 15. Los representantes legales tendrán en cuenta los deseos u objeciones previamente expresados por la persona afectada. En estos casos se actuará, además, conforme a lo previsto en el apartado 1 del artículo 4 de esta Ley.
+2. Cuando sea previsible que la investigación no vaya a producir resultados en beneficio directo para la salud de los sujetos referidos en el apartado 1 de este artículo, la investigación podrá ser autorizada de forma excepcional si concurren, además de los requisitos contenidos en los párrafos b), c) y d) del apartado anterior, las siguientes condiciones:
+a) Que la investigación tenga el objeto de contribuir, a través de mejoras significativas en la comprensión de la enfermedad o condición del individuo, a un resultado beneficioso para otras personas de la misma edad o con la misma enfermedad o condición, en un plazo razonable.
+b) Que la investigación entrañe un riesgo y una carga mínimos para el individuo participante.
+c) Que la autorización de la investigación se ponga en conocimiento del Ministerio Fiscal.
+
+## 58 | Artículo 58. Obtención de las muestras. | from 2007-07-05
+1. La obtención de muestras biológicas con fines de investigación biomédica podrá realizarse únicamente cuando se haya obtenido previamente el consentimiento escrito del sujeto fuente y previa información de las consecuencias y los riesgos que pueda suponer tal obtención para su salud. Dicho consentimiento será revocable.
+2. El consentimiento del sujeto fuente será siempre necesario cuando se pretendan utilizar con fines de investigación biomédica muestras biológicas que hayan sido obtenidas con una finalidad distinta, se proceda o no a su anonimización.
+No obstante lo anterior, de forma excepcional podrán tratarse muestras codificadas o identificadas con fines de investigación biomédica sin el consentimiento del sujeto fuente, cuando la obtención de dicho consentimiento no sea posible o represente un esfuerzo no razonable en el sentido del artículo 3.i) de esta Ley. En estos casos se exigirá el dictamen favorable del Comité de Ética de la Investigación correspondiente, el cual deberá tener en cuenta, como mínimo, los siguientes requisitos:
+a) Que se trate de una investigación de interés general.
+b) Que la investigación se lleve a cabo por la misma institución que solicitó el consentimiento para la obtención de las muestras.
+c) Que la investigación sea menos efectiva o no sea posible sin los datos identificativos del sujeto fuente.
+d) Que no conste una objeción expresa del mismo.
+e) Que se garantice la confidencialidad de los datos de carácter personal.
+3. Sin perjuicio de lo establecido en el artículo 7, podrá fijarse una compensación económica por las molestias físicas, los gastos y otros inconvenientes que puedan derivarse de la toma de la muestra.
+4. Cuando, por razones de salud, el sujeto fuente o su familia lo necesiten podrán hacer uso de las muestras, siempre que estén disponibles y no se encuentren anonimizadas.
+5. La obtención de muestras biológicas de menores de edad y personas incapacitadas con fines de investigación biomédica, estará sometida a las siguientes condiciones:
+a) Que se adopten las medidas necesarias para garantizar que el riesgo de la intervención sea mínimo para el sujeto fuente.
+b) Que de la investigación se puedan obtener conocimientos relevantes sobre la enfermedad o situación objeto de investigación, de vital importancia para entenderla, paliarla o curarla.
+c) Que estos conocimientos no puedan ser obtenidos de otro modo.
+d) Que se cuente con la autorización por parte de los representantes legales del menor o de la persona incapacitada o que, en su caso, existan garantías sobre el correcto consentimiento de los sujetos fuente.
+6. En los estudios de diversidad genética se respetarán siempre las tradiciones locales y étnicas, evitando en todo caso prácticas de estigmatización y discriminación.

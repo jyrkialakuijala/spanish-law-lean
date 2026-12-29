@@ -1,0 +1,89 @@
+# BOE-A-2000-12140 | Real Decreto Legislativo 4/2000, de 23 de junio, por el que se aprueba el texto refundido de la Ley sobre Seguridad Social de los Funcionarios Civiles del Estado.
+# as in force on 2026-12-29; last update of the source: 20261201
+
+## 3 | Artículo 3. Campo de aplicación. | from 2000-06-29
+1. Quedan obligatoriamente incluidos en el campo de aplicación de este Régimen especial:
+a) Los funcionarios de carrera de la Administración Civil del Estado.
+b) Los funcionarios en prácticas que aspiren a incorporarse a Cuerpos de la Administración Civil del Estado, en la forma que reglamentariamente se determine.
+2. Quedan excluidos de este Régimen especial y se regirán por sus normas específicas:
+a) Los funcionarios de la Administración Local.
+b) Los funcionarios de organismos autónomos.
+c) Los funcionarios de Administración Militar.
+d) Los funcionarios de la Administración de Justicia.
+e) Los funcionarios de la Administración de la Seguridad Social.
+f) Los funcionarios de nuevo ingreso y en prácticas de las Comunidades Autónomas.
+g) Los funcionarios de carrera de la Administración Civil del Estado transferidos a las Comunidades Autónomas, que hayan ingresado o ingresen voluntariamente en Cuerpos o Escalas propios de la Comunidad Autónoma de destino, cualquiera que sea el sistema de acceso.
+h) El personal de administración y servicios propio de las universidades.
+
+## 7 | Artículo 7. Afiliación y altas. | from 2026-11-21
+1. El personal funcionario de carrera de la Administración Civil del Estado se incorporará obligatoriamente, como mutualista, a la Mutualidad General de Funcionarios Civiles del Estado, en el momento de la toma de posesión de su cargo, cuando adquiera la condición de funcionario, o sea rehabilitado en dicha condición, o reingrese al servicio activo, y conservará la condición de mutualista, con los mismos derechos y obligaciones que en la situación de servicio activo, cuando pase a alguna de las siguientes situaciones:
+a) Servicios especiales, salvo lo dispuesto en el párrafo c) del apartado 1 y en el apartado 3 del artículo 8.
+b) Servicios en Comunidades Autónomas.
+c) Expectativa de destino.
+d) Excedencia forzosa.
+e) Excedencia por el cuidado de familiares.
+f) Excedencia temporal, de conformidad con lo dispuesto en los apartados 3 y 4 del artículo 17 de la Ley 14/2011, de 1 de junio, de la Ciencia, la Tecnología y la Innovación.
+g) Suspensión provisional o firme de funciones.
+2. Igualmente conservarán la condición de mutualista, en los términos y condiciones señalados por el Reglamento General del Mutualismo Administrativo, los funcionarios cuando sean declarados jubilados de carácter forzoso por edad, de carácter voluntario o por incapacidad permanente para el servicio.
+3. Los funcionarios de carrera de la Administración Civil del Estado que accedan por promoción interna a Escalas interdepartamentales o departamentales de Organismos Autónomos, quedarán incluidos obligatoriamente en el Régimen General de la Seguridad Social, sin perjuicio de que puedan mantener la condición de mutualistas, de la Mutualidad General de Funcionarios Civiles del Estado.
+Los funcionarios de carrera de la Administración Civil del Estado, transferidos a las Comunidades Autónomas, que accedan por promoción interna a Cuerpos o Escalas propios de la Comunidad Autónoma de destino, y sin perjuicio de su situación de excedencia voluntaria en el Cuerpo de la Administración Civil del Estado, quedarán incluidos obligatoriamente en el Régimen General de la Seguridad Social, sin perjuicio de que puedan mantener la condición de mutualistas de la Mutualidad General de Funcionarios Civiles del Estado.
+En el caso de que deseen mantener su condición de mutualistas, deberán ejercitar esta opción, por una sola vez, en el plazo de quince días desde la toma de posesión en el nuevo Cuerpo o Escala.
+El mantenimiento de dichos funcionarios en el Mutualismo Administrativo no comportará, en ningún caso, su inclusión en el Régimen de Clases Pasivas del Estado, a efectos de derechos pasivos.
+
+## 8 | Artículo 8. Baja, mantenimiento facultativo y suspensión de la situación de alta. | from 2017-06-29
+1. Causan baja como mutualistas obligatorios:
+a) Los funcionarios que pasen a la situación de excedencia voluntaria, en cualquiera de sus modalidades, salvo que ejerciten la opción de mantener la condición de mutualistas, en los supuestos establecidos en el apartado 3 del artículo 7.
+b) Los funcionarios que pierdan tal condición, cualquiera que sea la causa.
+c) Los funcionarios que ejerciten el derecho de transferencia establecido en el artículo 11.2 del anexo VIII del Estatuto de los Funcionarios de las Comunidades Europeas, aprobado por el Reglamento 259/1968, del Consejo, de 29 de febrero.
+d) Los funcionarios que sean afiliados obligatoriamente al Régimen especial de la Seguridad Social de las Fuerzas Armadas, en aplicación de la disposición transitoria decimocuarta de la Ley 17/1999, de 18 de mayo, de Régimen del Personal de las Fuerzas Armadas, en tanto persista la causa que dio origen a esta afiliación.
+2. Podrán mantener facultativamente la situación de alta como mutualistas voluntarios, con igualdad de derechos, los funcionarios a que se refieren los párrafos a), b) y c) del apartado 1 de este artículo, siempre que abonen exclusivamente a su cargo las cuotas correspondientes al funcionario y al Estado.
+El ejercicio de este derecho de opción se ajustará, en cuanto a la forma, plazos y procedimiento, a las normas que se establezcan reglamentariamente.
+3. Podrán optar por suspender el alta en la Mutualidad General de Funcionarios Civiles del Estado, y cesar en sus derechos y obligaciones respecto a la misma, los funcionarios incluidos en este Régimen especial, que se encuentren en la situación de servicios especiales por prestar servicios como personal de la administración de la Unión Europea o de otra organización internacional en la que España sea parte y que estén acogidos obligatoriamente al régimen de previsión de la mencionada organización, mientras dure dicha situación, y siempre que no estén incluidos en el supuesto contemplado en el párrafo c) del apartado 1 de este artículo.
+
+## 10 | Artículo 10. Régimen de cotización de los mutualistas. | from 2022-01-01
+1. La cotización a la Mutualidad General de Funcionarios Civiles del Estado será obligatoria para todos los mutualistas, con excepción de los mutualistas jubilados y de quienes se encuentren en la situación de excedencia voluntaria para atender al cuidado de hijos o familiares.
+2. La base de cotización será la que anualmente se establezca como haber regulador en la Ley de Presupuestos Generales del Estado.
+3. El tipo porcentual de cotización será fijado en la Ley de Presupuestos Generales del Estado para cada ejercicio económico.
+4. La cuota mensual de cotización se obtendrá dividiendo por catorce la cantidad resultante de aplicar a la base de cotización anual, reducida en su caso, el tipo porcentual establecido y se abonará doblemente en los meses de junio y diciembre.
+No obstante, la cotización correspondiente a las pagas extraordinarias se reducirá, cualquiera que sea la fecha de su devengo, en la misma proporción en que se minore dicha paga como consecuencia de abonarse la misma en cuantía proporcional al tiempo en que se haya permanecido en situación de servicio activo.
+Las cuotas correspondientes a los períodos de tiempo en que se disfruten licencias sin derecho a retribución no experimentarán reducción en su cuantía.
+5. El régimen de cotización de los mutualistas, que mantengan facultativamente su situación de alta, será el dispuesto en el apartado 2 del artículo 8.
+6. La obligación de pago de las cotizaciones a la Mutualidad prescribirá a los cuatro años a contar desde la fecha en que preceptivamente debieron ser ingresadas. La prescripción quedará interrumpida por las causas ordinarias y, en todo caso, por cualquier actuación administrativa realizada con conocimiento formal del obligado al pago de la cotización conducente a la liquidación o recaudación de la deuda y, especialmente, por el requerimiento al deudor.
+7. Los mutualistas obligados a cotizar tendrán derecho a la devolución total o parcial de las cuotas o al exceso de las mismas, ingresadas indebidamente. El plazo para ejercitar este derecho será de cuatro años a partir de la fecha en que se hubiesen hecho efectivas. Formarán parte de la cotización a devolver los recargos, intereses y costas que se hubieren satisfecho cuando el ingreso indebido se hubiere realizado por vía de apremio, así como el interés legal aplicado, en su caso, a las cantidades ingresadas.
+
+## 15 | Artículo 15. Beneficiarios de asistencia sanitaria. | from 2014-01-01
+1. La asistencia sanitaria se dispensará a todos los mutualistas incluidos en el ámbito de aplicación de este Régimen especial y jubilados mutualistas, así como a los beneficiarios de ambos.
+2. Para la determinación de la condición de beneficiario a cargo de un mutualista de este Régimen, se estará a lo dispuesto en el Reglamento General del Mutualismo Administrativo que, asimismo, establecerá los supuestos y condiciones en que se dispensará la asistencia sanitaria tanto a los viudos como a los huérfanos de mutualistas activos o jubilados.
+El reconocimiento o mantenimiento por MUFACE de la condición de beneficiario a cargo de un mutualista será incompatible con la condición de asegurado o beneficiario a efectos de la asistencia sanitaria a través del Sistema Nacional de Salud, reconocida por cualquiera de los otros organismos públicos competentes a tal efecto.
+3. En ningún caso, MUFACE facilitará a su cargo la prestación de asistencia sanitaria a los familiares o asimilados de los mutualistas cuando aquéllos no tengan reconocida la condición de beneficiarios del mutualismo administrativo, salvo en el caso del recién nacido cuando la madre sea mutualista o beneficiaria y en los supuestos de adopción o acogimiento, durante los primeros quince días desde el momento del parto, desde la decisión administrativa o judicial de acogimiento o desde la resolución judicial por la que se constituya la adopción.
+
+## 20 | Artículo 20. Duración y extinción. | from 2009-01-13
+1. La duración y extinción de la situación de incapacidad temporal serán las previstas para el Régimen General de la Seguridad Social con las particularidades que se establecen en los apartados siguientes.
+2. La duración de la primera y sucesivas licencias será del tiempo previsiblemente necesario para la curación. Reglamentariamente se determinarán los plazos para la presentación de los partes o informes médicos que acrediten la necesidad de mantener la licencia. A efectos de cómputo de plazos, se considerará que existe nuevo proceso patológico cuando las enfermedades que padezca el funcionario sean diferentes o no tengan relación directa con las del proceso anterior y, en todo caso, cuando se hayan interrumpido las licencias durante un periodo mínimo de 6 meses.
+3. En cualquier momento en que se prevea que la enfermedad o lesión por accidente impedirá definitivamente el desempeño de las funciones públicas, el órgano de jubilación competente iniciará, de oficio o a instancia del interesado, el procedimiento de jubilación por incapacidad permanente para el servicio. Reglamentariamente se establecerán los mecanismos necesarios para coordinar las actuaciones entre la Mutualidad, las Unidades Médicas de Seguimiento o de Valoración de la Incapacidad Permanente y las del órgano de jubilación.
+4. Cuando la situación de incapacidad temporal se extinga por el transcurso del plazo máximo establecido en el Régimen General de la Seguridad Social, se procederá al examen de la situación de incapacidad temporal del funcionario en los mismos términos y plazos establecidos en este Régimen y por parte del correspondiente equipo o unidad de valoración de incapacidades permanentes a la que la Mutualidad General de Funcionarios Civiles del Estado haya encomendado esta función o que resulte procedente de acuerdo con el Cuerpo o Escala del funcionario.
+Este examen determinará si el estado de incapacitación del funcionario dará lugar a su calificación de incapacitado con carácter permanente para las funciones propias de su Cuerpo o Escala y a la consiguiente declaración de jubilación por incapacidad permanente para el servicio.
+En aquellos casos en los que se dictamine que, continuando la necesidad de tratamiento médico por la expectativa de recuperación o la mejora del estado del funcionario con vistas a su reincorporación al servicio, la situación clínica del interesado hiciera aconsejable demorar la citada calificación, ésta podrá retrasarse por el período preciso, que, en ningún caso, podrá rebasar el tiempo máximo de duración desde la fecha en que se haya iniciado la situación de incapacidad temporal, según lo establecido en el Régimen General. En este período se prorrogarán los efectos de la situación de incapacidad temporal.
+
+## 21 | Artículo 21. Prestación económica. | from 2025-03-03
+1. La prestación económica en la situación de incapacidad temporal consistirá:
+a) ⟦(Derogado)⟧
+b) Desde el cuarto mes percibirá las retribuciones básicas, la prestación por hijo a cargo, en su caso, y un subsidio por incapacidad temporal a cargo de la Mutualidad General de Funcionarios Civiles del Estado, cuya cuantía, fija e invariable mientras dure la incapacidad, será la mayor de las dos cantidades siguientes:
+1.ª El 80 por ciento de las retribuciones básicas (sueldo, trienios y grado, en su caso), incrementadas en la sexta parte de una paga extraordinaria, correspondientes al tercer mes de licencia.
+2.ª El 75 por ciento de las retribuciones complementarias devengadas en el tercer mes de licencia.
+c) En la situación especial de incapacidad temporal por donación de órganos o tejidos para su trasplante, prevista en el artículo 18, el subsidio por incapacidad temporal a cargo de la Mutualidad General de Funcionarios Civiles del Estado tendrá una cuantía igual al 100 por ciento de las retribuciones complementarias devengadas desde el tercer mes de licencia.
+Durante los tres primeros meses la persona mutualista tendrá derecho al percibo de la totalidad de las retribuciones previstas en las Leyes y Reglamentos aplicables según su respectiva Carrera, Cuerpo y Escala, a cargo de los órganos de personal correspondientes.
+2. A efectos de lo establecido en este artículo, los sueldos, trienios, pagas extraordinarias y las retribuciones complementarias, se abonarán con cargo a los mismos conceptos presupuestarios por los que se venían percibiendo.
+3. En ningún caso la suma resultante de las cantidades a cargo del órgano para el que presta sus funciones el mutualista y la del subsidio podrá exceder del importe de las percepciones que el funcionario tuviera en el tercer mes de licencia.
+4. La Mutualidad General de Funcionarios Civiles del Estado podrá encomendar al órgano para el que preste servicio el funcionario la gestión del pago del subsidio por incapacidad temporal al que tenga derecho, sin detrimento de las capacidades de control y seguimiento establecidas en el artículo 19.
+5. El derecho al subsidio económico por incapacidad temporal, cualquiera que sea la situación que haya dado lugar al mismo, se entenderá, en todo caso, extinguido por el transcurso del plazo máximo de duración, incluido el de prórroga de efectos, desde la fecha en que se haya iniciado la situación de incapacidad temporal establecido en el Régimen General.
+
+## da-10 | Disposición adicional décima. Reintegro de prestaciones indebidas y plazo para su prescripción. | from 2018-07-05
+1. Los mutualistas y las demás personas que hayan percibido indebidamente prestaciones de la Mutualidad General de Funcionarios Civiles del Estado vendrán obligados a reintegrar su importe.
+2. Quienes por acción u omisión hayan contribuido a hacer posible la percepción indebida de una prestación responderán subsidiariamente con los perceptores, salvo buena fe probada, de la obligación de reintegrar que se establece en el apartado anterior.
+3. La obligación de reintegro del importe de las prestaciones indebidas percibidas prescribirá a los cuatro años, contados a partir de la fecha de su cobro, o desde que fue posible ejercitar la acción para exigir su devolución, con independencia de la causa que originó la percepción indebida, incluidos los supuestos de revisión de las prestaciones por error imputable a la Mutualidad.
+4. La Mutualidad General de Funcionarios Civiles del Estado, mediante resolución motivada y previa audiencia del interesado, podrá revisar directamente los actos de reconocimiento de las prestaciones cuando concurran alguna de las siguientes circunstancias:
+a) Cuando proceda la rectificación de errores materiales o de hecho y los aritméticos.
+b) Cuando se constate que la prestación se ha obtenido mediante omisiones, inexactitudes o falseamiento de datos en las declaraciones de los mutualistas o de los beneficiarios.
+c) Cuando el acto haya sido acordado con carácter de revisable, provisional o condicional, como consecuencia de estar sujeto a revisión periódica, o al cumplimiento de determinada condición o requisito, y se revele como indebido como consecuencia de dicha revisión, o del incumplimiento de la condición o requisito de que se trate.
+5. Cuando como consecuencia de la existencia de prestaciones indebidas, resulten cantidades a devolver a la Mutualidad General de Funcionarios Civiles del Estado, y el deudor de las mismas sea, simultáneamente, perceptor de alguna de las prestaciones económicas gestionadas por la Mutualidad, ésta podrá efectuar, en los términos que reglamentariamente se determine, descuentos sobre dichas prestaciones para resarcirse de la deuda contraída por el beneficiario, salvo en los supuestos en que el propio deudor opte por abonar la deuda en un solo pago.

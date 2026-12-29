@@ -1,0 +1,6 @@
+# BOE-A-2001-16691 | Ley 10/2001, de 13 de julio, de Archivos y Documentos.
+# as in force on 2026-12-29; last update of the source: 20251218
+
+## dt-2 | Disposición transitoria segunda. | from 2001-08-13
+La equivalencia en pesetas de las cantidades en euros a la que se refieren los artículos 38, 39 y 40 se obtiene aplicando la siguiente relación:
+1 euro = 166,386 pesetas.

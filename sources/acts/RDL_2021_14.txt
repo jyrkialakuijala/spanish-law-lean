@@ -1,0 +1,5 @@
+# BOE-A-2021-11233 | Real Decreto-ley 14/2021, de 6 de julio, de medidas urgentes para la reducción de la temporalidad en el empleo público.
+# as in force on 2026-12-29; last update of the source: 20251220
+
+## dt-2 | Disposición transitoria segunda. Efectos. | from 2021-07-08
+Las previsiones contenidas en el artículo 1 de este real decreto-ley serán de aplicación únicamente respecto del personal temporal nombrado o contratado con posterioridad a su entrada en vigor.

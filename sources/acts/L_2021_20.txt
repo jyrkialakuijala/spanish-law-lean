@@ -1,0 +1,5 @@
+# BOE-A-2021-21651 | Ley 20/2021, de 28 de diciembre, de medidas urgentes para la reducción de la temporalidad en el empleo público.
+# as in force on 2026-12-29; last update of the source: 20260928
+
+## dt-2 | Disposición transitoria segunda. Efectos. | from 2021-12-30
+Las previsiones contenidas en el artículo 1 de esta Ley serán de aplicación únicamente respecto del personal temporal nombrado o contratado con posterioridad a su entrada en vigor.

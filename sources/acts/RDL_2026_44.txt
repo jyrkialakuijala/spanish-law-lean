@@ -1,0 +1,5 @@
+# BOE-A-2026-24702 | Real Decreto-ley 44/2026, de 24 de noviembre, de contratos de créditos al consumo y de protección de los prestatarios en la cesión de carteras de créditos dudosos.
+# as in force on 2026-12-29; last update of the source: 20261228
+
+## da-12 | Disposición adicional decimosegunda. Efectos del cumplimiento de la limitación de costes sobre el interés estipulado en los contratos sujetos al ámbito de aplicación de la Ley de 23 de julio de 1908 sobre nulidad de los contratos de préstamos usurarios. | from 2026-11-25
+El tipo de interés estipulado en un contrato de crédito sujeto al ámbito de aplicación del libro primero de este real decreto-ley que cumpla con las limitaciones de coste de su capítulo III del título II y las normas que lo desarrollen, no constituirá, en todo caso, un interés notablemente superior al normal del dinero, ni manifiestamente desproporcionado con las circunstancias del caso o en condiciones tales que resulte aquél leonino, en los términos previstos en la Ley de 23 de julio de 1908 sobre nulidad de los contratos de préstamos usurarios.

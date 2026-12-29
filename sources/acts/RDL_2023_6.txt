@@ -1,0 +1,5 @@
+# BOE-A-2023-25758 | Real Decreto-ley 6/2023, de 19 de diciembre, por el que se aprueban medidas urgentes para la ejecución del Plan de Recuperación, Transformación y Resiliencia en materia de servicio público de justicia, función pública, régimen local y mecenazgo.
+# as in force on 2026-12-29; last update of the source: 20260916
+
+## dt-2 | Disposición transitoria segunda. Régimen transitorio aplicable a los procedimientos judiciales. | from 2024-01-09
+Las previsiones recogidas por el libro primero del presente real decreto-ley serán aplicables exclusivamente a los procedimientos judiciales incoados con posterioridad a su entrada en vigor, salvo que en este se disponga otra cosa.

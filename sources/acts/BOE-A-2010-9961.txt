@@ -1,0 +1,61 @@
+# BOE-A-2010-9961 | Orden EHA/1665/2010, de 11 de junio, por la que se desarrollan los artículos 71 y 76 del Real Decreto 217/2008, de 15 de febrero, sobre el régimen jurídico de las empresas de servicios de inversión y de las demás entidades que prestan servicios de inversión, en materia de tarifas y contratos-tipo.
+# as in force on 2026-12-29; last update of the source: 20261203
+
+## 3 | Artículo 3. Aplicación del folleto de tarifas. | from 2010-06-24
+1. La remisión a la Comisión Nacional del Mercado de Valores de los folletos de tarifas y su publicidad conforme a esta Orden Ministerial serán requisitos previos para su aplicación.
+2. Las entidades no podrán cargar a los clientes comisiones o gastos superiores a los fijados en sus tarifas, aplicar condiciones más gravosas, ni repercutir gastos no previstos o por conceptos no mencionados en las mismas. Se exceptúan de esta regla las comisiones de operaciones singulares.
+3. En ningún caso podrán cargarse comisiones o gastos por operaciones innecesarias, servicios que no hayan sido efectivamente prestados o por aquéllos que no hayan sido aceptados o solicitados en firme por el cliente.
+
+## 4 | Artículo 4. Control del folleto informativo. | from 2010-06-24
+1. Con carácter previo a la aplicación de las tarifas, las entidades sujetas a esta orden, deberán remitir el folleto informativo y sus modificaciones a la CNMV, en la forma y con las especificaciones técnicas que ésta determine.
+2. La CNMV podrá, dentro de los 30 días siguientes a la recepción del folleto remitido por las entidades, cuando no cumpla las condiciones de claridad o concreción procedentes, efectuar objeciones o recomendaciones para su rectificación o exigir la inclusión de servicios financieros singulares, cuando ello contribuya a los fines mencionados anteriormente. En caso de no realizar ninguna actuación, dicha Comisión deberá poner el folleto informativo a disposición del público en su página web. El folleto resultará aplicable transcurrido el plazo de 30 días.
+No obstante lo establecido en el párrafo anterior, la CNMV podrá, en cualquier momento, en atención a las especiales circunstancias concurrentes, realizar las objeciones y recomendaciones que considere pertinentes sobre el contenido de dichos folletos.
+3. Las tarifas puestas a disposición del público por las entidades sujetas a esta orden deberán coincidir con las tarifas comunicadas a la CNMV conforme a los apartados anteriores. Las tarifas que se hagan públicas con ocasión de campañas publicitarias o de difusión generalizada, cualquier que sea el medio utilizado para ellas, deberán coincidir en sus conceptos y contenido con los del folleto de tarifas, y no deberá exceder de aquéllas.
+
+## 5 | Artículo 5. Utilización de contratos-tipo. | from 2010-06-24
+1. A efectos de esta Orden Ministerial se entenderá por contratos-tipo los contratos de adhesión que las entidades ofrezcan a sus clientes minoristas para la prestación de, al menos, los servicios que se señalan a continuación.
+2. Será necesaria la utilización de un contrato-tipo para prestar los siguientes servicios:
+a) Gestión de carteras.
+b) Custodia y administración de instrumentos financieros.
+c) Aquellos otros servicios o supuestos en los que, por estimar conveniente su normalización, la CNMV determine la necesidad de un contrato-tipo.
+Si para la prestación del servicio de inversión al que se refiere el apartado b) fuera necesaria la apertura de una cuenta de valores en la entidad, ésta operación deberá incluirse dentro del contrato-tipo de custodia y administración de instrumentos financieros.
+3. Las entidades podrán dar la publicidad que se establece en esta Orden a contratos reguladores de otras operaciones que pretendan usar con sus clientes. Los contratos así establecidos tendrán la consideración de contratos-tipo y estarán sujetos a lo establecido en esta Orden ministerial.
+4. Las entidades podrán usar contratos-tipo que regulen varios servicios incluidos o no en el apartado 2 anterior.
+5. Las entidades integrarán los contratos-tipo en los registros previstos en el artículo 32 del Real Decreto 217/2008, de 15 de febrero.
+
+## 6 | Artículo 6. Obligaciones relativas al contenido de los contratos-tipo. | from 2010-06-24
+1. En la redacción de los contratos-tipo se atenderá al Real Decreto Legislativo 1/2007, de 16 de noviembre, por el que se aprueba el texto refundido de la Ley General para la Defensa de los Consumidores y Usuarios y otras leyes complementarias, y a las normas de conducta que se establecen en los artículos 78 y siguientes de la Ley 24/1988, de 28 de julio, del Mercado de Valores, y en sus normas de desarrollo.
+2. La CNMV desarrollará el contenido obligatorio de los contratos-tipo establecidos en el artículo 5.2 detallando, en su caso, para cada tipo de contrato, y entre otras, cuando resulten aplicables, las cuestiones relacionadas con:
+a) La salvaguarda de los instrumentos financieros y los fondos,
+b) La utilización de los instrumentos financieros de los clientes,
+c) El depósito de fondos de los clientes,
+d) Mención al fondo de garantía,
+e) Mención al régimen de incentivos,
+f) Mención a la evaluación de la idoneidad o conveniencia del cliente del capítulo III del Título IV del Real Decreto 217/2008, de 15 de febrero.
+g) La puesta a disposición de valores y fondos de los clientes.
+
+## 7 | Artículo 7. Especialidades relativas a los contrato- tipo para la prestación del servicio de gestión discrecional e individualizada de carteras de inversión. | from 2010-06-24
+1. La CNMV desarrollará el contenido de los contratos-tipo que el gestor de carteras ofrezca a sus clientes, además de lo establecido en el artículo anterior, deberán contener, al menos, lo siguientes aspectos:
+a) Descripción pormenorizada de los criterios generales de inversión acordados entre el cliente y la entidad.
+b) Relación concreta y detallada de los diferentes tipos de operaciones y categorías de los valores o instrumentos financieros sobre los que recaerá la gestión y de los tipos de operaciones que se podrán realizar, en la que se distinguirán, al menos, las de valores de renta variable, de renta fija, otros instrumentos financieros de contado, instrumentos derivados, productos estructurados y financiados. Deberá constar la autorización del cliente en forma separada sobre cada uno de dichos valores, instrumentos o tipos de operación.
+La CNMV podrá establecer categorías adicionales de valores o instrumentos financieros o tipos de operaciones para su inclusión en los contratos a los efectos previstos en el párrafo anterior.
+c) El compromiso del gestor de carteras de realizar una gestión discrecional e individualizada del patrimonio aportado por el cliente. Si se delegara toda o parte de la gestión de la cartera en otra entidad, se informará de ello al cliente, señalando que la delegación no disminuirá la responsabilidad del gestor de carteras ni supondrá alterar las obligaciones y relaciones del gestor de carteras con sus clientes.
+d) Identificación concreta de las cuentas de valores y de efectivo afectas a la gestión.
+e) Mención expresa a que la gestión recaerá exclusivamente y no podrá superar en ningún momento, salvo en los supuestos y límites que establezca la CNMV, la suma de los dos conceptos siguientes:
+1.º El patrimonio aportado inicialmente o en sucesivas ocasiones por el cliente.
+2.º El importe de créditos obtenidos del gestor, si estuviera habilitado para ello, o de un tercero igualmente habilitado con esta finalidad.
+La concesión de crédito por el gestor de cartera exigirá, en todo caso, la previa formalización del correspondiente documento contractual de crédito suscrito por el cliente y el acreditante.
+f) El procedimiento a seguir para que el cliente pueda modificar los criterios generales de inversión.
+g) Mención expresa a la necesidad de recabar autorización previa del cliente para realizar operaciones. En particular, será necesaria esta autorización previa del cliente, en los casos en que la operación o inversión se realice sobre valores o instrumentos financieros emitidos por el gestor o entidades de su grupo o instituciones de inversión colectiva gestionadas por este, o sobre valores o instrumentos financieros en los que el gestor o alguna entidad de su grupo sea asegurador o colocador en una emisión u oferta pública de venta, o sobre valores o instrumentos financieros resultantes de la negociación por cuenta propia del gestor o entidades de su grupo con los titulares de las carteras gestionadas, cuando, por sí, o sumadas a las posiciones de esos mismos valores o instrumentos financieros ya existentes en la cartera gestionada de un cliente, pueda representar más de un 25 por 100 del importe total de la cartera gestionada.
+h) Mención a la existencia y disponibilidad de una política de conflictos de intereses y de gestión de órdenes de la entidad.
+i) Cuando la entidad gestora sea no residente deberá hacerse mención expresa al Fondo de Garantía de Inversiones al que está adscrita, o del sistema alternativo de garantía.
+j) Forma de puesta a disposición del patrimonio de los clientes a la finalización del contrato.
+k) Información y descripción del método de evaluación y comparación que la entidad proponga para que el cliente pueda evaluar el resultado obtenido por la entidad. Si como método de evaluación se utilizara un parámetro de referencia significativo, se indicará el elegido.
+2. Con independencia de las demás causas que, legal o convencionalmente, puedan dar lugar a la finalización del contrato de gestión de carteras, los clientes conservarán en todo momento la facultad de resolverlo unilateralmente, sin perjuicio del derecho de la entidad a percibir las comisiones por las operaciones realizadas pendientes de liquidar en el momento de la resolución del contrato y otros gastos pactados contractualmente.
+Una vez resuelto el contrato, los gestores de carteras dispondrán de un plazo máximo de quince días para rendir y dar razón de las cuentas de la gestión.
+A la finalización del contrato, los gestores de carteras pondrán el patrimonio a disposición de sus clientes en la forma que haya sido prevista en él, previa deducción de las cantidades debidas.
+
+## 9 | Artículo 9. Régimen de publicidad del régimen de tarifas y de los contratos-tipo. | from 2010-06-24
+1. La CNMV pondrá a disposición del público en su página web los folletos informativos sobre tarifas y sus modificaciones que le remitan las entidades, una vez compruebe que se cumplen las condiciones establecidas en esta orden ministerial.
+La CNMV podrá dar la publicidad adicional que estimen pertinente al contenido de los folletos de tarifas.
+2. Las entidades deberán poner a disposición del público los folletos de tarifas vigentes en cada momento y comunicados a la CNMV, así como sus contratos-tipo en todas sus oficinas y representaciones y en su página web. La CNMV podrá establecer los requisitos y condiciones para tal publicidad, así como los requisitos precisos para conseguir la máxima difusión de las informaciones a que se refiere la presente Orden.

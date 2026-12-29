@@ -1,0 +1,5 @@
+# BOE-A-1980-1564 | Ley Orgánica 2/1980, de 18 de enero, sobre regulación de las distintas modalidades de referéndum.
+# as in force on 2026-12-29; last update of the source: 20260629
+
+## 6 | Artículo sexto. | from 1980-01-24
+El referéndum consultivo previsto en el artículo noventa y dos de la Constitución requerirá la previa autorización del Congreso de los Diputados por mayoría absoluta, a solicitud del Presidente del Gobierno. Dicha solicitud deberá contener los términos exactos en que haya de formularse la consulta.

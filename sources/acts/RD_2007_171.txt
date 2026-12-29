@@ -1,0 +1,20 @@
+# BOE-A-2007-5587 | Real Decreto 171/2007, de 9 de febrero, por el que se regula la publicidad de los protocolos familiares.
+# as in force on 2026-12-29; last update of the source: 20251219
+
+## 2 | Artículo 2. Definición de protocolo familiar y su publicidad. | from 2007-04-05
+1. A los efectos de este real decreto se entiende por protocolo familiar aquel conjunto de pactos suscritos por los socios entre sí o con terceros con los que guardan vínculos familiares que afectan una sociedad no cotizada, en la que tengan un interés común en orden a lograr un modelo de comunicación y consenso en la toma de decisiones para regular las relaciones entre familia, propiedad y empresa que afectan a la entidad.
+2. La sociedad sólo podrá publicar un único protocolo, suscrito por sus socios, si bien el mismo puede ser objeto de diversas formas de publicidad. En el supuesto de que el protocolo familiar afecte a varias sociedades, cada una de ellas podrá publicarlo en la parte que le concierna. Publicada la existencia de un protocolo no podrá reflejarse en el Registro Mercantil la constancia de otro diferente si no se expresare en la solicitud que el que pretende su acceso al registro, es una modificación o sustitución del publicado.
+3. La publicidad del protocolo tiene siempre carácter voluntario para la sociedad.
+
+## 3 | Artículo 3. Requisitos de la publicidad de los protocolos familiares. | from 2007-04-05
+1. El órgano de administración será el responsable de la publicación o no del mismo en atención al interés social.
+2. La publicación del protocolo, en la web de la sociedad o en el Registro Mercantil, se ajustará en todo caso, a la normativa que sobre protección de datos personales establece la Ley Orgánica 15/1999, de 13 de diciembre, de protección de datos de carácter personal y legislación complementaria.
+A tal efecto, el órgano de administración deberá contar con el consentimiento expreso de los afectados cuyos datos sean incluidos en el protocolo.
+3. Publicada en cualquier forma prevista en este artículo la existencia de un protocolo familiar éste deberá ser actualizado. A falta de esta actualización se presume la vigencia del protocolo familiar.
+
+## 4 | Artículo 4. Publicidad de los protocolos familiares en el sitio web de la sociedad. | from 2007-04-05
+El órgano de administración de las sociedades mercantiles de personas o de capital no cotizadas, podrá acordar la publicación del protocolo familiar en el sitio web de la sociedad cuyo dominio o dirección de internet conste en el Registro mercantil, conforme a lo previsto en el artículo 9 de la Ley 34/2002, de 11 de julio, de servicios de la sociedad de la información y de comercio electrónico.
+
+## 5 | Artículo 5. Constancia registral de los protocolos. | from 2007-04-05
+1. El órgano de administración también podrá solicitar del Registrador mercantil, mediante instancia con firma legitimada notarialmente, la constancia en la hoja abierta a la sociedad de la existencia del protocolo familiar con reseña identificativa del mismo en el cual se hará constar si el protocolo es accesible en el sitio corporativo o web de la sociedad que conste en la hoja registral.
+2. Si el protocolo familiar se hubiere formalizado en documento público notarial se indicará en la inscripción el Notario autorizante, lugar, fecha y numero del protocolo notarial del mismo. En ningún caso podrá ser exigida por el Registrador la presentación del mismo ni será objeto de calificación su contenido, sin perjuicio de que el Registrador deberá comprobar que es accesible en el sitio a que se refiere el apartado anterior y que no existe otro protocolo anterior, salvo que sea modificación o sustitución de éste y así lo haga constar el órgano de administración.

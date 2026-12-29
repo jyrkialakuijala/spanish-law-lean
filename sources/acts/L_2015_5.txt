@@ -1,0 +1,209 @@
+# BOE-A-2015-4607 | Ley 5/2015, de 27 de abril, de fomento de la financiación empresarial.
+# as in force on 2026-12-29; last update of the source: 20261126
+
+## 1 | Artículo 1. Preaviso por terminación o disminución del flujo de financiación a una pyme. | from 2015-04-29
+1. Las entidades de crédito notificarán por cualquier medio que permita tener constancia de la recepción y con una antelación mínima de tres meses, su intención de no prorrogar o extinguir el flujo de financiación que vengan concediendo a una pyme o de disminuirlo en una cuantía igual o superior al 35 por ciento.
+2. El plazo de tres meses previsto en el apartado anterior se computará atendiendo a la fecha de vencimiento del contrato de crédito de mayor cuantía de los que componen el flujo de financiación.
+3. A efectos de lo previsto en este título, se entenderá por:
+a) Flujo de financiación, el conjunto de contratos de crédito bajo la forma de apertura de crédito, descuento comercial, anticipo, pago aplazado, cesión de créditos o cualesquiera otros que cumplan con una función equivalente de financiación otorgados a una pyme por una misma entidad de crédito.
+b) Prórroga del flujo de financiación, la prórroga de los contratos de financiación o la celebración de unos nuevos, en condiciones y por un importe global similares, teniendo en cuenta las condiciones del mercado.
+c) Disminución en un 35 por ciento o más del flujo de financiación, la prórroga de todos o algunos de los contratos en vigor o la celebración de otros nuevos, cuando las prórrogas o los nuevos contratos que se celebren en un periodo de tiempo de tres meses supongan, en términos agregados, que el importe global de financiación sea inferior en al menos un 35 por ciento con respecto al existente en el momento en el que se debía notificar el preaviso.
+d) Pyme, microempresa, pequeña o mediana empresa de acuerdo con la Recomendación 2003/361/CE de la Comisión, de 6 de mayo de 2003, sobre la definición de microempresas, pequeñas y medianas empresas, incluyendo a las personas físicas que ejercen actividades económicas, de acuerdo con el artículo 1 de la Ley 20/2007, de 11 de julio, del Estatuto del trabajo autónomo.
+4. Se excluyen de la obligación recogida en los apartados 1 y 2 los siguientes supuestos:
+a) Cuando el plazo de duración máximo del flujo de financiación, incluidas las posibles prórrogas de los contratos que lo componen, sea igual o inferior a tres meses.
+b) Cuando la pyme sea declarada judicialmente en concurso de acreedores, cuando se hayan iniciado negociaciones para alcanzar un acuerdo de refinanciación de los previstos en el artículo 71 bis y en la disposición adicional cuarta o un acuerdo extrajudicial de pagos de los previstos en el título X de la Ley 22/2003, de 9 de julio, Concursal.
+c) Cuando la entidad de crédito haya resuelto el contrato por incumplimiento de la pyme de sus obligaciones.
+d) Cuando los contratos que componen el flujo de financiación hayan sido rescindidos de común acuerdo o cuando este no sea prorrogado o sea disminuido en una cuantía igual o superior al 35 por ciento de común acuerdo.
+e) Cuando la entidad de crédito ponga fin a las relaciones de negocio u operaciones con la pyme en virtud de lo previsto en la Ley 10/2010, de 28 de abril, de prevención del blanqueo de capitales y de la financiación del terrorismo.
+f) Cuando la entidad de crédito justifique en razones objetivas que las condiciones financieras de la pyme, o, en su caso, del tercero deudor cuyos créditos han sido cedidos por parte de la pyme a la entidad de crédito, y siempre y cuando la financiación otorgada en base a dichos créditos cedidos represente un importe sustancial al flujo de financiación, han empeorado de manera sobrevenida y significativa durante los tres meses posteriores a la fecha en la que se debería haber realizado la notificación. Esta justificación deberá ser notificada por escrito a la pyme.
+
+## 2 | Artículo 2. Información Financiera-PYME. | from 2015-04-29
+1. Dentro de los diez días hábiles a contar desde el siguiente a la notificación prevista en el artículo anterior, la entidad de crédito proporcionará gratuitamente a la pyme un documento denominado «Información Financiera-PYME» basado en toda la información que hubiere recabado de ella en relación con su flujo de financiación. La información se asentará en los datos históricos a disposición de la entidad de crédito y deberá incluir, al menos, los siguientes elementos:
+a) Las cuatro últimas declaraciones de datos relativas a la pyme, así como las correspondientes al final de cada trimestre de los últimos cinco años anteriores a la notificación, remitidas por la entidad de crédito declarante a la Central de Información de Riesgos conforme a lo dispuesto en la Ley 44/2002, de 22 de noviembre, de Medidas de Reforma del Sistema Financiero, y en sus normas de desarrollo.
+b) Los datos que, en su caso, hayan sido comunicados por la entidad de crédito a aquellas empresas que se dediquen a la prestación de servicios de información sobre la solvencia patrimonial y el crédito previstas en el artículo 29 de la Ley Orgánica 15/1999, de 13 de diciembre, de Protección de Datos de Carácter Personal.
+c) El historial crediticio, que deberá incluir los siguientes datos referidos a los cinco años anteriores a la notificación:
+1.º Una relación de los créditos históricos y vigentes y de los importes pendientes de amortización,
+2.º una relación cronológica de las obligaciones impagadas con sus detalles o, en su defecto, la declaración expresa de que la pyme ha cumplido íntegramente con sus obligaciones,
+3.º un estado de la situación actual de impagos,
+4.º una relación de los concursos de acreedores, acuerdos de refinanciación o extrajudiciales de pagos, embargos, procedimientos de ejecución y otras incidencias judiciales relacionadas con la pyme en los que sea parte la entidad de crédito, y
+5.º una relación de los contratos de seguros vinculados al flujo de financiación. A estos efectos se considerarán seguros asociados los contratados dentro del plazo de 6 meses anteriores o posteriores al perfeccionamiento de cualquiera de los contratos de préstamo o crédito que componen el flujo de financiación o de cualquiera de sus prórrogas.
+d) Extracto de los movimientos realizados durante el último año en los contratos del flujo de financiación de la pyme.
+e) La calificación del riesgo de la pyme en los términos estandarizados que se establezcan de conformidad con lo previsto en el apartado 3 de este artículo.
+2. Sin perjuicio de lo previsto en el apartado anterior para los supuestos de terminación o disminución del flujo de financiación, las pymes tendrán asimismo el derecho a solicitar la Información Financiera-PYME en cualquier momento y de forma incondicionada. En estos casos:
+a) La entidad de crédito podrá exigir a la pyme un precio por este servicio que, en ningún caso, superará el coste de la elaboración y puesta a disposición de la Información Financiera-PYME. El Banco de España podrá fijar el precio máximo a percibir por este servicio.
+b) La entidad de crédito deberá poner dicha información a disposición de la pyme en el plazo de quince días hábiles, a contar desde el día siguiente al de la solicitud.
+3. El Banco de España especificará el contenido y formato de la Información Financiera-PYME. Elaborará un modelo-plantilla que deberán completar las entidades para trasladar esta información de manera clara y fácilmente comprensible.
+Asimismo, el Banco de España establecerá el modelo-plantilla y la metodología para la elaboración del informe estandarizado de evaluación de la calidad crediticia de la pyme al que se refiere el apartado 1.e) de este artículo.
+
+## 3 | Artículo 3. Irrenunciabilidad de los derechos e información contractual. | from 2015-04-29
+Los derechos reconocidos en este capítulo son irrenunciables. Las entidades de crédito deberán incluir en la información contractual referencias a los derechos de las pymes recogidos en los artículos anteriores.
+
+## 4 | Artículo 4. Supervisión y régimen sancionador. | from 2015-04-29
+1. El Banco de España supervisará el cumplimiento de las obligaciones reguladas en este título.
+2. El incumplimiento de las obligaciones previstas en los artículos anteriores tendrá la consideración de infracción grave de conformidad con lo dispuesto en la Ley 10/2014, de 26 de junio, de ordenación, supervisión y solvencia de entidades de crédito, y de infracción leve cuando el incumplimiento sea ocasional o aislado.
+
+## 6 | Artículo 6. Establecimientos financieros de crédito. | from 2015-04-29 | changes 2027-01-25
+1. Podrán constituirse como establecimientos financieros de crédito aquellas empresas que, sin tener la consideración de entidad de crédito y previa autorización del Ministro de Economía y Competitividad, se dediquen con carácter profesional a ejercer una o varias de las siguientes actividades:
+a) La concesión de préstamos y créditos, incluyendo crédito al consumo, crédito hipotecario y financiación de transacciones comerciales.
+b) El «factoring», con o sin recurso, y las actividades complementarias de esta actividad, tales como las de investigación y clasificación de la clientela, contabilización de deudores, y en general, cualquier otra actividad que tienda a favorecer la administración, evaluación, seguridad y financiación de los créditos que les sean cedidos.
+c) El arrendamiento financiero, con inclusión de las siguientes actividades complementarias:
+1.ª Actividades de mantenimiento y conservación de los bienes cedidos.
+2.ª Concesión de financiación conectada a una operación de arrendamiento financiero, actual o futura.
+3.ª Intermediación y gestión de operaciones de arrendamiento financiero.
+4.ª Actividades de arrendamiento no financiero que podrán complementar o no con una opción de compra.
+5.ª Asesoramiento e informes comerciales.
+d) Las de concesión de avales y garantías, y suscripción de compromisos similares.
+e) La concesión de hipotecas inversas, incluyendo las reguladas en la disposición adicional primera de la Ley 41/2007, de 7 de diciembre, por la que se modifica la Ley 2/1981, de 25 de marzo, de Regulación del Mercado Hipotecario y otras normas del sistema hipotecario y financiero, de regulación de las hipotecas inversas y el seguro de dependencia y por la que se establece determinada norma tributaria.
+Asimismo, los establecimientos financieros de crédito podrán desarrollar las demás actividades accesorias que resulten necesarias para el desempeño de las actividades anteriores, en los términos que se prevean en sus Estatutos sociales.
+2. Los establecimientos financieros de crédito que, además de dedicarse a una o varias de las actividades establecidas en el apartado anterior, realicen alguno de los servicios de pago definidos en el artículo 1 de la Ley 16/2009, de 13 de noviembre, de servicios de pago, deberán solicitar autorización administrativa de conformidad con el artículo 11. Estas entidades tendrán la consideración de entidades de pago híbridas y les resultará de aplicación, sin perjuicio de lo previsto en esta Ley, la normativa específica de tales entidades.
+3. Los establecimientos financieros de crédito que, además de dedicarse a una o varias de las actividades establecidas en el apartado 1, emitan dinero electrónico en los términos establecidos en el artículo 1.2 de la Ley 21/2011, de 26 de julio, de dinero electrónico, deberán solicitar autorización administrativa de conformidad con el artículo 11. Estas entidades tendrán la consideración de entidades de dinero electrónico híbridas y les resultará de aplicación, sin perjuicio de lo previsto en esta Ley, la normativa específica de tales entidades.
+4. Los establecimientos financieros de crédito no podrán captar fondos reembolsables del público. No obstante, la captación de fondos reembolsables mediante emisión de valores sujeta a la Ley 24/1988, de 28 de julio, del Mercado de Valores, y sus normas de desarrollo, podrá efectuarse con sujeción a los requisitos y limitaciones que para estos establecimientos se establezcan específicamente.
+Los establecimientos financieros de crédito podrán titulizar sus activos, de acuerdo con lo que prevea la legislación sobre fondos de titulización.
+
+## 15 | Artículo 15. Fondos de titulización y sus compartimentos. | from 2015-04-29
+1. Los fondos de titulización son patrimonios separados, carentes de personalidad jurídica, con valor patrimonial neto nulo, integrados:
+a) En cuanto a su activo, por los derechos de crédito, presentes o futuros, que agrupen de conformidad con lo previsto en el artículo 16 y,
+b) en cuanto a su pasivo, por los valores de renta fija que emitan y por los créditos concedidos por cualquier tercero.
+2. El patrimonio de los fondos de titulización podrá, cuando así esté previsto en la escritura de constitución, dividirse en compartimentos independientes, con cargo a los cuales podrán emitirse valores o asumirse obligaciones de diferentes clases y que podrán liquidarse de forma independiente.
+La parte del patrimonio del fondo de titulización atribuido a cada compartimento responderá exclusivamente de los costes, gastos y obligaciones expresamente atribuidos a ese compartimento y de los costes, gastos y obligaciones que no hayan sido atribuidos expresamente a un compartimento en la proporción que se fije en la escritura pública de constitución del fondo o en la escritura pública complementaria. Los acreedores de un compartimento sólo podrán hacer efectivos sus créditos contra el patrimonio de dicho compartimento.
+
+## 17 | Artículo 17. Transmisión de activos. | from 2015-04-29
+Las transmisiones de activos a un fondo de titulización deberán cumplir los siguientes requisitos:
+a) Tanto el transmitente como, en su caso, el emisor de los valores creados para su incorporación a un fondo de titulización, deberán disponer en el momento de la constitución del fondo de, al menos, cuentas auditadas de los dos últimos ejercicios.
+La Comisión Nacional del Mercado de Valores podrá denegar la constitución de un fondo de titulización cuando el informe de auditoría del último ejercicio del transmitente o emisor de los valores presente salvedades que, a juicio de la misma, pudieran afectar a los activos a titulizar.
+La Comisión Nacional del Mercado de Valores podrá dispensar lo previsto en esta letra o exigir cuentas auditadas de un periodo inferior cuando la entidad transmitente sea de reciente constitución.
+Asimismo, este requisito no resultará de aplicación cuando:
+1.º Los valores emitidos por el fondo no vayan a ser objeto de negociación en un mercado secundario oficial ni en un sistema multilateral de negociación y vayan dirigidos únicamente a inversores cualificados.
+2.º El garante o deudor de los activos objeto de transmisión sea el Estado, una Comunidad Autónoma, una Administración Local o un organismo internacional del que España sea miembro.
+b) El transmitente deberá informar en todas las Memorias anuales acerca de las operaciones de transmisión de derechos de crédito presentes y futuros que afectan a los ejercicios respectivos, incluyendo todo tipo de operaciones que aseguren el buen fin del proceso de cesión.
+c) Las transmisiones de activos al fondo se formalizarán en documento contractual que acredite el negocio.
+d) En toda nueva incorporación de activos a los fondos de titulización, la sociedad gestora entregará a la Comisión Nacional del Mercado de Valores, para su incorporación al registro a que se refiere el artículo 92.o) de la Ley 24/1988, de 28 de julio, del Mercado de Valores, un documento suscrito también por la entidad transmitente y que contendrá:
+1.º Detalle de los activos a incorporar y de sus características, con el mismo grado de concreción con el que se relacionaron los activos agrupados en la escritura pública de constitución del fondo.
+2.º Declaración de que los nuevos activos cumplen los requisitos establecidos en la escritura pública de constitución.
+
+## 20 | Artículo 20. Fondos de titulización cerrados. | from 2015-04-29
+1. Se considerarán fondos de titulización cerrados aquellos en los que sus escrituras de constitución no prevean incorporaciones de activos ni de pasivos después de su constitución.
+Sin perder la consideración anterior, la escritura de constitución de los fondos de titulización cerrados podrá prever un plazo máximo de cuatro meses desde la constitución durante el cual se podrán incorporar activos y pasivos hasta un volumen máximo.
+2. En todo caso, podrán establecerse reglas de sustitución y subsanación de activos en los siguientes supuestos:
+a) Amortización anticipada de los activos agrupados en el fondo.
+b) Subsanación de vicios ocultos de los activos inicialmente integrados, cuando se compruebe con posterioridad a la constitución del fondo que no tienen los atributos previstos en el folleto o en la escritura de constitución.
+3. También se podrá, con la finalidad de cubrir los desfases temporales entre el calendario de los flujos procedentes de los activos incorporados y el de los valores emitidos o los créditos recibidos, adquirir transitoriamente activos de calidad suficiente que no deterioren la calidad crediticia de los pasivos del fondo.
+
+## 46 | Artículo 46. Régimen jurídico de las plataformas de financiación participativa armonizadas por el Derecho de la Unión Europea. | from 2022-11-10
+Las entidades que presten servicios de financiación participativa en España regulados por el Reglamento (UE) 2020/1503 del Parlamento Europeo y del Consejo, de 7 de octubre de 2020, relativo a los proveedores europeos de servicios de financiación participativa para empresas, y por el que se modifican el Reglamento (UE) 2017/1129 y la Directiva (UE) 2019/1937, quedarán sujetas a este Reglamento y a la presente ley.
+Sin perjuicio de su no consideración como valores negociables, a los efectos de la aplicación del Reglamento (UE) 2020/1503 del Parlamento Europeo y del Consejo, de 7 de octubre de 2020, las participaciones en sociedades de responsabilidad limitada se considerarán valores aptos para el desarrollo de las actividades de las plataformas de financiación participativa y de las empresas de servicios de inversión previstos en dicho Reglamento.
+
+## 47 | Artículo 47. Autorización de las plataformas de financiación participativa por la CNMV. | from 2022-11-10
+Toda entidad que tenga intención de prestar servicios de financiación participativa en España regulados por el Reglamento (UE) 2020/1503 del Parlamento Europeo y del Consejo, de 7 de octubre de 2020, y que no haya sido previamente autorizada para prestar servicios de financiación participativa en otro Estado miembro de la Unión Europea solicitará a la CNMV autorización para operar como proveedor de servicios de financiación participativa.
+
+## 48 | Artículo 48. Registro. | from 2022-11-10
+Las plataformas de financiación participativa serán inscritas en el registro correspondiente de la CNMV. Este registro será público y deberá contener los datos actualizados de la denominación social, dirección de dominio de Internet y domicilio social de la plataforma de financiación participativa, así como la identidad de los administradores y una relación de los socios con participación significativa. La inscripción se practicará una vez otorgada la preceptiva autorización y tras su constitución e inscripción en el registro público que corresponda según su naturaleza.
+
+## 49 | Artículo 49. Autoridad nacional competente. | from 2022-11-10
+1. La CNMV será la autoridad nacional competente responsable de desempeñar las funciones y obligaciones previstas en el Reglamento (UE) 2020/1503 del Parlamento Europeo y del Consejo, de 7 de octubre de 2020.
+2. Para el ejercicio de las funciones previstas en el Reglamento (UE) 2020/1503 del Parlamento Europeo y del Consejo, de 7 de octubre de 2020, la CNMV gozará de las facultades previstas en el Texto Refundido de la Ley del Mercado de Valores aprobado por el Real Decreto Legislativo 4/2015, de 23 de octubre, y en el resto del ordenamiento jurídico.
+3. Además de las funciones previstas en el apartado segundo de este artículo, para el ejercicio de las funciones previstas en el Reglamento (UE) 2020/1503 del Parlamento Europeo y del Consejo, de 7 de octubre de 2020, en materia de investigación, la CNMV gozará de las siguientes facultades:
+a) Exigir información y documentos a los proveedores de servicios de financiación participativa y a terceros designados para desempeñar funciones en relación con la prestación de servicios de financiación participativa, y a las personas físicas o jurídicas que los controlan o que son controladas por ellos.
+b) Exigir información a los auditores y a los directivos de los proveedores de servicios de financiación participativa, y de los terceros designados para desempeñar funciones en relación con la prestación de servicios de financiación participativa.
+c) Llevar a cabo inspecciones o investigaciones ⟦in situ⟧ en locales que no sean el domicilio particular de personas físicas, y acceder a los locales para acceder a documentos o datos de cualquier tipo, cuando existan sospechas razonables de que se guardan en ellos documentos u otras informaciones relacionadas con el objeto de una inspección o investigación que pudieran ser relevantes para demostrar una infracción del Reglamento (UE) 2020/1503 del Parlamento Europeo y del Consejo, de 7 de octubre de 2020.
+4. Además de las facultades previstas en el apartado segundo de este artículo, para el ejercicio de las funciones previstas en el Reglamento (UE) 2020/1503 del Parlamento Europeo y del Consejo, de 7 de octubre de 2020, en materia de supervisión, la CNMV gozará de las siguientes facultades:
+a) Suspender una oferta de financiación participativa por un período máximo de diez días hábiles consecutivos, cada vez que existan sospechas fundadas de que se ha infringido el Reglamento (UE) 2020/1503 del Parlamento Europeo y del Consejo, de 7 de octubre de 2020.
+b) Prohibir o suspender las comunicaciones publicitarias, o exigir al proveedor de servicios de financiación participativa o al tercero designado para desempeñar funciones en relación con la prestación de servicios de financiación participativa que cesen o suspendan las comunicaciones publicitarias, por un período máximo de diez días hábiles consecutivos, cada vez que existan sospechas fundadas de que se ha infringido el Reglamento (UE) 2020/1503 del Parlamento Europeo y del Consejo, de 7 de octubre de 2020.
+c) Prohibir una oferta de financiación participativa si se descubre una infracción del Reglamento (UE) 2020/1503 del Parlamento Europeo y del Consejo, de 7 de octubre de 2020, o si se tienen sospechas fundadas de que se va a infringir.
+d) Suspender la prestación de servicios de financiación participativa por un período máximo de diez días hábiles consecutivos, o exigir que lo haga el proveedor de servicios de financiación participativa, cada vez que existan sospechas fundadas de que se ha infringido el Reglamento (UE) 2020/1503 del Parlamento Europeo y del Consejo, de 7 de octubre de 2020.
+e) prohibir la prestación de servicios de financiación participativa si se descubre una infracción del Reglamento (UE) 2020/1503 del Parlamento Europeo y del Consejo, de 7 de octubre de 2020.
+f) Hacer público el hecho de que un proveedor de servicios de financiación participativa o un tercero designado para desempeñar funciones en relación con la prestación de servicios de financiación participativa no cumple sus obligaciones.
+g) Revelar toda la información importante que pueda afectar a la prestación de servicios de financiación participativa, o exigírselo al proveedor de servicios de financiación participativa o al tercero designado para desempeñar funciones en relación con la prestación de servicios de financiación participativa, con el fin de garantizar la protección del inversor o el buen funcionamiento del mercado.
+h) Suspender la prestación de servicios de financiación participativa o exigírselo al proveedor de servicios de financiación participativa o al tercero designado para desempeñar funciones en relación con la prestación de servicios de financiación participativa, cuando la CNMV considere que la situación del proveedor de servicios de financiación participativa es tal que la prestación de servicios de financiación participativa sería perjudicial para los intereses de los inversores.
+i) Transferir los contratos vigentes a otro proveedor de servicios de financiación participativa en el caso de que se revoque la autorización del proveedor de servicios de financiación participativa de conformidad con el artículo 17, apartado 1, párrafo primero, letra c) del Reglamento (UE) 2020/1503 del Parlamento Europeo y del Consejo, de 7 de octubre de 2020, previo acuerdo de los clientes y del proveedor de servicios de financiación participativa receptor. A tal fin la CNMV publicará en un plazo de nueve meses desde la publicación de esta ley una guía en la que se detallará el proceso de cesión de los contratos, detallando el criterio para elegir la plataforma de financiación participativa cesionaria de dichos contratos.
+
+## 51 | Artículo 51. Ficha de datos fundamentales de la inversión. | from 2022-11-10
+1. Los proveedores de servicios de financiación participativa facilitarán a los inversores potenciales toda la información prevista en el artículo 23 del Reglamento (UE) 2020/1503 del Parlamento Europeo y del Consejo, de 7 de octubre de 2020, a través de la elaboración de una ficha de datos fundamentales de la inversión.
+2. La responsabilidad por la información que figura en la ficha de datos fundamentales de la inversión recaerá en el promotor del proyecto o en sus órganos de administración, dirección o supervisión. Las personas responsables de la ficha de datos fundamentales de la inversión se identificarán claramente en la ficha de datos fundamentales de la inversión por su nombre y cargo, si se trata de personas físicas, o por su denominación y domicilio social, si se trata de personas jurídicas, y se adjuntarán sus declaraciones en las que confirmen que, hasta donde alcanza su conocimiento, la información contenida en la ficha de datos fundamentales de la inversión responde a la realidad y no contiene omisiones que puedan afectar a su contenido.
+3. Las personas físicas y jurídicas responsables de la información proporcionada en la ficha de datos fundamentales de la inversión, incluida su posible traducción, responderán civilmente en las siguientes situaciones:
+a) Cuando la información sea engañosa o inexacta.
+b) Cuando la ficha de datos fundamentales de la inversión omita datos fundamentales necesarios para ayudar a los inversores a la hora de considerar la financiación del proyecto de financiación participativa.
+
+## 52 | Artículo 52. Ficha de datos fundamentales de la plataforma. | from 2022-11-10
+1. No obstante lo dispuesto en el artículo 20, los proveedores de servicios de financiación participativa que presten una gestión individualizada de carteras de préstamos elaborarán, de acuerdo con el artículo 24 del Reglamento (UE) 2020/1503 del Parlamento Europeo y del Consejo, de 7 de octubre de 2020, y pondrán a disposición de los inversores potenciales, una ficha de datos fundamentales de la inversión de la plataforma que contenga toda la información prevista en el artículo 24.1 del Reglamento (UE) 2020/1503 del Parlamento Europeo y del Consejo, de 7 de octubre de 2020.
+2. La responsabilidad por la información que figura en la ficha de datos fundamentales de la inversión a nivel de plataforma recaerá en el proveedor de servicios de financiación participativa. Las personas responsables de la ficha de datos fundamentales de la inversión se identificarán claramente en la ficha de datos fundamentales de la inversión a nivel de plataforma por su nombre y cargo, si se trata de personas físicas, o por su denominación y domicilio social, si se trata de personas jurídicas, y se adjuntarán sus declaraciones en las que confirmen que, hasta donde alcanza su conocimiento, la información contenida en la ficha de datos fundamentales de la inversión responde a la realidad y no contiene omisiones que puedan afectar a su contenido.
+3. Las personas físicas y jurídicas responsables de la información proporcionada en la ficha de datos fundamentales de la inversión a nivel de plataforma, incluida su posible traducción, responderán civilmente en las siguientes situaciones:
+a) Cuando la información sea engañosa o inexacta.
+b) Cuando la ficha de datos fundamentales de la inversión omita datos fundamentales necesarios para ayudar a los inversores a la hora de considerar la financiación del proyecto de financiación participativa.
+
+## 53 | Artículo 53. Infracciones por incumplimiento de las obligaciones establecidas en el Reglamento (UE) 2020/1503 del Parlamento Europeo y del Consejo, de 7 de octubre de 2020. | from 2022-11-10
+1. Se considerarán infracciones los incumplimientos de las obligaciones recogidas en los siguientes artículos del Reglamento (UE) 2020/1503 del Parlamento Europeo y del Consejo, de 7 de octubre de 2020:
+a) Artículo 3, sobre la prestación de servicios de financiación participativa.
+b) Artículo 4, sobre la gestión eficaz y prudente.
+c) Artículo 5, sobre los requisitos de diligencia debida.
+d) Artículo 6, apartado 1 a apartado 6, sobre la gestión individualizada de carteras de préstamos.
+e) Artículo 7, apartado 1 a apartado 4, sobre la tramitación de reclamaciones.
+f) Artículo 8, apartado 1 a apartado 6, sobre el conflicto de interés.
+g) Artículo 9, apartados 1, 2 y 3 sobre la externalización.
+h) Artículo 10, sobre la prestación de servicios de custodia de activos de clientes y de servicios de pago.
+i) Artículo 11, sobre los requisitos prudenciales.
+j) Artículo 12, apartado 1, sobre la autorización para operar como proveedor de servicios de financiación participativa.
+k) Artículo 13, apartado 2, sobre las actividades incluidas en la autorización.
+l) Artículo 15, apartados 2 y 3, sobre la supervisión.
+m) Artículo 16, apartado 1, sobre la comunicación de información por los proveedores de servicios de financiación participativa.
+n) Artículo 18, apartados 1 y 4, sobre la prestación transfronteriza de servicios de financiación participativa.
+ñ) Artículo 19, apartados 1 a 6, sobre la información a los clientes.
+o) Artículo 20, apartados 1 y 2, sobre la publicación de la tasa de impago.
+p) Artículo 21, apartados 1 a 7, sobre la prueba inicial de conocimientos y simulación de la capacidad de soportar pérdidas.
+q) Artículo 22, sobre el período de reflexión precontractual.
+r) Artículo 23, apartados 2 a 13, sobre la ficha de datos fundamentales de la inversión.
+s) Artículo 24, sobre la ficha de datos fundamentales de la inversión a nivel de plataforma.
+t) Artículo 25, sobre el tablón de anuncios.
+u) Artículo 26, sobre el acceso a los registros.
+v) Artículo 27, apartados 1 a 3, sobre los requisitos relativos a las comunicaciones publicitarias.
+w) La falta de cooperación o el desacato en relación con una investigación o una inspección o una solicitud con arreglo al artículo 30, apartado 1.
+2. Las infracciones tipificadas en este artículo se considerarán muy graves cuando concurra un alto grado de responsabilidad de la persona responsable, la infracción se haya extendido en el tiempo, se haya puesto en grave riesgo el funcionamiento del mercado o se haya producido graves consecuencias para los intereses de los pequeños inversores, y graves cuando no concurran estas circunstancias.
+3. Constituyen infracciones leves aquellas infracciones de preceptos de este título de obligada observancia que no constituyan infracción grave o muy grave conforme a lo dispuesto en los dos apartados anteriores.
+
+## 54 | Artículo 54. Régimen sancionador. | from 2022-11-10
+1. En el caso de incumplimientos de las obligaciones o prohibiciones previstas en el Reglamento (UE) 2020/1503 del Parlamento Europeo y del Consejo, de 7 de octubre de 2020, que constituyan infracción muy grave, se impondrá al infractor una o varias de las siguientes sanciones:
+a) Multa por importe de hasta la mayor de las siguientes cantidades:
+1.º El triple de los beneficios derivados de la infracción en caso de que puedan determinarse.
+2.º En el caso de una persona jurídica, 700.000 euros, o el 7 por ciento de su volumen de negocios total durante el ejercicio precedente, de acuerdo con los últimos estados financieros disponibles aprobados por el órgano de dirección.
+3.º En el caso de una persona física, 700.000 euros.
+b) Revocación de la autorización.
+c) Prohibición de solicitar la autorización para operar como plataforma de financiación participativa por un plazo no inferior a un año ni superior a cinco.
+d) Prohibición que impida a cualquier miembro del órgano de dirección de la persona jurídica responsable de la infracción o a cualquier otra persona física considerada responsable de la infracción ejercer funciones directivas en proveedores de servicios de financiación participativa por plazo no superior a diez años.
+e) Junto con las sanciones previstas en las letras a), b), c) y d), se podrán adoptar las siguientes sanciones y medidas administrativas:
+1.º Declaración pública en la que consten la persona física o jurídica responsable y la naturaleza de la infracción.
+2.º Requerimiento dirigido a la persona física o jurídica para que ponga fin a su conducta infractora y se abstenga de repetirla.
+2. En el caso de incumplimientos de las obligaciones o prohibiciones previstas en el Reglamento (UE) 2020/1503 del Parlamento Europeo y del Consejo, de 7 de octubre de 2020, que constituyan infracción grave, se impondrá al infractor una o varias de las siguientes sanciones:
+a) Multa por importe de hasta la mayor de las siguientes cantidades:
+1.º El doble de los beneficios derivados de la infracción en caso de que puedan determinarse.
+2.º En el caso de una persona jurídica, 500.000 euros, o el 5 por ciento de su volumen de negocios total durante el ejercicio precedente, de acuerdo con los últimos estados financieros disponibles aprobados por el órgano de dirección.
+3.º En el caso de una persona física, 500.000 euros.
+b) Suspensión de la autorización para operar como plataforma de financiación participativa por un plazo no superior a un año.
+c) Prohibición de solicitar la autorización para operar como plataforma de financiación participativa por un plazo no superior a un año.
+d) Prohibición que impida a cualquier miembro del órgano de dirección de la persona jurídica responsable de la infracción o a cualquier otra persona física considerada responsable de la infracción ejercer funciones directivas en proveedores de servicios de financiación participativa por plazo no superior a un año.
+e) Junto con las sanciones previstas en las letras a), b), c) y d), se podrán adoptar las siguientes sanciones y medidas administrativas:
+1.º Declaración pública en la que consten la persona física o jurídica responsable y la naturaleza de la infracción.
+2.º Requerimiento dirigido a la persona física o jurídica para que ponga fin a su conducta infractora y se abstenga de repetirla.
+3. Cuando la persona jurídica sea una empresa matriz o una filial de una empresa matriz que deba elaborar cuentas consolidadas de conformidad con la Directiva 2013/34/UE del Parlamento Europeo y del Consejo, de 26 de junio de 2013, sobre los estados financieros anuales, los estados financieros consolidados y otros informes afines de ciertos tipos de empresas, por la que se modifica la Directiva 2006/43/CE del Parlamento Europeo y del Consejo, y se derogan las Directivas 78/660/CEE y 83/349/CEE del Consejo, el volumen de negocios total anual pertinente será el volumen de negocios total anual, o el tipo de ingresos correspondientes, conforme a la legislación pertinente de la Unión Europea en materia de contabilidad, de acuerdo con las cuentas consolidadas disponibles más recientes aprobadas por el órgano de dirección de la empresa matriz última.
+
+## 55 | Artículo 55. Régimen jurídico de las plataformas de financiación participativa no armonizadas. | from 2022-11-10
+1. Las entidades que presten servicios de financiación participativa en España regulados por el Reglamento (UE) 2020/1503 del Parlamento Europeo y del Consejo, de 7 de octubre de 2020, pero que no estén sujetas a dicho Reglamento por incurrir en las excepciones previstas en su artículo 1.2.a) o c), se someterán al siguiente régimen jurídico:
+a) Estas entidades prestarán exclusivamente los servicios recogidos en el artículo 1.2.a) o intermediarán exclusivamente ofertas de financiación participativa previstas en el artículo 1.2.c) del Reglamento (UE) 2020/1503 del Parlamento Europeo y del Consejo, de 7 de octubre de 2020.
+b) se someterán íntegramente al régimen jurídico establecido en el Reglamento (UE) 2020/1503 del Parlamento Europeo y del Consejo, de 7 de octubre de 2020 y en esta ley.
+c) En su solicitud de autorización deberán manifestar expresamente su intención de someterse al régimen jurídico previsto en este artículo.
+d) La CNMV será la autoridad competente para desempeñar las funciones y obligaciones previstas en el Reglamento (UE) 2020/1503 del Parlamento Europeo y del Consejo, de 7 de octubre de 2020, respecto de estas entidades.
+e) No podrán prestar servicios de financiación participativa de forma transfronteriza conforme a lo dispuesto en el artículo 18 del Reglamento (UE) 2020/1503 del Parlamento Europeo y del Consejo, de 7 de octubre de 2020.
+f) En su comunicación de información anual a la CNMV conforme al artículo 16 del Reglamento (UE) 2020/1503 del Parlamento Europeo y del Consejo, de 7 de octubre de 2020, deberán especificar para cada proyecto:
+1.º que su promotor es un consumidor según la definición del artículo 2.1 de la Ley 16/2011, de 24 de junio, de contratos de crédito al consumo; o
+2.º que todas las ofertas de financiación participativa intermediadas fueron por un importe superior a 5 millones de euros.
+g) Informarán a sus clientes de que no están autorizadas a prestar sus servicios de financiación participativa de forma transfronteriza. Esta información se incluirá y someterá a los mismos requisitos que la información regulada en el artículo 19 del Reglamento (UE) 2020/1503 del Parlamento Europeo y del Consejo, de 7 de octubre de 2020.
+2. Las entidades a que hace referencia el apartado anterior serán inscritas por la CNMV en un registro específico denominado «Plataformas de Financiación Participativa no armonizadas por la Unión Europea».
+3. A las entidades a las que se refiere este artículo les resultará de aplicación el régimen sancionador previsto en los artículos 53 y 54.
+
+## 56 | Artículo 56. Agrupación de inversores. | from 2022-11-10
+Las plataformas de financiación participativa autorizadas conforme a la presente ley podrán utilizar mecanismos, gestionados por la propia plataforma de financiación participativa, para agrupar a los inversores tales como una sociedad de responsabilidad limitada, cuyo objeto social y única actividad consista en ser tenedora de las participaciones de la empresa en que se invierte o en la concesión de préstamos a dicha empresa, una entidad sujeta a la supervisión de la CNMV, del Banco de España o de la DGSFP, así como otras figuras que se utilicen habitualmente para estos fines en otros países de la Unión Europea. La participación de los inversores en estos mecanismos se podrá realizar por cualquier medio permitido por el mecanismo utilizado y por la legislación aplicable a dicho mecanismo. La agrupación de los inversores a través de estos mecanismos podrá tener lugar una vez finalizada la financiación, siempre que la posibilidad de agrupación se hubiera previsto en los contratos de la PFP con los inversores.
+
+## da-5 | Disposición adicional quinta. Régimen aplicable a las emisiones de obligaciones realizadas por sociedades distintas de las sociedades de capital, asociaciones u otras personas jurídicas. | from 2015-04-29
+1. El importe total de las emisiones de obligaciones tendrá como límite máximo el capital desembolsado, si se trata de sociedades distintas de las sociedades de capital, o la cifra de valoración de sus bienes cuando se trate de asociaciones o de otras personas jurídicas.
+En los casos de que la emisión está garantizada con hipoteca, con prenda de valores, con garantía pública o con aval solidario de entidad de crédito no será aplicable la limitación establecida en el párrafo anterior.
+En el caso de que la emisión esté garantizada con aval solidario de sociedad de garantía recíproca, el límite y demás condiciones del aval quedarán determinados por la capacidad de garantía de la sociedad en el momento de prestarlo, de acuerdo con su normativa específica.
+2. En lo no previsto en esta disposición, resultará de aplicación supletoria, con las modificaciones que resulten necesarias, el título XI del texto refundido de la Ley de Sociedades de Capital, aprobado por el Real Decreto Legislativo 1/2010, de 2 de julio.

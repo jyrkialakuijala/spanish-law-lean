@@ -1,0 +1,186 @@
+# BOE-A-2003-13615 | Ley 20/2003, de 7 de julio, de Protección Jurídica del Diseño Industrial.
+# as in force on 2026-12-29; last update of the source: 20251218
+
+## 1 | Artículo 1. Objeto de la ley. | from 2003-07-09
+1. Esta ley tiene por objeto establecer el régimen jurídico de la protección de la propiedad industrial del diseño.
+2. A los efectos de esta ley se entenderá por:
+a) Diseño: la apariencia de la totalidad o de una parte de un producto, que se derive de las características de, en particular, las líneas, contornos, colores, forma, textura o materiales del producto en sí o de su ornamentación.
+b) Producto: todo artículo industrial o artesanal, incluidas, entre otras cosas, las piezas destinadas a su montaje en un producto complejo, el embalaje, la presentación, los símbolos gráficos y los caracteres tipográficos, con exclusión de los programas informáticos.
+c) Producto complejo: un producto constituido por múltiples componentes reemplazables que permiten desmontar y volver a montar el producto.
+
+## 5 | Artículo 5. Diseños susceptibles de registro. | from 2003-07-09
+Podrán registrarse los diseños que sean nuevos y posean carácter singular.
+
+## 6 | Artículo 6. Novedad. | from 2003-07-09
+1. Se considerará que un diseño es nuevo cuando ningún otro diseño idéntico haya sido hecho accesible al público antes de la fecha de presentación de la solicitud de registro o, si se reivindica prioridad, antes de la fecha de prioridad.
+2. Se considerarán idénticos los diseños cuyas características difieran sólo en detalles irrelevantes.
+
+## 7 | Artículo 7. Carácter singular. | from 2003-07-09
+1. Se considerará que un diseño posee carácter singular cuando la impresión general que produzca en el usuario informado difiera de la impresión general producida en dicho usuario por cualquier otro diseño que haya sido hecho accesible al público antes de la fecha de presentación de la solicitud de registro o, si se reivindica prioridad, antes de la fecha de prioridad.
+2. Para determinar si el diseño posee carácter singular se tendrá en cuenta el grado de libertad del autor para desarrollar el diseño.
+
+## 8 | Artículo 8. Diseños de componentes de productos complejos. | from 2003-07-09
+1. El diseño aplicado o incorporado a un producto que constituya un componente de un producto complejo sólo se considerará que es nuevo y posee carácter singular:
+a) Si el componente, una vez incorporado al producto complejo, sigue siendo visible durante la utilización normal de éste; y b) En la medida en que estas características visibles del componente presenten en sí mismas novedad y carácter singular.
+2. Se entenderá por utilización normal, a efectos de lo previsto en el párrafo a) del apartado anterior, la utilización por el usuario final, sin incluir el mantenimiento, la conservación o la reparación.
+
+## 9 | Artículo 9. Accesibilidad al público. | from 2003-07-09
+1. A efectos de la aplicación de los artículos 6 y 7, se considerará que un diseño ha sido hecho accesible al público cuando haya sido publicado, expuesto, comercializado o divulgado de algún otro modo antes de la fecha de presentación de la solicitud de registro o, si se reivindica prioridad, antes de la fecha de prioridad, salvo que estos hechos, razonablemente, no hayan podido llegar a ser conocidos en el curso normal de los negocios por los círculos especializados del sector de que se trate que operen en la Unión Europea.
+2. No se considerará que el diseño ha sido hecho accesible al público por el simple hecho de haber sido comunicado a un tercero bajo condiciones tácitas o expresas de confidencialidad.
+
+## 10 | Artículo 10. Divulgaciones inocuas. | from 2003-07-09
+1. Para la aplicación de los artículos 6 y 7 no se tendrá en cuenta la divulgación del diseño realizada:
+a) Por el autor, su causahabiente, o un tercero como consecuencia de la información facilitada o de los actos realizados por el autor o su causahabiente; y b) Durante el período de doce meses que preceda a la fecha de presentación de la solicitud o, si se reivindica prioridad, a la fecha de prioridad.
+2. Lo dispuesto en el apartado anterior será también de aplicación cuando la divulgación del diseño sea consecuencia de un abuso frente al autor o su causahabiente.
+
+## 11 | Artículo 11. Diseños impuestos por su función técnica y diseños de interconexiones. | from 2003-07-09
+1. El registro del diseño no conferirá derecho alguno sobre las características de apariencia del producto que estén dictadas exclusivamente por su función técnica.
+2. El registro del diseño no conferirá derecho alguno sobre las características de apariencia del producto que hayan de ser necesariamente reproducidas en su forma y dimensiones exactas para permitir que el producto al que se aplique o incorpore el diseño pueda ser conectado mecánicamente a otro producto, adosado, o puesto en su interior o en torno al mismo, al objeto de que cada uno de ellos pueda cumplir su función.
+3. No obstante lo dispuesto en el apartado anterior los derechos derivados del registro se reconocerán sobre los diseños que permitan el ensamble o la conexión múltiple de productos intercambiables dentro de un sistema modular y cumplan las condiciones establecidas en los artículos 6 y 7.
+
+## 12 | Artículo 12. Prohibiciones de registro. | from 2003-07-09
+No se registrarán los diseños contrarios al orden público o a las buenas costumbres.
+
+## 13 | Artículo 13. Causas de denegación. | from 2003-07-09
+De oficio, cuando así lo disponga esta ley, o mediando oposición, en los casos y bajo las condiciones establecidas en su título IV, el registro del diseño será denegado, o si hubiere sido concedido será cancelado cuando:
+a) Lo solicitado como diseño no se ajuste a lo definido como tal en esta ley.
+b) El diseño no cumpla alguno de los requisitos de protección establecidos en los artículos 5 a 12 de esta ley.
+c) El solicitante no tenga derecho a obtenerlo conforme a los artículos 14 y 15 de esta ley y así se haya declarado mediante resolución judicial firme.
+d) El diseño solicitado sea incompatible con un diseño protegido en España en virtud de una solicitud o de un registro que tenga una fecha de presentación o de prioridad anterior, pero que haya sido hecho accesible al público después de la fecha de presentación o de prioridad del diseño posterior.
+e) El diseño suponga un uso indebido de algunos de los elementos que figuran en el artículo 6 ter del Convenio de París, o de distintivos, emblemas y blasones distintos de los contemplados en el artículo 6 ter, que sean de interés público como el escudo, la bandera y otros emblemas de España, sus comunidades autónomas, sus municipios, provincias u otras entidades locales, a menos que medie la debida autorización.
+f) El diseño incorpore una marca u otro signo distintivo anteriormente protegido en España cuyo titular tenga derecho, en virtud de dicha protección, a prohibir el uso del signo en el diseño registrado.
+g) El diseño suponga un uso no autorizado de una obra protegida en España por un derecho de propiedad intelectual.
+
+## 14 | Artículo 14. Derecho al registro. | from 2003-07-09
+1. El derecho a registrar el diseño pertenece al autor o a su causahabiente.
+2. Cuando el diseño haya sido realizado por varias personas conjuntamente, el derecho a registrar el diseño pertenecerá en común a todas ellas en la proporción que determinen. En defecto de pacto contractual al respecto, y sin perjuicio de lo dispuesto en el artículo 58 de esta ley, se aplicarán las normas establecidas en el Código Civil para la comunidad de bienes.
+3. Si un mismo diseño ha sido creado por distintas personas de forma independiente, el derecho a registrar el diseño pertenecerá a aquél cuya solicitud de registro tenga una fecha anterior de presentación en España, siempre que dicho registro llegue a ser concedido.
+4. En los procedimientos ante la Oficina Española de Patentes y Marcas se presumirá que el solicitante tiene derecho a registrar el diseño.
+
+## 15 | Artículo 15. Diseños creados en el marco de una relación de empleo o de servicios. | from 2003-07-09
+Cuando el diseño haya sido desarrollado por un empleado en ejecución de sus funciones o siguiendo las instrucciones del empresario o empleador, o por encargo en el marco de una relación de servicios, el derecho a registrar el diseño corresponderá al empresario o a la parte contractual que haya encargado la realización del diseño, salvo que en el contrato se disponga otra cosa.
+
+## 16 | Artículo 16. Reivindicación de la titularidad del diseño solicitado o registrado. | from 2003-07-09
+1. Si el diseño hubiere sido solicitado o registrado por quien no tenía derecho a su registro según los artículos 14 o 15, la persona legitimada conforme a dichos artículos podrá reivindicar que le sea reconocida y transferida la titularidad registral, sin perjuicio de cualesquiera otros derechos o acciones que pudieran corresponderle.
+También podrá quien tuviere derecho a la cotitularidad del diseño reivindicar su reconocimiento e inscripción como cotitular en el Registro de Diseños.
+2. Las acciones encaminadas al reconocimiento de los derechos mencionados en el apartado anterior deberán ejercitarse antes de que transcurran tres años contados desde la fecha de publicación del registro del diseño en el "Boletín Oficial de la Propiedad Industrial". Este plazo no será aplicable cuando la persona no legitimada haya actuado de mala fe al solicitar el registro o al adquirir los derechos reivindicados.
+
+## 43 | Artículo 43. Duración de la protección. | from 2003-07-09
+El registro del diseño se otorgará por cinco años contados desde la fecha de presentación de la solicitud de registro, y podrá renovarse por uno o más períodos sucesivos de cinco años hasta un máximo de 25 años computados desde dicha fecha.
+
+## 44 | Artículo 44. Renovación. | from 2003-07-09
+1. La renovación se acordará a solicitud del titular del registro o de su causahabiente, quien deberá acreditar esta cualidad en la forma que se disponga reglamentariamente, y deberá ir acompañada del justificante de pago de la tasa de renovación.
+2. La solicitud de renovación se presentará ante la Oficina Española de Patentes y Marcas o los órganos a que se refiere el artículo 20. Si la solicitud no fuera presentada ante la Oficina Española de Patentes y Marcas, el órgano que la reciba se la remitirá, junto con la documentación que se acompañe, en el plazo de cinco días.
+3. La solicitud se presentará, acompañada del justificante del pago de la tasa de renovación, dentro de los seis meses anteriores a la terminación del correspondiente período de vigencia. En su defecto, podrá hacerse todavía de forma válida en un plazo de seis meses desde la finalización del mismo, con la obligación de abonar, de forma simultánea, un recargo del 25 por ciento de la cuota si el ingreso tiene lugar durante los tres primeros meses, y de un 50 por ciento si se efectúa dentro de los tres siguientes.
+4. Si la tasa de renovación o, en su caso, los recargos, no fueran abonados en su totalidad, se concederá la renovación para los diseños cuya tasa de renovación, incluidos los recargos, haya sido totalmente pagada. En defecto de indicación expresa del solicitante, las tasas se aplicarán a los diseños siguiendo el orden en que aparezcan en la solicitud de renovación o, en su defecto, en el Registro de Diseños.
+5. La renovación, que será inscrita en el Registro de Diseños y publicada en el "Boletín Oficial de la Propiedad Industrial", surtirá efectos desde el día siguiente al de la fecha de expiración del período de duración o de renovación anterior.
+6. Si la renovación fuera denegada se reembolsará, a petición del interesado, el 75 por ciento de la tasa de renovación pagada.
+
+## 45 | Artículo 45. Contenido del derecho sobre el diseño registrado. | from 2003-07-09
+El registro del diseño conferirá a su titular el derecho exclusivo a utilizarlo y a prohibir su utilización por terceros sin su consentimiento. A estos efectos se entenderá por utilización la fabricación, la oferta, la comercialización, la importación y exportación o el uso de un producto que incorpore el diseño, así como el almacenamiento de dicho producto para alguno de los fines mencionados.
+
+## 46 | Artículo 46. Producción de efectos y protección provisional. | from 2003-07-09
+1. El derecho conferido por el diseño registrado produce sus efectos desde la fecha de su publicación. No obstante, la solicitud de registro del diseño confiere a su titular una protección provisional frente a quien, aun antes de la publicación del diseño registrado, se le hubiere notificado fehacientemente la presentación de la solicitud y el contenido de ésta.
+2. La protección provisional confiere el derecho a exigir una indemnización razonable de cualquier tercero que entre la fecha de presentación de la solicitud de registro y la fecha de publicación del diseño registrado, hubiera llevado a cabo una utilización del diseño que después de ese período quedaría prohibida.
+3. Se entiende que la solicitud de registro del diseño y el diseño registrado no han producido nunca los efectos previstos en este título cuando la solicitud haya sido retirada o denegada, o el registro del diseño haya sido cancelado por estimación de una oposición o de un recurso.
+4. La protección provisional sólo podrá reclamarse después de la publicación del registro del dibujo o modelo.
+
+## 47 | Artículo 47. Alcance de la protección. | from 2003-07-09
+1. La protección conferida por el diseño registrado se extenderá a cualquier diseño que no produzca en el usuario informado una impresión general diferente.
+2. Para determinar el alcance de la protección se tendrá en cuenta el margen de libertad del autor al realizar el diseño.
+
+## 48 | Artículo 48. Excepciones a los derechos conferidos por el diseño registrado. | from 2003-07-09
+Los derechos conferidos por el diseño registrado no se extienden a:
+a) Los actos realizados en un ámbito privado y con fines no comerciales.
+b) Los actos realizados con fines experimentales.
+c) Los actos de reproducción del diseño realizados con fines ilustrativos o docentes, siempre que dichos actos no sean contrarios a los usos comerciales leales, no perjudiquen indebidamente la explotación normal del diseño y se mencione la fuente de éstos.
+d) El equipamiento y labores de reparación de buques y aeronaves matriculados en otro país cuando entren temporalmente en España o la importación de piezas de recambio y accesorios destinados a su reparación.
+
+## 49 | Artículo 49. Agotamiento del derecho. | from 2003-07-09
+Los derechos conferidos por el diseño registrado no se extienden a los actos relativos a un producto que incorpore un diseño comprendido en el ámbito de protección de aquél cuando dicho producto haya sido puesto en el comercio en el Espacio Económico Europeo por el titular del diseño registrado o con su consentimiento.
+
+## 50 | Artículo 50. Derechos derivados de la utilización anterior. | from 2003-07-09
+1. El titular de un diseño registrado no tiene derecho a impedir que quienes con anterioridad a la fecha de presentación o, en su caso, de prioridad de la solicitud de registro, demuestren que han comenzado a explotar de buena fe en España un diseño que esté comprendido en el ámbito de protección del registrado y no sea copia del mismo, o que han efectuado preparativos serios y efectivos para ello, prosigan o inicien dicha explotación en la misma forma y con la misma finalidad para la que hubieran empezado a utilizarlo o realizado los preparativos.
+2. El derecho basado en el uso anterior no habilitará a conceder licencias de explotación sobre el diseño, y sólo podrá ser transferido con la empresa o sección de la empresa en cuyo marco se haya iniciado la explotación o realizado los preparativos.
+3. Los derechos conferidos por el diseño registrado no se extienden a los actos relativos al producto que incorpore un diseño comprendido dentro del ámbito de protección de aquél cuando dicho producto haya sido lícitamente comercializado en el Espacio Económico Europeo por la persona que disfruta del derecho reconocido en este artículo.
+
+## 53 | Artículo 53. Acciones civiles que puede ejercitar el titular del diseño registrado. | from 2006-06-07
+1. En especial, el titular del diseño registrado cuyo derecho sea lesionado podrá reclamar en la vía civil:
+a) La cesación de los actos que violen su derecho.
+b) La indemnización de los daños y perjuicios sufridos.
+c) La adopción de las medidas necesarias para evitar que prosiga la actividad infractora y, en particular, que se retiren del tráfico económico los productos en los que se haya materializado la violación de su derecho y el embargo o la destrucción de los medios principalmente destinados a cometer la infracción. Estas medidas se ejecutarán a expensas del infractor, salvo que se aleguen razones fundadas para que no sea así.
+d) La destrucción, o la cesión con fines humanitarios si fuere posible, a elección del actor y a costa del condenado, de los productos a que se refiere el apartado anterior, salvo que la naturaleza del producto permita impedir la continuación de la actividad infractora eliminando el diseño sin afectar sustancialmente al producto, o a juicio del tribunal, la destrucción o cesión de los productos infractores resulte una medida claramente desproporcionada y existan otras alternativas menos gravosas para evitar que prosiga o se reanude la violación del derecho del titular del diseño.
+e) Alternativamente, la entrega de los medios o de los objetos a que se refieren los párrafos c) y d) del apartado 1, a precio de coste y a cuenta de su correspondiente indemnización de daños y perjuicios, cuando sea posible y esta medida resulte proporcionada teniendo en cuenta las circunstancias de la infracción apreciadas por el tribunal. Si su valor excediera del importe de la indemnización concedida, el titular del diseño deberá compensar a la otra parte por el exceso.
+f) La publicación de la sentencia a costa del infractor mediante anuncios y notificaciones a las personas interesadas.
+2. Lo dispuesto en el apartado anterior no se aplicará a los objetos adquiridos de buena fe para uso personal.
+3. Las medidas contempladas en los párrafos a) y c) del apartado 1 de este artículo podrán también solicitarse, cuando sean apropiadas, contra los intermediarios a cuyos servicios recurra un tercero para infringir derechos reconocidos en esta ley, aunque los actos de dichos intermediarios no constituyan en sí mismos una infracción, sin perjuicio de lo dispuesto en la Ley 34/2002, de 11 de julio, de servicios de la sociedad de la información y de comercio electrónico. Dichas medidas habrán de ser objetivas, proporcionadas y no discriminatorias.
+
+## 54 | Artículo 54. Presupuestos de la indemnización de daños y perjuicios. | from 2003-07-09
+1. Quienes sin consentimiento del titular del derecho fabriquen o importen objetos que incorporen un diseño comprendido dentro del ámbito de protección del registrado, así como los responsables de la primera comercialización de éstos, estarán obligados, en todo caso, a responder de los daños y perjuicios causados.
+2. Todos aquellos que realicen cualquier otro acto de explotación no autorizada del diseño registrado sólo estarán obligados a indemnizar los daños y perjuicios causados si hubieran sido advertidos fehacientemente por el titular del mismo acerca de la existencia de éste, convenientemente identificado, y de su violación, con el requerimiento de que cesen en la misma, o cuando en su actuación hubiere mediado culpa o negligencia.
+
+## 55 | Artículo 55. Cálculo de los daños y perjuicios e indemnizaciones coercitivas. | from 2006-06-07
+1. La indemnización de daños y perjuicios comprenderá no sólo las pérdidas sufridas, sino también las ganancias dejadas de obtener por el titular del diseño a causa de la violación de su derecho. El titular del diseño registrado también podrá exigir la indemnización del perjuicio causado al prestigio del diseño por el infractor, especialmente por una realización defectuosa de los productos ilícitamente comercializados, la realización defectuosa de las imitaciones o las condiciones en que haya tenido lugar su comercialización. Asimismo, la cuantía indemnizatoria podrá incluir, en su caso, los gastos de investigación en los que se haya incurrido para obtener pruebas razonables de la comisión de la infracción objeto del procedimiento judicial.
+2. Para fijar la indemnización por daños y perjuicios se tendrá en cuenta, a elección del perjudicado:
+a) Las consecuencias económicas negativas, entre ellas los beneficios que el titular habría obtenido de la explotación del diseño si no hubiera tenido lugar la violación de su derecho y los beneficios obtenidos por el infractor como consecuencia de la violación del derecho del titular del diseño registrado.
+En el caso de daño moral procederá su indemnización, aun no probada la existencia de perjuicio económico.
+b) La cantidad que como precio el infractor hubiera debido de pagar al titular del diseño por la concesión de una licencia que le hubiera permitido llevar a cabo la explotación del diseño conforme a derecho.
+3. Para la fijación de la indemnización se tendrá en cuenta especialmente la importancia económica del diseño y su incidencia en la demanda del producto que lo incorpora, su notoriedad e implantación en el mercado y el número y clases de licencias concedidas en el momento en que comenzó la actividad infractora. En caso de daño al prestigio del diseño se atenderá, además, a las circunstancias de la infracción, gravedad de la lesión y grado de difusión en el mercado de los productos infractores.
+4. Para fijar la cuantía de los daños y perjuicios sufridos, el titular del diseño podrá exigir, de conformidad con lo previsto en el artículo 256.1.9.º y en el artículo 328 de la Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil, la exhibición de los documentos del presunto responsable de la vulneración del derecho, que puedan servir para aquella finalidad.
+5. El titular del diseño registrado cuya violación hubiera sido declarada judicialmente tendrá, en todo caso y sin necesidad de prueba adicional alguna, derecho a percibir en concepto de indemnización de daños y perjuicios el uno por ciento de la cifra de negocios realizada por el infractor con los productos que incorporen el diseño protegido. El titular del diseño podrá exigir, además, una indemnización mayor si prueba que la infracción de su derecho le ocasionó daños o perjuicios superiores, de acuerdo con lo dispuesto en los artículos anteriores.
+6. Cuando se condene a la cesación de los actos de violación de un diseño registrado, el tribunal fijará una indemnización coercitiva de cuantía determinada no inferior a 600 euros por día transcurrido hasta que se produzca la cesación efectiva de la infracción. El importe de esta indemnización y el día a partir del cual surgirá la obligación de indemnizar se fijará en ejecución de sentencia.
+
+## 56 | Artículo 56. Limitaciones al ejercicio de las acciones. | from 2003-07-09
+El titular del diseño no podrá ejercitar las acciones establecidas en este título frente a quienes utilicen los objetos que hayan sido introducidos en el comercio por personas que le hayan indemnizado en forma adecuada los daños y perjuicios causados.
+
+## 57 | Artículo 57. Prescripción de acciones civiles. | from 2003-07-09
+1. Las acciones civiles derivadas de la violación del derecho sobre el diseño registrado prescriben a los cinco años contados desde el día en que pudieron ejercitarse.
+2. La indemnización de los daños y perjuicios solamente podrá exigirse en relación con los actos de infracción realizados durante los cinco años anteriores a la fecha en que se ejercite la correspondiente acción.
+
+## 58 | Artículo 58. Régimen de cotitularidad. | from 2003-07-09
+1. Cuando la solicitud de registro o el diseño registrado pertenezcan proindiviso a varias personas, la comunidad resultante se regirá por lo acordado entre las partes, en su defecto por lo dispuesto en este artículo y en último término por las normas de derecho común sobre la comunidad de bienes.
+2. Cada uno de los cotitulares por sí solo podrá:
+a) Disponer de la parte que le corresponda notificándolo a los demás comuneros, que podrán ejercitar los derechos de tanteo y retracto en el plazo de un mes a contar desde la notificación en el caso del derecho de tanteo o desde la inscripción de la cesión en el registro de diseños, en el caso del derecho de retracto.
+b) Explotar por sí mismo el diseño, previa notificación a los demás cotitulares.
+c) Realizar los actos necesarios para la conservación de la solicitud o del registro.
+d) Ejercitar acciones civiles o criminales contra quienes infrinjan los derechos derivados del diseño registrado, notificándolo a los demás cotitulares a fin de que éstos puedan sumarse a la acción y para que contribuyan al pago de los gastos habidos.
+3. La concesión de licencias a terceros para explotar el diseño requerirá el acuerdo de la mayoría de los partícipes en los términos previstos en el artículo 398 del Código Civil.
+
+## 59 | Artículo 59. Principios generales. | from 2003-07-09
+1. Los derechos derivados de la solicitud o del registro del diseño podrán transmitirse, darse en garantía o ser objeto de otros derechos reales, licencias, opciones de compra, embargos, otros negocios jurídicos o medidas que resulten del procedimiento de ejecución. En el supuesto de que se constituya una hipoteca mobiliaria, ésta se regirá por sus disposiciones específicas y se inscribirá en la sección cuarta del Registro de Bienes Muebles con notificación de dicha inscripción a la Oficina Española de Patentes y Marcas para su anotación en el Registro de Diseños. A estos efectos ambos registros estarán coordinados para comunicarse telemáticamente los gravámenes sobre diseños inscritos o anotados en ellos.
+2. Los actos jurídicos contemplados en el apartado anterior, cuando se realicen inter vivos deberán constar por escrito para que sean válidos, y sólo podrán oponerse frente a terceros de buena fe una vez inscritos en el Registro de Diseños.
+3. Inscrito en el Registro de Diseños alguno de los derechos o gravámenes contemplados en el apartado 1, no podrá inscribirse ningún otro de igual o anterior fecha que resulte opuesto o incompatible con aquél. Si sólo se hubiere anotado la solicitud de inscripción, tampoco podrá inscribirse ningún otro derecho o gravamen incompatible hasta que se resuelva aquélla.
+4. La solicitud de inscripción que acceda primeramente al órgano competente será preferente sobre las que accedan con posterioridad, practicándose las operaciones registrales correspondientes según el orden de presentación.
+5. El Registro de Diseños es público. La publicidad se hará efectiva, previo pago de las tasas o precios públicos correspondientes, mediante el acceso individualizado a las bases de datos, suministro de listados informáticos, consulta autorizada de los expedientes, obtención de copias de los mismos y certificaciones, y de forma gratuita, conforme a lo previsto en la disposición adicional undécima de la Ley 17/2001, de 7 de diciembre, de Marcas.
+
+## 60 | Artículo 60. Licencias. | from 2003-07-09
+1. Tanto el diseño solicitado como el registrado podrán ser objeto de licencias, para todo o parte del territorio español, en su totalidad o en alguna de las facultades que integran el derecho exclusivo, para todas o parte de sus posibles aplicaciones.
+2. Las licencias podrán ser exclusivas o no exclusivas. Se entenderá, salvo pacto en contrario, que la licencia no es exclusiva y que el otorgante podrá conceder otras licencias y explotar por sí mismo el diseño.
+3. La licencia exclusiva impide el otorgamiento de otras licencias y el otorgante de la licencia sólo podrá explotar el diseño si en el contrato se hubiere reservado expresamente ese derecho.
+4. Los derechos conferidos por diseño registrado podrán ser ejercitados frente a cualquier titular de la licencia que viole alguna de las limitaciones establecidas en el contrato relativas a la duración, la forma del diseño, la modalidad de explotación o la naturaleza y calidad de los productos a que se aplique el diseño.
+5. Salvo pacto en contrario, el titular de una licencia tendrá derecho a explotar el diseño durante toda la duración del registro, incluidas las renovaciones, en todo el territorio español y para todas sus aplicaciones.
+6. El titular de una licencia no podrá cederla a terceros ni conceder sublicencias, a no ser que se hubiere convenido lo contrario.
+
+## 61 | Artículo 61. Legitimación del titular de la licencia. | from 2003-07-09
+1. Salvo que el contrato de licencia disponga otra cosa, el titular de la licencia sólo podrá ejercitar en su propio nombre las acciones que se reconocen al titular del diseño frente a terceros con autorización expresa de dicho titular. Sin embargo, el titular de una licencia exclusiva podrá requerir fehacientemente al titular del diseño para que entable la acción judicial correspondiente.
+Si el titular del diseño se negare o no ejercitase la oportuna acción dentro del plazo de tres meses, podrá el titular de la licencia exclusiva entablarla en su propio nombre, acompañando el requerimiento efectuado. Con anterioridad al transcurso del plazo mencionado, el titular de la licencia podrá pedir al juez la adopción de medidas cautelares urgentes cuando justifique la necesidad de las mismas para evitar un daño importante, con presentación del referido requerimiento.
+2. Tanto el otorgante de la licencia, como el titular de la licencia que ejercite una acción en virtud de lo dispuesto en el apartado anterior, deberán notificarse recíprocamente esta circunstancia. El titular del diseño podrá personarse e intervenir en el procedimiento iniciado por el titular de la licencia.
+Cuando el titular del diseño ejercite la acción, el titular de la licencia también estará facultado para intervenir en el procedimiento al objeto de reclamar la correspondiente indemnización.
+
+## 62 | Artículo 62. Responsabilidad del transmitente y del otorgante de la licencia. | from 2003-07-09
+1. Quien transmita a título oneroso los derechos derivados de la solicitud o del registro del diseño u otorgue una licencia sobre los mismos responderá, salvo pacto en contrario, si posteriormente se declarara que carecía de la titularidad o de las facultades necesarias para la realización del negocio de que se trate. Será nulo todo pacto de exclusión o limitación de responsabilidad si el transmitente u otorgante hubiese actuado de mala fe.
+2. Cuando se cancele el registro del diseño como resultado de una oposición, de un recurso, o del ejercicio de una acción de nulidad, se aplicará lo dispuesto en el apartado 2 del artículo 68, a no ser que se hubiere pactado una responsabilidad mayor para el transmitente o el otorgante.
+3. Las acciones a que se refieren los apartados anteriores prescribirán a los seis meses contados desde la fecha de la resolución definitiva o de la sentencia firme que les sirva de fundamento. Serán de aplicación a las mismas las normas del Código Civil sobre saneamiento por evicción.
+
+## 65 | Artículo 65. Causas de nulidad. | from 2003-07-09
+1. El registro del diseño podrá declararse nulo mediante sentencia firme, procediéndose a su cancelación, cuando esté incurso en alguno de los supuestos contemplados en el artículo 13 de esta ley como causas de denegación de registro.
+2. La acción de nulidad podrá ejercitarse durante la vigencia del registro y durante los cinco años siguientes a su caducidad o extinción.
+
+## da-10 | Disposición adicional décima. Compatibilidad de la protección. | from 2003-07-09
+La protección que se reconoce en esta ley al diseño industrial será independiente, acumulable y compatible con la que pueda derivarse de la propiedad intelectual cuando el diseño de que se trate presente en sí mismo el grado de creatividad y de originalidad necesario para ser protegido como obra artística según las normas que regulan la propiedad intelectual.
+
+## dt-3 | Disposición transitoria tercera. Diseños de componentes de productos complejos. | from 2003-07-09
+1. La protección de los diseños de componentes de productos complejos se regirá por lo dispuesto en esta ley. No obstante, y en tanto no se incorporen al ordenamiento interno español las modificaciones de la Directiva 98/71/CE del Parlamento Europeo y del Consejo, de 13 de octubre de 1998, sobre protección jurídica de los dibujos y modelos, que se adopten en cumplimiento de lo previsto en el artículo 14 de la misma, los derechos conferidos por el diseño registrado no podrán ser ejercitados para impedir la utilización de diseños de componentes de un producto complejo, siempre que:
+a) El producto al que se haya incorporado el diseño sea un componente de un producto complejo de cuya apariencia dependa el diseño protegido.
+b) El objeto de tal utilización sea permitir la reparación del producto complejo para restituir su apariencia original.
+2. Se considerará utilización del diseño a estos efectos la realización de cualquiera de los actos enumerados en el artículo 45 de esta ley.

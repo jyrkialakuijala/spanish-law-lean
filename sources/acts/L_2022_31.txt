@@ -1,0 +1,20 @@
+# BOE-A-2022-22128 | Ley 31/2022, de 23 de diciembre, de Presupuestos Generales del Estado para el año 2023.
+# as in force on 2026-12-29; last update of the source: 20261216
+
+## 44 | Artículo 44. Revalorización de las pensiones no contributivas y otras prestaciones de la Seguridad Social. | from 2023-01-01
+Uno. Para el año 2023, la cuantía de las pensiones de jubilación e invalidez del sistema de la Seguridad Social, en su modalidad no contributiva, se incrementará en un porcentaje igual al valor medio de las tasas de variación interanual expresadas en tanto por ciento del Índice de Precios al Consumo de los doce meses previos a diciembre de 2022.
+Dos. Para el año 2023, se establece un complemento para las pensiones no contributivas, fijado en 525 euros anuales, para el pensionista que acredite fehacientemente carecer de vivienda en propiedad y tener, como residencia habitual, una vivienda alquilada al pensionista cuyo propietario no tenga con él relación de parentesco hasta tercer grado, ni sea cónyuge o persona con la que constituya una unión estable y conviva con análoga relación de afectividad a la conyugal. En el caso de unidades familiares en las que convivan varios perceptores de pensiones no contributivas, solo podrá percibir el complemento el titular del contrato de alquiler o, de ser varios, el primero de ellos.
+Las normas para el reconocimiento de este complemento serán las establecidas en el Real Decreto 1191/2012, de 3 de agosto, por el que se establecen normas para el reconocimiento del complemento de pensión para el alquiler de vivienda a favor de los pensionistas de la Seguridad Social en su modalidad no contributiva, entendiéndose que las referencias hechas al año 2012, deben considerarse realizadas al año 2023.
+Tres. Las prestaciones de orfandad causadas por violencia contra la mujer, previstas en el tercer párrafo del artículo 224.1 del texto refundido de la Ley General de la Seguridad Social, aprobado por el Real Decreto Legislativo 8/2015, de 30 de octubre, experimentarán en 2023 un incremento igual al que se apruebe para el salario mínimo interprofesional para dicho año.
+
+## da-42 | Disposición adicional cuadragésima segunda. Interés legal del dinero. | from 2023-01-01
+Uno. De conformidad con lo dispuesto en el artículo 1 de la Ley 24/1984, de 29 de junio, sobre modificación del tipo de interés legal del dinero, este queda establecido en el 3,25 por ciento hasta el 31 de diciembre del año 2023.
+Dos. Durante el mismo periodo, el interés de demora a que se refiere al artículo 26.6 de la Ley 58/2003, de 17 de diciembre, General Tributaria, será el 4,0625 por ciento.
+Tres. Durante el mismo periodo, el interés de demora a que se refiere el artículo 38.2 de Ley 38/2003, de 17 de noviembre, General de Subvenciones, será el 4,0625 por ciento.
+
+## da-90 | Disposición adicional nonagésima. Determinación del indicador público de rentas de efectos múltiples (IPREM) para 2023. | from 2023-01-01
+De conformidad con lo establecido en el artículo 2.2 del Real Decreto-ley 3/2004, de 25 de junio, para la racionalización de la regulación del salario mínimo interprofesional y para el incremento de su cuantía, el indicador público de renta de efectos múltiples (IPREM) tendrá las siguientes cuantías durante 2023:
+a) El IPREM diario, 20 euros.
+b) El IPREM mensual, 600 euros.
+c) El IPREM anual, 7.200 euros.
+d) En los supuestos en que la referencia al salario mínimo interprofesional ha sido sustituida por la referencia al IPREM en aplicación de lo establecido en el Real Decreto-ley 3/2004, de 25 de junio, la cuantía anual del IPREM será de 8.400 euros cuando las correspondientes normas se refieran al salario mínimo interprofesional en cómputo anual, salvo que expresamente excluyeran las pagas extraordinarias; en este caso, la cuantía será de 7.200 euros.

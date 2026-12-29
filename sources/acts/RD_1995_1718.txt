@@ -1,0 +1,25 @@
+# BOE-A-1996-2860 | Real Decreto 1718/1995, de 27 de octubre, por el que se regula el etiquetado de los materiales utilizados en los componentes principales del calzado.
+# as in force on 2026-12-29; last update of the source: 20251218
+
+## 3 | Artículo 3. | from 1996-03-23
+Quedan excluidos del presente Real Decreto:
+1. El calzado de ocasión, usado.
+2. El calzado de protección, que entra en el ámbito de aplicación del Real Decreto 1407/1992, de 20 de noviembre, por el que se regulan las condiciones para la comercialización y libre circulación intracomunitaria de los equipos de protección individual.
+3. El calzado que entra en el ámbito de aplicación del Real Decreto 1406/1989, de 10 de noviembre, por el que se imponen limitaciones a la comercialización y al uso de ciertas sustancias y preparados peligrosos.
+4. El calzado que tenga características de juguete.
+
+## 5 | Artículo 5. | from 1996-03-23
+1. En la etiqueta se facilitará la información sobre el material de conformidad con el anexo I, que sea mayoritario, al menos, en el 80 por ciento, medido en superficie, del empeine, del forro y la plantilla del calzado y en el 80 por ciento, al menos, del volumen de la suela. Si ningún material representa como mínimo el 80 por ciento, se facilitará la información sobre los dos materiales principales que compongan el calzado.
+2. La información se presentará en el calzado. El fabricante o su representante establecido en la Comunidad Europea puede elegir, bien los pictogramas o bien las indicaciones textuales definidos y representados en el anexo I, al menos, en castellano, lengua oficial del Estado.
+3. A los efectos del presente Real Decreto, el etiquetado consistirá en proveer de las indicaciones prescritas a uno al menos, de los artículos de calzado de cada par. Podrá llevarse a cabo mediante impresión, pegado, estampado o recurriendo a un soporte atado.
+4. El etiquetado deberá ser visible, encontrarse bien sujeto y ser accesible; las dimensiones de los pictogramas deberán ser lo suficientemente grandes para facilitar la comprensión de la información que contenga la etiqueta. El etiquetado no podrá inducir a error al consumidor.
+5. En los puntos de venta al consumidor se expondrá en un lugar destacado próximo a los artículos de calzado, un cartel que explique el significado de los pictogramas recogidos en el anexo I. El cartel será fácilmente visible y claramente legible por el consumidor, el tamaño de los caracteres y símbolos o pictogramas será lo suficientemente grande para facilitar la comprensión de la información.
+El cartel recomendado figura en el anexo III.
+
+## 7 | Artículo 7. | from 1996-03-23
+El fabricante o su representante legal responderán tanto de facilitar la etiqueta como de la exactitud de la información contenida en la misma. Cuando ni el fabricante ni su representante legal estén establecidos en España, esta obligación recaerá en el responsable de su primera puesta en el mercado español.
+
+## 8 | Artículo 8. | from 1996-03-23
+1. El detallista será responsable de la presencia del etiquetado sobre el calzado que venda, así como de que se corresponda con lo establecido en el presente Real Decreto.
+2. En el caso de que en el etiquetado del calzado no figure un responsable a efectos de lo previsto en el artículo 7, el detallista deberá tener, a disposición de los órganos de control, documentación fehaciente donde se identifique a dicho responsable y su domicilio.
+3. El detallista deberá estar en condiciones de probar, en caso de duda, la correspondencia entre etiqueta y calzado.

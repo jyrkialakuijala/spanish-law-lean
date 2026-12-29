@@ -1,0 +1,5 @@
+# BOE-A-2020-5243 | Real Decreto 537/2020, de 22 de mayo, por el que se prorroga el estado de alarma declarado por el Real Decreto 463/2020, de 14 de marzo, por el que se declara el estado de alarma para la gestión de la situación de crisis sanitaria ocasionada por el COVID-19.
+# as in force on 2026-12-29; last update of the source: 20251220; NOT IN FORCE: vigencia_agotada
+
+## 10 | Artículo 10. Plazos de prescripción y caducidad de derechos y acciones suspendidos en virtud del Real Decreto 463/2020, de 14 de marzo. | from 2020-05-23
+Con efectos desde el 4 de junio de 2020, se alzará la suspensión de los plazos de prescripción y caducidad de derechos y acciones.

@@ -1,0 +1,29 @@
+# BOE-A-2003-7527 | Real Decreto 375/2003, de 28 de marzo, por el que se aprueba el Reglamento General del Mutualismo Administrativo.
+# as in force on 2026-12-29; last update of the source: 20261214
+
+## 10 | Artículo 10. Baja, mantenimiento facultativo y suspensión en la situación de alta. | from 2003-04-12
+1. Causan baja como mutualistas obligatorios:
+a) Los funcionarios que pasen a la situación de excedencia voluntaria, en cualquiera de sus modalidades.
+b) Los funcionarios que pierdan tal condición, cualquiera que sea la causa.
+c) Los funcionarios que ejerciten el derecho de transferencia establecido en el artículo 11.2 del anexo VIII del Estatuto de los Funcionarios de las Comunidades Europeas, aprobado por el Reglamento 259/1968, del Consejo, de 29 de febrero.
+d) Los funcionarios que sean afiliados obligatoriamente al Régimen especial de la Seguridad Social de las Fuerzas Armadas, en aplicación de la disposición transitoria decimocuarta de la Ley 17/1999, de 18 de mayo, de Régimen del Personal de las Fuerzas Armadas, en tanto persista la causa que dio origen a esta afiliación.
+2. No obstante lo dispuesto en el apartado precedente, podrán mantener la situación de alta como mutualistas voluntarios, con igualdad de derechos, los funcionarios señalados en los párrafos a), b) y c) del apartado anterior, siempre que abonen exclusivamente a su cargo las cuotas correspondientes al funcionario y al Estado.
+3. El derecho de opción deberá ser ejercitado por el propio interesado, ante la Mutualidad General, en el plazo de un mes, a partir de la fecha de recepción de la notificación, o de la fecha de efectos si ésta fuera posterior, del acuerdo o declaración de excedencia voluntaria, de la pérdida de la condición de funcionario, o del ejercicio del derecho de transferencia establecido en el artículo 11.2 del anexo VIII del Estatuto de los Funcionarios de las Comunidades Europeas, aprobado por el Reglamento 259/1968, del Consejo, de 29 de febrero, causando baja, en caso de no ejercitarlo, con la misma fecha de efectos de los actos administrativos correspondientes.
+4. Si no se ejercitara el derecho de opción en el plazo señalado o se perdiera posteriormente, por renuncia o impago de las cuotas según lo dispuesto en el apartado 2 del artículo 33 de este reglamento, no podrá instarse ni recuperarse la condición de mutualista con carácter voluntario.
+5. No corresponderá el derecho de opción a aquellos funcionarios que pasen a excedencia voluntaria como consecuencia del pase a otro cuerpo o escala de la Administración Civil del Estado incluido en el ámbito de aplicación de este reglamento.
+6. Pueden optar por suspender el alta en la Mutualidad General y cesar en sus derechos y obligaciones respecto a la misma, los funcionarios indicados en el apartado 3 del artículo 8 del texto refundido, dejando de surtir efectos la suspensión cuando cese la situación que la motivó.
+
+## 13 | Artículo 13. Funcionarios en prácticas. | from 2003-04-12
+1. Los funcionarios en prácticas que aspiren a ingresar en los cuerpos de la Administración Civil del Estado quedarán incluidos en el ámbito de aplicación del mutualismo administrativo en las mismas condiciones que los funcionarios de carrera hasta la fecha de su toma de posesión como tales, y serán afiliados a MUFACE con efectos del día de inicio del período de prácticas, salvo que ya tuvieran la condición de mutualistas.
+2. Los funcionarios en prácticas que no lleguen a alcanzar la condición de funcionarios de carrera causarán baja en la mutualidad, con la salvedad contemplada en el apartado anterior.
+
+## 15 | Artículo 15. Beneficiarios de los mutualistas. | from 2003-04-12
+1. Pueden ser incluidos como beneficiarios del mutualismo administrativo los familiares o asimilados a cargo de un mutualista en alta que, cumpliendo los requisitos que se detallan en el apartado 2 de este artículo, se relacionan a continuación:
+a) El cónyuge del mutualista, así como la persona que conviva con el mutualista en análoga relación de afectividad a la de cónyuge con los requisitos establecidos en el Régimen General de la Seguridad Social.
+b) Los descendientes, hijos adoptivos y hermanos. Los descendientes e hijos adoptivos podrán serlo de ambos cónyuges o de cualquiera de ellos, y los hijos también de la persona que conviva con el mutualista en análoga relación de afectividad a la de cónyuge con los requisitos establecidos en el Régimen General de la Seguridad Social. Excepcionalmente, los acogidos de hecho quedan asimilados, a estos efectos, a los familiares mencionados, previo acuerdo, en cada caso, de la Mutualidad General.
+c) Los ascendientes, cualquiera que sea su condición legal, e incluso adoptivos, tanto del mutualista como de su cónyuge, y los cónyuges por ulteriores nupcias de tales ascendientes.
+d) Cualquiera otra persona relacionada con el mutualista que se determine de acuerdo con lo dispuesto en el Régimen General de la Seguridad Social.
+2. Los requisitos a que se alude en el apartado anterior son los siguientes:
+a) Vivir con el titular del derecho y a sus expensas. No se apreciará falta de convivencia en los casos de separación transitoria y ocasional por razones de trabajo, imposibilidad de encontrar vivienda en el nuevo punto de destino y demás circunstancias similares.
+b) No percibir ingresos por rendimientos derivados del trabajo, incluidos los de naturaleza prestacional, y/o del capital mobiliario e inmobiliario, superiores al doble del salario mínimo interprofesional.
+c) No estar protegidos, por título distinto, a través de cualquiera de los Regímenes que integran el sistema español de la Seguridad Social con una extensión y contenidos análogos a los establecidos en el Régimen General.

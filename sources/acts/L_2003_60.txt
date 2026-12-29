@@ -1,0 +1,199 @@
+# BOE-A-2003-23646 | Ley 60/2003, de 23 de diciembre, de Arbitraje.
+# as in force on 2026-12-29; last update of the source: 20251218
+
+## 1 | Artículo 1. Ámbito de aplicación. | from 2004-03-26
+1. Esta ley se aplicará a los arbitrajes cuyo lugar se halle dentro del territorio español, sean de carácter interno o internacional, sin perjuicio de lo establecido en tratados de los que España sea parte o en leyes que contengan disposiciones especiales sobre arbitraje.
+2. Las normas contenidas en los apartados 3, 4 y 6 del artículo 8, en el artículo 9, excepto el apartado 2, en los artículos 11 y 23 y en los títulos VIII y IX de esta ley se aplicarán aun cuando el lugar del arbitraje se encuentre fuera de España.
+3. Esta ley será de aplicación supletoria a los arbitrajes previstos en otras leyes.
+4. Quedan excluidos del ámbito de aplicación de esta ley los arbitrajes laborales.
+
+## 2 | Artículo 2. Materias objeto de arbitraje. | from 2004-03-26
+1. Son susceptibles de arbitraje las controversias sobre materias de libre disposición conforme a derecho.
+2. Cuando el arbitraje sea internacional y una de las partes sea un Estado o una sociedad, organización o empresa controlada por un Estado, esa parte no podrá invocar las prerrogativas de su propio derecho para sustraerse a las obligaciones dimanantes del convenio arbitral.
+
+## 4 | Artículo 4. Reglas de interpretación. | from 2004-03-26
+Cuando una disposición de esta ley:
+a) Deje a las partes la facultad de decidir libremente sobre un asunto, esa facultad comprenderá la de autorizar a un tercero, incluida una institución arbitral, a que adopte esa decisión, excepto en el caso previsto en el artículo 34.
+b) Se refiera al convenio arbitral o a cualquier otro acuerdo entre las partes, se entenderá que integran su contenido las disposiciones del reglamento de arbitraje al que las partes se hayan sometido.
+c) Se refiera a la demanda, se aplicará también a la reconvención, y cuando se refiera a la contestación, se aplicará asimismo a la contestación a esa reconvención, excepto en los casos previstos en el párrafo a) del artículo 31 y en el párrafo a) del apartado 2 del artículo 38.
+
+## 5 | Artículo 5. Notificaciones, comunicaciones y cómputo de plazos. | from 2004-03-26
+Salvo acuerdo en contrario de las partes y con exclusión, en todo caso, de los actos de comunicación realizados dentro de un procedimiento judicial, se aplicarán las disposiciones siguientes:
+a) Toda notificación o comunicación se considerará recibida el día en que haya sido entregada personalmente al destinatario o en que haya sido entregada en su domicilio, residencia habitual, establecimiento o dirección. Asimismo, será válida la notificación o comunicación realizada por télex, fax u otro medio de telecomunicación electrónico, telemático o de otra clase semejante que permitan el envío y la recepción de escritos y documentos dejando constancia de su remisión y recepción y que hayan sido designados por el interesado. En el supuesto de que no se descubra, tras una indagación razonable, ninguno de esos lugares, se considerará recibida el día en que haya sido entregada o intentada su entrega, por correo certificado o cualquier otro medio que deje constancia, en el último domicilio, residencia habitual, dirección o establecimiento conocidos del destinatario.
+b) Los plazos establecidos en esta ley se computarán desde el día siguiente al de recepción de la notificación o comunicación. Si el último día del plazo fuere festivo en el lugar de recepción de la notificación o comunicación, se prorrogará hasta el primer día laborable siguiente. Cuando dentro de un plazo haya de presentarse un escrito, el plazo se entenderá cumplido si el escrito se remite dentro de aquél, aunque la recepción se produzca con posterioridad. Los plazos establecidos por días se computarán por días naturales.
+
+## 6 | Artículo 6. Renuncia tácita a las facultades de impugnación. | from 2004-03-26
+Si una parte, conociendo la infracción de alguna norma dispositiva de esta ley o de algún requisito del convenio arbitral, no la denunciare dentro del plazo previsto para ello o, en su defecto, tan pronto como le sea posible, se considerará que renuncia a las facultades de impugnación previstas en esta ley.
+
+## 9 | Artículo 9. Forma y contenido del convenio arbitral. | from 2004-03-26
+1. El convenio arbitral, que podrá adoptar la forma de cláusula incorporada a un contrato o de acuerdo independiente, deberá expresar la voluntad de las partes de someter a arbitraje todas o algunas de las controversias que hayan surgido o puedan surgir respecto de una determinada relación jurídica, contractual o no contractual.
+2. Si el convenio arbitral está contenido en un contrato de adhesión, la validez de dicho convenio y su interpretación se regirán por lo dispuesto en las normas aplicables a ese tipo de contrato.
+3. El convenio arbitral deberá constar por escrito, en un documento firmado por las partes o en un intercambio de cartas, telegramas, télex, fax u otros medios de telecomunicación que dejen constancia del acuerdo.
+Se considerará cumplido este requisito cuando el convenio arbitral conste y sea accesible para su ulterior consulta en soporte electrónico, óptico o de otro tipo.
+4. Se considerará incorporado al acuerdo entre las partes el convenio arbitral que conste en un documento al que éstas se hayan remitido en cualquiera de las formas establecidas en el apartado anterior.
+5. Se considerará que hay convenio arbitral cuando en un intercambio de escritos de demanda y contestación su existencia sea afirmada por una parte y no negada por la otra.
+6. Cuando el arbitraje fuere internacional, el convenio arbitral será válido y la controversia será susceptible de arbitraje si cumplen los requisitos establecidos por las normas jurídicas elegidas por las partes para regir el convenio arbitral, o por las normas jurídicas aplicables al fondo de la controversia, o por el derecho español.
+
+## 10 | Artículo 10. Arbitraje testamentario. | from 2004-03-26
+También será válido el arbitraje instituido por disposición testamentaria para solucionar diferencias entre herederos no forzosos o legatarios por cuestiones relativas a la distribución o administración de la herencia.
+
+## 11 | Artículo 11. Convenio arbitral y demanda en cuanto al fondo ante un Tribunal. | from 2015-10-07
+1. El convenio arbitral obliga a las partes a cumplir lo estipulado e impide a los tribunales conocer de las controversias sometidas a arbitraje, siempre que la parte a quien interese lo invoque mediante declinatoria. El plazo para la proposición de la declinatoria será dentro de los diez primeros días del plazo para contestar a la demanda.
+2. La declinatoria no impedirá la iniciación o prosecución de las actuaciones arbitrales.
+3. El convenio arbitral no impedirá a ninguna de las partes, con anterioridad a las actuaciones arbitrales o durante su tramitación, solicitar de un tribunal la adopción de medidas cautelares ni a éste concederlas.
+
+## 11-bis | Artículo 11 bis. Arbitraje estatutario. | from 2011-06-10
+1. Las sociedades de capital podrán someter a arbitraje los conflictos que en ellas se planteen.
+2. La introducción en los estatutos sociales de una cláusula de sumisión a arbitraje requerirá el voto favorable de, al menos, dos tercios de los votos correspondientes a las acciones o a las participaciones en que se divida el capital social.
+3. Los estatutos sociales podrán establecer que la impugnación de los acuerdos sociales por los socios o administradores quede sometida a la decisión de uno o varios árbitros, encomendándose la administración del arbitraje y la designación de los árbitros a una institución arbitral.
+
+## 12 | Artículo 12. Número de árbitros. | from 2004-03-26
+Las partes podrán fijar libremente el número de árbitros, siempre que sea impar. A falta de acuerdo, se designará un solo árbitro.
+
+## 14 | Artículo 14. Arbitraje institucional. | from 2011-06-10
+1. Las partes podrán encomendar la administración del arbitraje y la designación de árbitros a:
+a) Corporaciones de Derecho público y Entidades públicas que puedan desempeñar funciones arbitrales, según sus normas reguladoras.
+b) Asociaciones y entidades sin ánimo de lucro en cuyos estatutos se prevean funciones arbitrales.
+2. Las instituciones arbitrales ejercerán sus funciones conforme a sus propios reglamentos.
+3. Las instituciones arbitrales velarán por el cumplimiento de las condiciones de capacidad de los árbitros y por la transparencia en su designación, así como su independencia.
+
+## 15 | Artículo 15. Nombramiento de los árbitros. | from 2011-06-10
+1. Salvo acuerdo en contrario de las partes, en los arbitrajes que no deban decidirse en equidad, cuando el arbitraje se haya de resolver por árbitro único se requerirá la condición de jurista al árbitro que actúe como tal.
+Cuando el arbitraje se haya de resolver por tres o más árbitros, se requerirá que al menos uno de ellos tenga la condición de jurista.
+2. Las partes podrán acordar libremente el procedimiento para la designación de los árbitros, siempre que no se vulnere el principio de igualdad. A falta de acuerdo, se aplicarán las siguientes reglas:
+a) En el arbitraje con un solo árbitro, éste será nombrado por el tribunal competente a petición de cualquiera de las partes.
+b) En el arbitraje con tres árbitros, cada parte nombrará uno y los dos árbitros así designados nombrarán al tercero, quien actuará como presidente del colegio arbitral. Si una parte no nombra al árbitro dentro de los 30 días siguientes a la recepción del requerimiento de la otra para que lo haga, la designación del árbitro se hará por el tribunal competente, a petición de cualquiera de las partes. Lo mismo se aplicará cuando los árbitros designados no consigan ponerse de acuerdo sobre el tercer árbitro dentro de los 30 días contados desde la última aceptación.
+En caso de pluralidad de demandantes o de demandados, éstos nombrarán un árbitro y aquéllos otro. Si los demandantes o los demandados no se pusieran de acuerdo sobre el árbitro que les corresponde nombrar, todos los árbitros serán designados por el tribunal competente a petición de cualquiera de las partes.
+c) En el arbitraje con más de tres árbitros, todos serán nombrados por el tribunal competente a petición de cualquiera de las partes.
+3. Si no resultare posible designar árbitros a través del procedimiento acordado por las partes, cualquiera de ellas podrá solicitar al tribunal competente el nombramiento de los árbitros o, en su caso, la adopción de las medidas necesarias para ello.
+4. Las pretensiones que se ejerciten en relación con lo previsto en los apartados anteriores se sustanciarán por los cauces del juicio verbal.
+5. El tribunal únicamente podrá rechazar la petición formulada cuando aprecie que, de los documentos aportados, no resulta la existencia de un convenio arbitral.
+6. Si procede la designación de árbitros por el tribunal, éste confeccionará una lista con tres nombres por cada árbitro que deba ser nombrado. Al confeccionar dicha lista el tribunal tendrá en cuenta los requisitos establecidos por las partes para ser árbitro y tomará las medidas necesarias para garantizar su independencia e imparcialidad. En el supuesto de que proceda designar un solo árbitro o un tercer árbitro, el tribunal tendrá también en cuenta la conveniencia de nombrar un árbitro de nacionalidad distinta a la de las partes y, en su caso, a la de los árbitros ya designados, a la vista de las circunstancias concurrentes. A continuación, se procederá al nombramiento de los árbitros mediante sorteo.
+7. Contra las resoluciones definitivas que decidan sobre las cuestiones atribuidas en este artículo al tribunal competente no cabrá recurso alguno.
+
+## 16 | Artículo 16. Aceptación de los árbitros. | from 2004-03-26
+Salvo que las partes hayan dispuesto otra cosa, cada árbitro, dentro del plazo de 15 días a contar desde el siguiente a la comunicación del nombramiento, deberá comunicar su aceptación a quien lo designó. Si en el plazo establecido no comunica la aceptación, se entenderá que no acepta su nombramiento.
+
+## 17 | Artículo 17. Motivos de abstención y recusación. | from 2011-06-10
+1. Todo árbitro debe ser y permanecer durante el arbitraje independiente e imparcial. En todo caso, no podrá mantener con las partes relación personal, profesional o comercial.
+2. La persona propuesta para ser árbitro deberá revelar todas las circunstancias que puedan dar lugar a dudas justificadas sobre su imparcialidad e independencia. El árbitro, a partir de su nombramiento, revelará a las partes sin demora cualquier circunstancia sobrevenida.
+En cualquier momento del arbitraje cualquiera de las partes podrá pedir a los árbitros la aclaración de sus relaciones con algunas de las otras partes.
+3. Un árbitro sólo podrá ser recusado si concurren en él circunstancias que den lugar a dudas justificadas sobre su imparcialidad o independencia, o si no posee las cualificaciones convenidas por las partes. Una parte sólo podrá recusar al árbitro nombrado por ella, o en cuyo nombramiento haya participado, por causas de las que haya tenido conocimiento después de su designación.
+4. Salvo acuerdo en contrario de las partes, el árbitro no podrá haber intervenido como mediador en el mismo conflicto entre éstas.
+
+## 18 | Artículo 18. Procedimiento de recusación. | from 2004-03-26
+1. Las partes podrán acordar libremente el procedimiento de recusación de los árbitros.
+2. A falta de acuerdo, la parte que recuse a un árbitro expondrá los motivos dentro de los quince días siguientes a aquel en que tenga conocimiento de la aceptación o de cualquiera de las circunstancias que puedan dar lugar a dudas justificadas sobre su imparcialidad o independencia. A menos que el árbitro recusado renuncie a su cargo o que la otra parte acepte la recusación, corresponderá a los árbitros decidir sobre ésta.
+3. Si no prosperase la recusación planteada con arreglo al procedimiento acordado por las partes o al establecido en el apartado anterior, la parte recusante podrá, en su caso, hacer valer la recusación al impugnar el laudo.
+
+## 22 | Artículo 22. Potestad de los árbitros para decidir sobre su competencia. | from 2004-03-26
+1. Los árbitros estarán facultados para decidir sobre su propia competencia, incluso sobre las excepciones relativas a la existencia o a la validez del convenio arbitral o cualesquiera otras cuya estimación impida entrar en el fondo de la controversia. A este efecto, el convenio arbitral que forme parte de un contrato se considerará como un acuerdo independiente de las demás estipulaciones del mismo. La decisión de los árbitros que declare la nulidad del contrato no entrañará por sí sola la nulidad del convenio arbitral.
+2. Las excepciones a las que se refiere el apartado anterior deberán oponerse a más tardar en el momento de presentar la contestación, sin que el hecho de haber designado o participado en el nombramiento de los árbitros impida oponerlas. La excepción consistente en que los árbitros se exceden del ámbito de su competencia deberá oponerse tan pronto como se plantee, durante las actuaciones arbitrales, la materia que exceda de dicho ámbito.
+Los árbitros sólo podrán admitir excepciones opuestas con posterioridad si la demora resulta justificada.
+3. Los árbitros podrán decidir las excepciones de que trata este artículo con carácter previo o junto con las demás cuestiones sometidas a su decisión relativas al fondo del asunto. La decisión de los árbitros sólo podrá impugnarse mediante el ejercicio de la acción de anulación del laudo en el que se haya adoptado. Si la decisión fuese desestimatoria de las excepciones y se adoptase con carácter previo, el ejercicio de la acción de anulación no suspenderá el procedimiento arbitral.
+
+## 23 | Artículo 23. Potestad de los árbitros de adoptar medidas cautelares. | from 2004-03-26
+1. Salvo acuerdo en contrario de las partes, los árbitros podrán, a instancia de cualquiera de ellas, adoptar las medidas cautelares que estimen necesarias respecto del objeto del litigio. Los árbitros podrán exigir caución suficiente al solicitante.
+2. A las decisiones arbitrales sobre medidas cautelares, cualquiera que sea la forma que revistan, les serán de aplicación las normas sobre anulación y ejecución forzosa de laudos.
+
+## 24 | Artículo 24. Principios de igualdad, audiencia y contradicción. | from 2004-03-26
+1. Deberá tratarse a las partes con igualdad y darse a cada una de ellas suficiente oportunidad de hacer valer sus derechos.
+2. Los árbitros, las partes y las instituciones arbitrales, en su caso, están obligadas a guardar la confidencialidad de las informaciones que conozcan a través de las actuaciones arbitrales.
+
+## 25 | Artículo 25. Determinación del procedimiento. | from 2004-03-26
+1. Conforme a lo dispuesto en el artículo anterior, las partes podrán convenir libremente el procedimiento al que se hayan de ajustar los árbitros en sus actuaciones.
+2. A falta de acuerdo, los árbitros podrán, con sujeción a lo dispuesto en esta Ley, dirigir el arbitraje del modo que consideren apropiado. Esta potestad de los árbitros comprende la de decidir sobre admisibilidad, pertinencia y utilidad de las pruebas, sobre su práctica, incluso de oficio, y sobre su valoración.
+
+## 26 | Artículo 26. Lugar del arbitraje. | from 2004-03-26
+1. Las partes podrán determinar libremente el lugar del arbitraje. A falta de acuerdo, lo determinarán los árbitros, atendidas las circunstancias del caso y la conveniencia de las partes.
+2. Sin perjuicio de lo dispuesto en el apartado anterior, los árbitros podrán, previa consulta a las partes y salvo acuerdo en contrario de éstas, reunirse en cualquier lugar que estimen apropiado para oír a los testigos, a los peritos o a las partes, o para examinar o reconocer objetos, documentos o personas. Los árbitros podrán celebrar deliberaciones en cualquier lugar que estimen apropiado.
+
+## 28 | Artículo 28. Idioma del arbitraje. | from 2011-06-10
+1. Las partes podrán acordar libremente el idioma o los idiomas del arbitraje. A falta de acuerdo, y cuando de las circunstancias del caso no permitan delimitar la cuestión, el arbitraje se tramitará en cualquiera de las lenguas oficiales en el lugar donde se desarrollen las actuaciones. La parte que alegue desconocimiento del idioma tendrá derecho a audiencia, contradicción y defensa en la lengua que utilice, sin que esta alegación pueda suponer la paralización del proceso.
+Salvo que en el acuerdo de las partes se haya previsto otra cosa, el idioma o los idiomas establecidos se utilizarán en los escritos de las partes, en las audiencias, en los laudos y en las decisiones o comunicaciones de los árbitros, sin perjuicio de lo señalado en el párrafo primero.
+En todo caso, los testigos, peritos y terceras personas que intervengan en el procedimiento arbitral, tanto en actuaciones orales como escritas, podrán utilizar su lengua propia. En las actuaciones orales se podrá habilitar como intérprete a cualquier persona conocedora de la lengua empleada, previo juramento o promesa de aquella.
+2. Los árbitros, salvo oposición de alguna de las partes, podrán ordenar que, sin necesidad de proceder a su traducción, cualquier documento sea aportado o cualquier actuación realizada en idioma distinto al del arbitraje.
+
+## 30 | Artículo 30. Forma de las actuaciones arbitrales. | from 2004-03-26
+1. Salvo acuerdo en contrario de las partes, los árbitros decidirán si han de celebrarse audiencias para la presentación de alegaciones, la práctica de pruebas y la emisión de conclusiones, o si las actuaciones se sustanciarán solamente por escrito. No obstante, a menos que las partes hubiesen convenido que no se celebren audiencias, los árbitros las señalarán, en la fase apropiada de las actuaciones, si cualquiera de las partes lo solicitara.
+2. Las partes serán citadas a todas las audiencias con suficiente antelación y podrán intervenir en ellas directamente o por medio de sus representantes.
+3. De todas las alegaciones escritas, documentos y demás instrumentos que una parte aporte a los árbitros se dará traslado a la otra parte. Asimismo, se pondrán a disposición de las partes los documentos, dictámenes periciales y otros instrumentos probatorios en que los árbitros puedan fundar su decisión.
+
+## 31 | Artículo 31. Falta de comparecencia de las partes. | from 2004-03-26
+Salvo acuerdo en contrario de las partes, cuando, sin alegar causa suficiente a juicio de los árbitros:
+a) El demandante no presente su demanda en plazo, los árbitros darán por terminadas las actuaciones, a menos que, oído el demandado, éste manifieste su voluntad de ejercitar alguna pretensión.
+b) El demandado no presente su contestación en plazo, los árbitros continuarán las actuaciones, sin que esa omisión se considere como allanamiento o admisión de los hechos alegados por el demandante.
+c) Una de las partes no comparezca a una audiencia o no presente pruebas, los árbitros podrán continuar las actuaciones y dictar el laudo con fundamento en las pruebas de que dispongan.
+
+## 32 | Artículo 32. Nombramiento de peritos por los árbitros. | from 2004-03-26
+1. Salvo acuerdo en contrario de las partes, los árbitros podrán nombrar, de oficio o a instancia de parte, uno o más peritos para que dictaminen sobre materias concretas y requerir a cualquiera de las partes para que facilite al perito toda la información pertinente, le presente para su inspección todos los documentos u objetos pertinentes o le proporcione acceso a ellos.
+2. Salvo acuerdo en contrario de las partes, cuando una parte lo solicite o cuando los árbitros lo consideren necesario, todo perito, después de la presentación de su dictamen, deberá participar en una audiencia en la que los árbitros y las partes, por sí o asistidas de peritos, podrán interrogarle.
+3. Lo previsto en los apartados precedentes se entiende sin perjuicio de la facultad de las partes, salvo acuerdo en contrario, de aportar dictámenes periciales por peritos libremente designados.
+
+## 34 | Artículo 34. Normas aplicables al fondo de la controversia. | from 2004-03-26
+1. Los árbitros sólo decidirán en equidad si las partes les han autorizado expresamente para ello.
+2. Sin perjuicio de lo dispuesto en el apartado anterior, cuando el arbitraje sea internacional, los árbitros decidirán la controversia de conformidad con las normas jurídicas elegidas por las partes. Se entenderá que toda indicación del derecho u ordenamiento jurídico de un Estado determinado se refiere, a menos que se exprese lo contrario, al derecho sustantivo de ese Estado y no a sus normas de conflicto de leyes.
+Si las partes no indican las normas jurídicas aplicables, los árbitros aplicarán las que estimen apropiadas.
+3. En todo caso, los árbitros decidirán con arreglo a las estipulaciones del contrato y tendrán en cuenta los usos aplicables.
+
+## 35 | Artículo 35. Adopción de decisiones colegiadas. | from 2004-03-26
+1. Cuando haya más de un árbitro, toda decisión se adoptará por mayoría, salvo que las partes hubieren dispuesto otra cosa. Si no hubiere mayoría, la decisión será tomada por el presidente.
+2. Salvo acuerdo de las partes o de los árbitros en contrario, el presidente podrá decidir por sí solo cuestiones de ordenación, tramitación e impulso del procedimiento.
+
+## 37 | Artículo 37. Plazo, forma, contenido y notificación del laudo. | from 2011-06-10
+1. Salvo acuerdo en contrario de las partes, los árbitros decidirán la controversia en un solo laudo o en tantos laudos parciales como estimen necesarios.
+2. Salvo acuerdo en contrario de las partes, los árbitros deberán decidir la controversia dentro de los seis meses siguientes a la fecha de presentación de la contestación a que se refiere el artículo 29 o de expiración del plazo para presentarla. Salvo acuerdo en contrario de las partes, este plazo podrá ser prorrogado por los árbitros, por un plazo no superior a dos meses, mediante decisión motivada. Salvo acuerdo en contrario de las partes, la expiración del plazo sin que se haya dictado laudo definitivo no afectará a la eficacia del convenio arbitral ni a la validez del laudo dictado, sin perjuicio de la responsabilidad en que hayan podido incurrir los árbitros.
+3. Todo laudo deberá constar por escrito y ser firmado por los árbitros, quienes podrán dejar constancia de su voto a favor o en contra. Cuando haya más de un árbitro, bastarán las firmas de la mayoría de los miembros del colegio arbitral o sólo la de su presidente, siempre que se manifiesten las razones de la falta de una o más firmas.
+A los efectos de lo dispuesto en el párrafo anterior, se entenderá que el laudo consta por escrito cuando de su contenido y firmas quede constancia y sean accesibles para su ulterior consulta en soporte electrónico, óptico o de otro tipo.
+4. El laudo deberá ser siempre motivado, a menos que se trate de un laudo pronunciado en los términos convenidos por las partes conforme al artículo anterior.
+5. Constarán en el laudo la fecha en que ha sido dictado y el lugar del arbitraje, determinado de conformidad con el apartado 1 del artículo 26. El laudo se considerará dictado en ese lugar.
+6. Con sujeción a lo acordado por las partes, los árbitros se pronunciarán en el laudo sobre las costas del arbitraje, que incluirán los honorarios y gastos de los árbitros y, en su caso, los honorarios y gastos de los defensores o representantes de las partes, el coste del servicio prestado por la institución administradora del arbitraje y los demás gastos originados en el procedimiento arbitral.
+7. Los árbitros notificarán el laudo a las partes en la forma y en el plazo que éstas hayan acordado o, en su defecto, mediante entrega a cada una de ellas de un ejemplar firmado de conformidad con lo dispuesto en el apartado 3, dentro del mismo plazo establecido en el apartado 2.
+8. El laudo podrá ser protocolizado notarialmente.
+Cualquiera de las partes, a su costa, podrá instar de los árbitros, antes de la notificación, que el laudo sea protocolizado.
+
+## 39 | Artículo 39. Corrección, aclaración, complemento y extralimitación del laudo. | from 2011-06-10
+1. Dentro de los diez días siguientes a la notificación del laudo, salvo que las partes hayan acordado otro plazo, cualquiera de ellas podrá, con notificación a la otra, solicitar a los árbitros:
+a) La corrección de cualquier error de cálculo, de copia, tipográfico o de naturaleza similar.
+b) La aclaración de un punto o de una parte concreta del laudo.
+c) El complemento del laudo respecto de peticiones formuladas y no resueltas en él.
+d) La rectificación de la extralimitación parcial del laudo, cuando se haya resuelto sobre cuestiones no sometidas a su decisión o sobre cuestiones no susceptibles de arbitraje.
+2. Previa audiencia de las demás partes, los árbitros resolverán sobre las solicitudes de corrección de errores y de aclaración en el plazo de diez días, y sobre la solicitud de complemento y la rectificación de la extralimitación, en el plazo de veinte días.
+3. Dentro de los 10 días siguientes a la fecha del laudo, los árbitros podrán proceder de oficio a la corrección de errores a que se refiere el párrafo a) del apartado 1.
+4. Lo dispuesto en el artículo 37 se aplicará a las resoluciones arbitrales sobre corrección, aclaración, complemento y extralimitación del laudo.
+5. Cuando el arbitraje sea internacional, los plazos de 10 y 20 días establecidos en los apartados anteriores serán plazos de uno y dos meses, respectivamente.
+
+## 40 | Artículo 40. Acción de anulación del laudo. | from 2004-03-26
+Contra un laudo definitivo podrá ejercitarse la acción de anulación en los términos previstos en este título.
+
+## 41 | Artículo 41. Motivos. | from 2004-03-26
+1. El laudo sólo podrá ser anulado cuando la parte que solicita la anulación alegue y pruebe:
+a) Que el convenio arbitral no existe o no es válido.
+b) Que no ha sido debidamente notificada de la designación de un árbitro o de las actuaciones arbitrales o no ha podido, por cualquier otra razón, hacer valer sus derechos.
+c) Que los árbitros han resuelto sobre cuestiones no sometidas a su decisión.
+d) Que la designación de los árbitros o el procedimiento arbitral no se han ajustado al acuerdo entre las partes, salvo que dicho acuerdo fuera contrario a una norma imperativa de esta Ley, o, a falta de dicho acuerdo, que no se han ajustado a esta ley.
+e) Que los árbitros han resuelto sobre cuestiones no susceptibles de arbitraje.
+f) Que el laudo es contrario al orden público.
+2. Los motivos contenidos en los párrafos b), e) y f) del apartado anterior podrán ser apreciados por el tribunal que conozca de la acción de anulación de oficio o a instancia del Ministerio Fiscal en relación con los intereses cuya defensa le está legalmente atribuida.
+3. En los casos previstos en los párrafos c) y e) del apartado 1, la anulación afectará sólo a los pronunciamientos del laudo sobre cuestiones no sometidas a decisión de los árbitros o no susceptibles de arbitraje, siempre que puedan separarse de las demás.
+4. La acción de anulación del laudo habrá de ejercitarse dentro de los dos meses siguientes a su notificación o, en caso de que se haya solicitado corrección, aclaración o complemento del laudo, desde la notificación de la resolución sobre esta solicitud, o desde la expiración del plazo para adoptarla.
+
+## 42 | Artículo 42. Procedimiento. | from 2011-06-10
+1. La acción de anulación se sustanciará por los cauces del juicio verbal, sin perjuicio de las siguientes especialidades:
+a) La demanda deberá presentarse conforme a lo establecido en el artículo 399 de la Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil, acompañada de los documentos justificativos de su pretensión, del convenio arbitral y del laudo, y, en su caso, contendrá la proposición de los medios de prueba cuya práctica interese el actor.
+b) El Secretario Judicial dará traslado de la demanda al demandado, para que conteste en el plazo de veinte días. En la contestación, acompañada de los documentos justificativos de su oposición, deberá proponer todos los medios de prueba de que intente valerse. De este escrito, y de los documentos que lo acompañan, se dará traslado al actor para que pueda presentar documentos adicionales o proponer la práctica de prueba.
+c) Contestada la demanda o transcurrido el correspondiente plazo, el Secretario Judicial citará a la vista, si así lo solicitan las partes en sus escritos de demanda y contestación. Si en sus escritos no hubieren solicitado la celebración de vista, o cuando la única prueba propuesta sea la de documentos, y éstos ya se hubieran aportado al proceso sin resultar impugnados, o en el caso de los informes periciales no sea necesaria la ratificación, el Tribunal dictará sentencia, sin más trámite.
+2. Frente a la sentencia que se dicte no cabrá recurso alguno.
+
+## 43 | Artículo 43. Cosa juzgada y revisión de laudos. | from 2011-06-10
+El laudo produce efectos de cosa juzgada y frente a él sólo cabrá ejercitar la acción de anulación y, en su caso, solicitar la revisión conforme a lo establecido en la Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil para las sentencias firmes.
+
+## 45 | Artículo 45. Suspensión, sobreseimiento y reanudación de la ejecución en caso de ejercicio de la acción de anulación del laudo. | from 2010-05-04
+1. El laudo es ejecutable aun cuando contra él se haya ejercitado acción de anulación. No obstante, en ese caso el ejecutado podrá solicitar al tribunal competente la suspensión de la ejecución, siempre que ofrezca caución por el valor de la condena más los daños y perjuicios que pudieren derivarse de la demora en la ejecución del laudo. La caución podrá constituirse en cualquiera de las formas previstas en el párrafo segundo del apartado 3 del artículo 529 de la Ley de Enjuiciamiento Civil. Presentada la solicitud de suspensión, el tribunal, tras oír al ejecutante, resolverá sobre la caución.
+Contra esta resolución no cabrá recurso alguno.
+2. El Secretario judicial alzará la suspensión y ordenará que continúe la ejecución cuando conste al Tribunal la desestimación de la acción de anulación, sin perjuicio del derecho del ejecutante a solicitar, en su caso, indemnización de los daños y perjuicios causados por la demora en la ejecución, a través de los cauces ordenados en los artículo 712 y siguientes de la Ley de Enjuiciamiento Civil.
+3. El Secretario judicial alzará la ejecución, con los efectos previstos en los artículos 533 y 534 de la Ley de Enjuiciamiento Civil, cuando conste al Tribunal que ha sido estimada la acción de anulación.
+Si la anulación afectase sólo a las cuestiones a que se refiere el apartado 3 del artículo 41 y subsistiesen otros pronunciamientos del laudo, se considerará estimación parcial, a los efectos previstos en el apartado 2 del artículo 533 de la Ley de Enjuiciamiento Civil.
+
+## da-unica | Disposición adicional única. Arbitrajes de consumo. | from 2004-03-26
+Esta ley será de aplicación supletoria al arbitraje a que se refiere la Ley 26/1984, de 19 de julio, general de defensa de consumidores y usuarios, que en sus normas de desarrollo podrá establecer la decisión en equidad, salvo que las partes opten expresamente por el arbitraje en derecho.

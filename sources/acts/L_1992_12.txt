@@ -1,0 +1,136 @@
+# BOE-A-1992-12347 | Ley 12/1992, de 27 de mayo, sobre Contrato de Agencia.
+# as in force on 2026-12-29; last update of the source: 20251217
+
+## 1 | Artículo 1. Contrato de agencia. | from 1992-06-18
+Por el contrato de agencia una persona natural o jurídica, denominada agente, se obliga frente a otra de manera continuada o estable a cambio de una remuneración, a promover actos u operaciones de comercio por cuenta ajena, o a promoverlos y concluirlos por cuenta y en nombre ajenos, como intermediario independiente, sin asumir, salvo pacto en contrario, el riesgo y ventura de tales operaciones.
+
+## 2 | Artículo 2. Independencia del agente. | from 1992-06-18
+1. No se considerarán agentes los representantes y viajantes de comercio dependientes ni, en general, las personas que se encuentren vinculadas por una relación laboral, sea común o especial, con el empresario por cuya cuenta actúan.
+2. Se presumirá que existe dependencia cuando quien se dedique a promover actos u operaciones de comercio por cuenta ajena, o a promoverlos y concluirlos por cuenta y en nombre ajenos, no pueda organizar su actividad profesional ni el tiempo dedicado a la misma conforme a sus propios criterios.
+
+## 3 | Artículo 3. Ambito de aplicación de la Ley y carácter imperativo de sus normas. | from 1992-06-18
+1. En defecto de ley que les sea expresamente aplicable, las distintas modalidades del contrato de agencia, cualquiera que sea su denominación, se regirán por lo dispuesto en la presente Ley, cuyos preceptos tienen carácter imperativo a no ser que en ellos se disponga expresamente otra cosa.
+2. La presente Ley no será de aplicación a los agentes que actúen en mercados secundarios oficiales o reglamentados de valores.
+
+## 5 | Artículo 5. Ejercicio de la agencia. | from 1992-06-18
+1. El agente deberá realizar, por sí mismo o por medio de sus dependientes, la promoción y, en su caso, la conclusión de los actos u operaciones de comercio que se le hubieren encomendado.
+2. La actuación por medio de subagentes requerirá autorización expresa del empresario. Cuando el agente designe la persona del subagente responderá de su gestión.
+
+## 6 | Artículo 6. Conclusión de actos y operaciones de comercio en nombre del empresario. | from 1992-06-18
+El agente está facultado para promover los actos u operaciones objeto del contrato de agencia, pero sólo podrá concluirlos en nombre del empresario cuando tenga atribuida esta facultad.
+
+## 7 | Artículo 7. Actuación por cuenta de varios empresarios. | from 1992-06-18
+Salvo pacto en contrario, el agente puede desarrollar su actividad profesional por cuenta de varios empresarios. En todo caso, necesitará el consentimiento del empresario con quien haya celebrado un contrato de agencia para ejercer por su propia cuenta o por cuenta de otro empresario una actividad profesional relacionada con bienes o servicios que sean de igual o análoga naturaleza y concurrentes o competitivos con aquellos cuya contratación se hubiera obligado a promover.
+
+## 10 | Artículo 10. Obligaciones del empresario. | from 1992-06-18
+1. En sus relaciones con el agente, el empresario deberá actuar lealmente y de buena fe.
+2. En particular, el empresario deberá:
+a) Poner a disposición del agente, con antelación suficiente y en cantidad apropiada, los muestrarios, catálogos, tarifas y demás documentos necesarios para el ejercicio de su actividad profesional.
+b) Procurar al agente todas las informaciones necesarias para la ejecución del contrato de agencia y, en particular, advertirle, desde que tenga noticia de ello, cuando prevea que el volumen de los actos u operaciones va a ser sensiblemente inferior al que el agente hubiera podido esperar.
+c) Satisfacer la remuneración pactada.
+3. Dentro del plazo de quince días, el empresario deberá comunicar al agente la aceptación o el rechazo de la operación comunicada. Asimismo deberá comunicar al agente, dentro del plazo más breve posible, habida cuenta de la naturaleza de la operación, la ejecución, ejecución parcial o falta de ejecución de ésta.
+
+## 11 | Artículo 11. Sistemas de remuneración. | from 1992-06-18
+1. La remuneración del agente consistirá en una cantidad fija, en una comisión o en una combinación de los dos sistemas anteriores. En defecto de pacto, la retribución se fijará de acuerdo con los usos de comercio del lugar donde el agente ejerza su actividad. Si éstos no existieran, percibirá el agente la retribución que fuera razonable teniendo en cuenta las circunstancias que hayan concurrido en la operación.
+2. Se reputa comisión cualquier elemento de la remuneración que sea variable según el volumen o el valor de los actos u operaciones promovidos, y, en su caso, concluidos por el agente.
+3. Cuando el agente sea retribuido total o parcialmente mediante comisión, se observará lo establecido en los artículos siguientes de esta sección.
+
+## 12 | Artículo 12. Comisión por actos u operaciones concluidos durante la vigencia del contrato de agencia. | from 1992-06-18
+1. Por los actos y operaciones que se hayan concluido durante la vigencia del contrato de agencia, el agente tendrá derecho a la comisión cuando concurra alguna de las circunstancias siguientes:
+a) Que el acto u operación de comercio se hayan concluido como consecuencia de la intervención profesional del agente.
+b) Que el acto u operación de comercio se hayan concluido con una persona respecto de la cual el agente hubiera promovido y, en su caso, concluido con anterioridad un acto u operación de naturaleza análoga.
+2. Cuando el agente tuviera la exclusiva para una zona geográfica o para un grupo determinado de personas, tendrá derecho a la comisión, siempre que el acto u operación de comercio se concluyan durante la vigencia del contrato de agencia con persona perteneciente a dicha zona o grupo, aunque el acto u operación no hayan sido promovidos ni concluidos por el agente.
+
+## 13 | Artículo 13. Comisión por actos u operaciones concluidos con posterioridad a la extinción del contrato de agencia. | from 1992-06-18
+1. Por los actos u operaciones de comercio que se hayan concluido después de la terminación del contrato de agencia, el agente tendrá derecho a la comisión cuando concurra alguna de las circunstancias siguientes:
+a) Que el acto u operación se deban principalmente a la actividad desarrollada por el agente durante la vigencia del contrato, siempre que se hubieran concluido dentro de los tres meses siguientes a partir de la extinción de dicho contrato.
+b) Que el empresario o el agente hayan recibido el encargo o pedido antes de la extinción del contrato de agencia, siempre que el agente hubiera tenido derecho a percibir la comisión de haberse concluido el acto u operación de comercio durante la vigencia del contrato.
+2. El agente no tendrá derecho a la comisión por los actos u operaciones concluidos durante la vigencia del contrato de agencia, si dicha comisión correspondiera a un agente anterior, salvo que, en atención a las circunstancias concurrentes, fuese equitativo distribuir la comisión entre ambos agentes.
+
+## 14 | Artículo 14. Devengo de la comisión. | from 1992-06-18
+La comisión se devengará en el momento en que el empresario hubiera ejecutado o hubiera debido ejecutar el acto u operación de comercio, o éstos hubieran sido ejecutados total o parcialmente por el tercero.
+
+## 15 | Artículo 15. Derecho de información del agente. | from 1992-06-18
+1. El empresario entregará al agente una relación de las comisiones devengadas por cada acto u operación, el último día del mes siguiente al trimestre natural en que se hubieran devengado, en defecto de pacto que establezca un plazo inferior. En la relación se consignarán los elementos esenciales en base a los que haya sido calculado el importe de las comisiones.
+2. El agente tendrá derecho a exigir la exhibición de la contabilidad del empresario en los particulares necesarios para verificar todo lo relativo a las comisiones que le correspondan y en la forma prevenida en el Código de Comercio. Igualmente, tendrá derecho a que se le proporcionen las informaciones de que disponga el empresario y que sean necesarias para verificar su cuantía.
+
+## 16 | Artículo 16. Pago de la comisión. | from 1992-06-18
+La comisión se pagará no más tarde del último día del mes siguiente al trimestre natural en el que se hubiere devengado, salvo que se hubiere pactado pagarla en un plazo inferior.
+
+## 17 | Artículo 17. Pérdida del derecho a la comisión. | from 1992-06-18
+El agente perderá el derecho a la comisión si el empresario prueba que el acto u operaciones concluidas por intermediación de aquél entre éste y el tercero no han sido ejecutados por circunstancias no imputables al empresario. En tal caso, la comisión que hubiera percibido el agente a cuenta del acto u operación pendiente de ejecución, deberá ser restituida inmediatamente al empresario.
+
+## 18 | Artículo 18. Reembolso de gastos. | from 1992-06-18
+Salvo pacto en contrario, el agente no tendrá derecho al reembolso de los gastos que le hubiera originado el ejercicio de su actividad profesional.
+
+## 19 | Artículo 19. Garantía de las operaciones a cargo del agente. | from 1992-06-18
+El pacto por cuya virtud el agente asuma el riesgo y ventura de uno, de varios o de la totalidad de los actos u operaciones promovidos o concluidos por cuenta de un empresario, será nulo si no consta por escrito y con expresión de la comisión a percibir:
+
+## 20 | Artículo 20. Limitaciones contractuales de la competencia. | from 1992-06-18
+1. Entre las estipulaciones del contrato de agencia, las partes podrán incluir una restricción o limitación de las actividades profesionales a desarrollar por el agente una vez extinguido dicho contrato.
+2. El pacto de limitación de la competencia no podrá tener una duración superior a dos años a contar desde la extinción del contrato de agencia. Si el contrato de agencia se hubiere pactado por un tiempo menor, el pacto de limitación de la competencia no podrá tener una duración superior a un año.
+
+## 21 | Artículo 21. Requisitos de validez del pacto de limitación de la competencia. | from 1992-06-18
+El pacto de limitación de la competencia, que deberá formalizarse por escrito para su validez, sólo podrá extenderse a la zona geográfica o a ésta y al grupo de personas confiados al agente y sólo podrá afectar a la clase de bienes o de servicios objeto de los actos u operaciones promovidos o concluidos por el agente.
+
+## 22 | Artículo 22. Derecho a la formalización por escrito. | from 1992-06-18
+Cada una de las partes podrá exigir de la otra, en cualquier momento, la formalización por escrito del contrato de agencia, en el que se harán constar las modificaciones que, en su caso, se hubieran introducido en el mismo.
+
+## 23 | Artículo 23. Duración del contrato. | from 1992-06-18
+El contrato de agencia podrá pactarse por tiempo determinado o indefinido. Si no se hubiera fijado una duración determinada, se entenderá que el contrato ha sido pactado por tiempo indefinido.
+
+## 24 | Artículo 24. Extinción del contrato por tiempo determinado. | from 1992-06-18
+1. El contrato de agencia convenido por tiempo determinado, se extinguirá por cumplimiento del término pactado.
+2. No obstante lo dispuesto en el número anterior, los contratos de agencia por tiempo determinado que continúen siendo ejecutados por ambas partes después de transcurrido el plazo inicialmente previsto, se considerarán transformados en contratos de duración indefinida.
+
+## 25 | Artículo 25. Extinción del contrato de agencia por tiempo indefinido: el preaviso. | from 1992-06-18
+1. El contrato de agencia de duración indefinida, se extinguirá por la denuncia unilateral de cualquiera de las partes mediante preaviso por escrito.
+2. El plazo de preaviso será de un mes para cada año de vigencia del contrato, con un máximo de seis meses. Si el contrato de agencia hubiera estado vigente por tiempo inferior a un año, el plazo de preaviso será de un mes.
+3. Las partes podrán pactar mayores plazos de preaviso, sin que el plazo para el preaviso del agente pueda ser inferior, en ningún caso, al establecido para el preaviso del empresario.
+4. Salvo pacto en contrario el final del plazo de preaviso coincidirá con el último día del mes.
+5. Para la determinación del plazo de preaviso de los contratos por tiempo determinado que se hubieren transformado por ministerio de la ley en contratos de duración indefinida, se computará la duración que hubiera tenido el contrato por tiempo determinado, añadiendo a la misma el tiempo transcurrido desde que se produjo la transformación en contrato de duración indefinida.
+
+## 26 | Artículo 26. Excepciones de las reglas anteriores. | from 2004-09-01
+1. Cada una de las partes de un contrato de agencia pactado por tiempo determinado o indefinido podrá dar por finalizado el contrato en cualquier momento, sin necesidad de preaviso, en los siguientes casos:
+a) Cuando la otra parte hubiere incumplido, total o parcialmente, las obligaciones legal o contractualmente establecidas.
+b) Cuando la otra parte hubiere sido declarada en concurso.
+2. En tales casos se entenderá que el contrato finaliza a la recepción de la notificación escrita en la que conste la voluntad de darlo por extinguido y la causa de la extinción.
+
+## 27 | Artículo 27. Extinción por causa de muerte. | from 1992-06-18
+El contrato de agencia se extinguirá por muerte o declaración de fallecimiento del agente. No se extinguirá por muerte o declaración de fallecimiento del empresario, aunque puedan denunciarlo sus sucesores en la empresa con el preaviso que proceda.
+
+## 28 | Artículo 28. Indemnización por clientela. | from 1992-06-18
+1. Cuando se extinga el contrato de agencia, sea por tiempo determinado o indefinido, el agente que hubiese aportado nuevos clientes al empresario o incrementado sensiblemente las operaciones con la clientela preexistente, tendrá derecho a una indemnización si su actividad anterior puede continuar produciendo ventajas sustanciales al empresario y resulta equitativamente procedente por la existencia de pactos de limitación de competencia, por las comisiones que pierda o por las demás circunstancias que concurran.
+2. El derecho a la indemnización por clientela existe también en el caso de que el contrato se extinga por muerte o declaración de fallecimiento del agente.
+3. La indemnización no podrá exceder, en ningún caso, del importe medio anual de las remuneraciones percibidas por el agente durante los últimos cinco años o, durante todo el período de duración del contrato, si éste fuese inferior.
+
+## 29 | Artículo 29. Indemnización de daños y perjuicios. | from 1992-06-18
+Sin perjuicio de la indemnización por clientela, el empresario que denuncie unilateralmente el contrato de agencia de duración indefinida, vendrá obligado a indemnizar los daños y perjuicios que, en su caso, la extinción anticipada haya causado al agente, siempre que la misma no permita la amortización de los gastos que el agente, instruido por el empresario, haya realizado para la ejecución del contrato.
+
+## 30 | Artículo 30. Supuestos de inexistencia del derecho a la indemnización. | from 1992-06-18
+El agente no tendrá derecho a la indemnización por clientela o de daños y perjuicios:
+a) Cuando el empresario hubiese extinguido el contrato por causa de incumplimiento de las obligaciones legal o contractualmente establecidas a cargo del agente.
+b) Cuando el agente hubiese denunciado el contrato, salvo que la denuncia tuviera como causa circunstancias imputables al empresario, o se fundara en la edad, la invalidez o la enfermedad del agente y no pudiera exigírsele razonablemente la continuidad de sus actividades.
+c) Cuando, con el consentimiento del empresario, el agente hubiese cedido a un tercero los derechos y las obligaciones de que era titular en virtud del contrato de agencia.
+
+## 31 | Artículo 31. Prescripción. | from 1992-06-18
+La acción para reclamar la indemnización por clientela o la indemnización de daños y perjuicios prescribirá al año a contar desde la extinción del contrato.
+
+## da-1 | Disposición adicional primera. | from 2011-04-13
+1. Hasta la aprobación de una Ley reguladora de los contratos de distribución, el régimen jurídico del contrato de agencia previsto en la presente Ley se aplicará a los contratos de distribución de vehículos automóviles e industriales, por los que una persona natural o jurídica, denominada distribuidor, se obliga frente a otra, el proveedor, de manera continuada o estable y a cambio de una remuneración, a promover actos u operaciones de comercio de estos productos por cuenta y en nombre de su principal, como comerciante independiente, asumiendo el riesgo y ventura de tales operaciones.
+2. En defecto de Ley expresamente aplicable, las distintas modalidades de contratos de distribución de vehículos automóviles e industriales, cualquiera que sea su denominación, se regirán por lo dispuesto en la presente Ley, cuyos preceptos tienen carácter imperativo.
+3. Será nulo todo pacto en contrario por el que el proveedor se reserve la facultad de modificar unilateralmente el contenido esencial de estos contratos y, en particular, la gama completa de productos y servicios contractuales, el plan de negocio del distribuidor, las inversiones y plazo de amortización, la remuneración fija y variable, los precios de los productos y servicios, las condiciones generales de venta y garantía posventa, las directrices comerciales y los criterios de selección de los distribuidores.
+4. El distribuidor únicamente vendrá obligado a realizar las inversiones especificas que sean necesarias para la ejecución del contrato que figuren expresamente relacionadas, de forma individualizada, en el contrato o sus modificaciones, y únicamente en el caso de que se establezca para cada una de ellas el período en el que se considere que quedarán amortizadas.
+A estos efectos, se considerarán inversiones específicas aquellas que no puedan ser aprovechadas de modo real y efectivo para usos distintos a la ejecución del contrato de distribución.
+5. Cuando el proveedor exija al distribuidor una compra mínima de productos contractuales para disponer de un stock calculado en función de los objetivos comerciales, el distribuidor podrá devolverle los productos suministrados y no pedidos por clientes una vez transcurran sesenta días desde su adquisición. En este caso, el proveedor estará obligado a recomprar al distribuidor los productos devueltos en las mismas condiciones en que se compraron.
+6. En caso de extinción del contrato, ya sea por vencimiento de su plazo o por cualquier otra causa, el distribuidor tendrá derecho a percibir las siguientes cantidades en concepto de compensación o indemnización por los conceptos que se indican:
+a) El importe correspondiente al valor de las inversiones especificas pendiente de amortización en el momento de la extinción del contrato.
+b) Una indemnización por clientela que en ningún caso podrá ser inferior al importe medio anual de las ventas efectuadas por el proveedor al distribuidor durante los últimos cinco años de vigencia del contrato, o durante todo el período de vigencia del contrato si éste hubiese sido inferior.
+c) Las indemnizaciones del personal laboral del que haya tenido que prescindir el distribuidor por la extinción del contrato.
+d) Asimismo, en cualquier caso de extinción del contrato, el proveedor vendrá obligado a adquirir del distribuidor todas aquellas mercancías que se hallen en poder de este último, al mismo precio por el que hubieren sido vendidas.
+Las anteriores compensaciones se establecen sin perjuicio del derecho de indemnización a favor de la parte correspondiente por los daños y perjuicios ocasionados por los incumplimientos contractuales en que hubiere podido incurrir la otra parte, siendo nulo cualquier pacto en contrario.
+7. El proveedor no podrá negar su consentimiento a la cesión total o parcial del contrato de distribución de vehículos automóviles e industriales si la empresa cesionaria se compromete por escrito a mantener la organización, estructura y recursos que el empresario cedente mantenía afectos a la actividad de distribución.
+8. La competencia para el conocimiento de las acciones derivadas del contrato de distribución comercial de vehículos automóviles e industriales corresponderá al Juez del domicilio del distribuidor, siendo nulo cualquier pacto en sentido distinto.
+
+## da-2 | Disposición adicional segunda | from 2011-03-06
+La competencia para el conocimiento de las acciones derivadas del contrato de agencia corresponderá al Juez del domicilio del agente, siendo nulo cualquier pacto en contrario.

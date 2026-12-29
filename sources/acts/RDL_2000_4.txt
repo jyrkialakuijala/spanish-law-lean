@@ -1,0 +1,5 @@
+# BOE-A-2000-11834 | Real Decreto-ley 4/2000, de 23 de junio, de Medidas Urgentes de Liberalización en el Sector Inmobiliario y Transportes.
+# as in force on 2026-12-29; last update of the source: 20251218
+
+## 3 | Artículo 3. Condiciones para el ejercicio de la actividad de intermediación inmobiliaria. | from 2000-06-25
+Las actividades enumeradas en el artículo 1 del Decreto 3248/1969, de 4 de diciembre, por el que se aprueba el Reglamento de los Colegios Oficiales de Agentes de la Propiedad Inmobiliaria y de su Junta general, podrán ser ejercidas libremente sin necesidad de estar en posesión de título alguno ni de pertenencia a ningún Colegio oficial.

@@ -1,0 +1,35 @@
+# BOE-A-1992-28740 | Ley 37/1992, de 28 de diciembre, del Impuesto sobre el Valor Añadido.
+# as in force on 2027-01-01; last update of the source: 20261204
+
+## 163-novovicies | Artículo 163 novovicies. Requisitos subjetivos de aplicación. | from 2027-01-01
+Uno. Podrán aplicar el régimen especial de declaración anual los empresarios o profesionales que sean personas físicas o entidades en régimen de atribución de rentas en el Impuesto sobre la Renta de las Personas Físicas, siempre que, en este último caso, todos sus socios, herederos, comuneros o partícipes sean personas físicas, cuyo volumen de operaciones durante el año natural anterior no haya superado los 85.000 euros.
+Dos. Cuando el empresario o profesional hubiera iniciado la realización de actividades empresariales o profesionales en el año natural anterior, el importe del volumen de operaciones deberá elevarse al año.
+Tres. Cuando el empresario o profesional no hubiera iniciado la realización de actividades empresariales o profesionales en el año natural anterior, podrá aplicar este régimen especial en el año natural en curso.
+
+## 163-tricies | Artículo 163 tricies. Condiciones para la aplicación del régimen especial de declaración anual para pequeños empresarios y profesionales. | from 2027-01-01
+Uno. El régimen especial podrá aplicarse por los empresarios o profesionales que cumplan los requisitos establecidos en el artículo anterior y opten por su aplicación en los términos que se establezcan reglamentariamente. La opción se entenderá prorrogada salvo renuncia, que se efectuará en las condiciones que reglamentariamente se establezcan. Esta renuncia tendrá una validez mínima de tres años.
+La renuncia o exclusión de la aplicación del régimen especial determinará la aplicación del régimen general del Impuesto con efectos para el siguiente año natural, salvo que resulte de aplicación algún otro régimen especial.
+Dos. No podrán optar por el régimen especial:
+1.º Los empresarios o profesionales acogidos al régimen simplificado.
+2.º Los empresarios o profesionales acogidos al régimen especial del grupo de entidades.
+3.º Los empresarios o profesionales acogidos al régimen especial del criterio de caja.
+4.º Los empresarios o profesionales cuyo periodo de liquidación coincida con el mes natural conforme al artículo 71.3 del Reglamento del Impuesto sobre el Valor Añadido, salvo que estuvieran obligados a dicho periodo de liquidación exclusivamente conforme al artículo 30 de dicho reglamento. En este último caso, la opción por el régimen especial de declaración anual determinará la baja en el referido registro, con efectos desde el 1 de enero del año natural en que resulte aplicable dicho régimen especial.
+5.º Los empresarios o profesionales acogidos al sistema de cuenta corriente en materia tributaria que se regula en los artículos 138 a 143 del Reglamento General de las actuaciones y los procedimientos de gestión e inspección tributaria y de desarrollo de las normas comunes de los procedimientos de aplicación de los tributos, aprobado por el Real Decreto 1065/2007, de 27 de julio.
+6.º Los empresarios o profesionales cuyo volumen de operaciones en el año inmediato anterior por el total de sus actividades supere los 85.000 euros anuales.
+Tres. Quedan excluidos del régimen de declaración anual los empresarios cuyo volumen de operaciones en el año inmediato anterior por el total de sus actividades supere los 85.000 euros anuales.
+Los efectos de esta causa de exclusión tendrán lugar en el año inmediato posterior a aquel en que se produzca.
+
+## 163-untricies | Artículo 163 untricies. Requisitos objetivos de aplicación. | from 2027-01-01
+Uno. El régimen especial será aplicable por los empresarios o profesionales a que se refiere el artículo 163 novovicies que hayan optado por su aplicación, respecto de las operaciones que se entiendan realizadas en el territorio de aplicación del Impuesto.
+El régimen especial se referirá a todas las operaciones realizadas por el empresario o profesional, sin perjuicio de lo establecido en el apartado siguiente de este artículo.
+Dos. Quedan excluidas del régimen especial las siguientes operaciones:
+1.º Las operaciones acogidas a cualquiera de los demás regímenes especiales, salvo las relativas al régimen especial de los bienes usados, objetos de arte, antigüedades y objetos de colección, al de oro de inversión o al de las agencias de viajes.
+2.º Las importaciones y las operaciones asimiladas a las importaciones.
+
+## 163-duotricies | Artículo 163 duotricies. Contenido del régimen especial de declaración anual para pequeños empresarios y profesionales. | from 2027-01-01
+Uno. El periodo de liquidación de los empresarios o profesionales acogidos al régimen especial coincidirá con el año natural.
+Dos. Los empresarios o profesionales acogidos al régimen especial de declaración anual del Impuesto sobre el Valor Añadido estarán obligados a efectuar tres pagos a cuenta de la deuda tributaria correspondiente a cada año natural en los meses de abril, julio y octubre, en los términos y condiciones que se establezcan reglamentariamente.
+El importe de cada uno de los pagos a cuenta se determinará tomando como referencia la cuota resultante de la autoliquidación anual correspondiente al año natural inmediato anterior, de acuerdo con los importes declarados antes de la finalización del primer trimestre natural del año natural correspondiente, y será el resultado de dividir dicho importe entre cuatro.
+Cuando se trate del primer período en que el sujeto pasivo opte por la aplicación de este régimen especial, la cuantía de los pagos a cuenta se determinará tomando como referencia la suma de las cuotas resultantes de las autoliquidaciones del Impuesto sobre el Valor Añadido correspondientes al conjunto del año natural inmediato anterior, de acuerdo con los importes declarados antes de la finalización del primer trimestre natural del año natural correspondiente.
+En ambos casos, cuando el importe tomado como referencia no hubiera resultado positivo, así como en los supuestos de inicio de la actividad acogida al régimen, el importe del pago a cuenta será cero.
+Tres. Salvo lo previsto en este capítulo, los empresarios o profesionales acogidos a este régimen especial de declaración aplicarán las reglas generales del Impuesto.

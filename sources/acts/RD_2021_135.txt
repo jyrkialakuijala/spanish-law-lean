@@ -1,0 +1,46 @@
+# BOE-A-2021-4568 | Real Decreto 135/2021, de 2 de marzo, por el que se aprueba el Estatuto General de la Abogacía Española.
+# as in force on 2026-12-29; last update of the source: 20251220
+
+## 19 | Artículo 19. Principio de publicidad libre. | from 2021-07-01
+El profesional de la Abogacía podrá realizar libremente publicidad de sus servicios, con pleno respeto de la legislación sobre publicidad, defensa de la competencia y competencia desleal, así como del presente Estatuto General y de los Códigos deontológicos que resulten aplicables.
+
+## 20 | Artículo 20. Publicidad. | from 2021-07-01
+1. La publicidad que realicen los profesionales de la Abogacía respetará en todo caso la independencia, libertad, dignidad e integridad como principios esenciales y valores superiores de la profesión, así como el secreto profesional.
+2. La publicidad no podrá suponer:
+a) La revelación directa o indirecta de hechos, datos o situaciones amparados por el secreto profesional.
+b) La incitación genérica o concreta al pleito o conflicto.
+c) La oferta de servicios profesionales, por sí o mediante terceros, a víctimas directas o indirectas de accidentes o desgracias, así como de catástrofes, calamidades públicas u otros sucesos que hubieran producido un número elevado de víctimas, sean o no delito, en momentos o circunstancias que condicionen la elección libre de profesional de la Abogacía, y en todo caso hasta transcurridos 45 días desde el hecho, en los mismos términos que se establecen en el artículo 8.2 de la Ley 4/2015, de 27 de abril, del Estatuto de la víctima del delito.
+Esta prohibición quedará sin efecto en el caso de que la prestación de estos servicios profesionales haya sido solicitada expresamente por la víctima.
+d) La promesa de obtener resultados que no dependan exclusivamente de la actividad del profesional de la Abogacía.
+e) La referencia a clientes del propio profesional de la Abogacía sin su autorización, salvo lo previsto en el artículo 54.
+f) La utilización de emblemas o símbolos institucionales o colegiales y de aquéllos otros que por su similitud pudieran generar confusión.
+g) La mención de actividades realizadas por el profesional de la Abogacía que sean incompatibles con el ejercicio de la Abogacía.
+3. Las menciones que a la especialización en determinadas materias incluyan los profesionales de la Abogacía en su publicidad deberán responder a la posesión de títulos académicos o profesionales específicos sobre las materias de que se trate, a la superación de cursos formativos de especialización profesional oficialmente homologados o a una práctica profesional que las avalen.
+
+## 26 | Artículo 26. Libre fijación de honorarios. | from 2021-07-01
+La cuantía de los honorarios será libremente convenida entre el cliente y el profesional de la Abogacía con respeto a las normas deontológicas y sobre defensa de la competencia y competencia desleal.
+
+## 27 | Artículo 27. Encargo profesional. | from 2021-07-01
+1. Antes de iniciar su actuación profesional, el profesional de la Abogacía proporcionará a su cliente la información a que se refiere el artículo 48 del presente Estatuto General, preferentemente mediante la utilización de hojas de encargo.
+2. Los Colegios de la Abogacía establecerán modelos de hojas de encargo para promover y facilitar su uso.
+
+## 48 | Artículo 48. Deberes de información e identificación. | from 2021-07-01
+1. El profesional de la Abogacía debe facilitar al cliente su nombre, número de identificación fiscal, Colegio al que pertenece y número de colegiado, domicilio profesional y medio para ponerse en comunicación con él o con su despacho, incluyendo la vía electrónica.
+Cuando se trate de una sociedad profesional o despacho colectivo, deberá informar al cliente de su denominación, forma, datos de registro, régimen jurídico, código de identificación fiscal, dirección o sede desde la que se presten los servicios y medios de contacto, incluyendo la vía electrónica.
+2. Cuando los servicios requeridos exijan la participación de diferentes profesionales de la Abogacía de una misma sociedad u organización, el cliente tendrá derecho a conocer la identidad de todos ellos, el Colegio al que pertenecen y, si se tratara de sociedades profesionales, si son o no socios, así como el profesional de la Abogacía que asuma la dirección del asunto.
+3. El profesional de la Abogacía tiene la obligación de informar a su cliente sobre la viabilidad del asunto que se le confía, procurará disuadirle de promover conflictos o ejercitar acciones judiciales sin fundamento y le aconsejará, en su caso, sobre las vías alternativas para la mejor satisfacción de sus intereses.
+4. Asimismo, le informará sobre los honorarios y costes de su actuación, mediante la presentación de la hoja de encargo o medio equivalente. También le hará saber las consecuencias que puede tener una condena en costas y su cuantía aproximada.
+5. El profesional de la Abogacía deberá informar a su cliente acerca del estado del asunto en que esté interviniendo y sobre las incidencias y resoluciones relevantes que se produzcan. En los procedimientos administrativos y judiciales, si el cliente lo requiere, le proporcionará copia de los diferentes escritos que se presenten o reciban, de las resoluciones judiciales o administrativas que le sean notificadas y de las grabaciones de actuaciones que se hayan producido.
+6. El profesional de la Abogacía solo podrá emitir informes que contengan valoraciones profesionales sobre el resultado probable de un asunto, litigio o una estimación de sus posibles consecuencias económicas, si la petición procede del cliente afectado quien, en todo caso, deberá ser el exclusivo destinatario, salvo que el cliente de manera expresa le autorice a darlo a conocer a un tercero.
+7. Asimismo, el profesional de la Abogacía tiene derecho a recabar del cliente, manteniendo la confidencialidad necesaria, cuanta información y documentación resulte relevante para el correcto ejercicio de su función. En ningún caso el profesional de la Abogacía podrá retener documentación del cliente, sin perjuicio de que pueda conservar copia.
+
+## 50 | Artículo 50. Aceptación y renuncia de encargos profesionales. | from 2021-07-01
+1. El profesional de la Abogacía tendrá plena libertad para aceptar o rechazar la dirección de cualquier asunto que le sea encomendado.
+2. El profesional de la Abogacía podrá cesar en su intervención profesional cuando surjan discrepancias con su cliente y deberá hacerlo cuando concurran circunstancias que afecten a su independencia y libertad en la defensa o al deber de secreto profesional.
+3. El profesional de la Abogacía podrá renunciar a la defensa procesal que le haya sido confiada en cualquier fase del procedimiento, siempre que no se cause indefensión al cliente, estando obligado a despachar los trámites procesales urgentes.
+El profesional de la Abogacía comunicará su renuncia por escrito dirigido al cliente y, en su caso, al órgano judicial o administrativo ante el que hubiere comparecido y deberá proporcionar al compañero que se haga cargo del asunto y que se lo requiera todos los datos e informaciones que sean necesarios para la adecuada defensa del cliente.
+4. La asistencia jurídica gratuita y el turno de oficio se regirán por su propia normativa específica.
+
+## 52 | Artículo 52. Obligaciones en materia de reclamaciones. | from 2021-07-01
+1. Los Profesionales de la Abogacía pondrán a disposición de sus clientes un número de teléfono, un número de fax, una dirección de correo electrónico o una dirección postal para que estos puedan dirigir sus reclamaciones o peticiones de información sobre el servicio prestado.
+2. Los profesionales de la Abogacía deberán dar respuesta a las reclamaciones que se presenten en el plazo más breve posible y, en todo caso, antes de un mes contado desde que se hayan recibido.

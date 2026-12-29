@@ -1,0 +1,42 @@
+# BOE-A-2023-7416 | Real Decreto 192/2023, de 21 de marzo, por el que se regulan los productos sanitarios.
+# as in force on 2026-12-29; last update of the source: 20251220
+
+## 24 | Artículo 24. Distribución y venta. | from 2023-03-23
+1. Únicamente podrán ser objeto de distribución y venta los productos que cumplan lo establecido en el Reglamento (UE) 2017/745 del Parlamento Europeo y del Consejo, de 5 de abril de 2017, y en este real decreto, y que no estén caducados.
+2. La distribución y venta de los productos se efectuará de forma que se garantice el adecuado almacenamiento y conservación de los productos.
+Las actividades de distribución y venta estarán sometidas a la vigilancia e inspección de las autoridades sanitarias de la comunidad autónoma correspondiente.
+3. Los distribuidores y las personas físicas o jurídicas que se dediquen a la actividad de venta deberán realizar una previa comunicación de inicio de actividad a la autoridad sanitaria de la comunidad autónoma donde esté el domicilio social de la empresa, así como a la autoridad sanitaria de la comunidad donde esté ubicado el almacén o los almacenes, en el caso en el que éstos no se encuentren en la misma comunidad, que contendrá:
+a) Identificación del establecimiento de distribución o venta, cuando proceda.
+b) Tipos de productos que distribuye o vende.
+c) Identificación y cualificación del técnico responsable tal y como está previsto en el artículo 25.2, cuando proceda.
+Quedan exceptuadas de realizar tal declaración de actividad de venta al público las oficinas de farmacia, salvo que realicen las actividades contempladas en el artículo 26, en cuyo caso seguirán lo dispuesto en dicho artículo.
+4. Los distribuidores deberán efectuar la comunicación al registro de comercialización de acuerdo con lo establecido en el artículo 18, con excepción de las oficinas de farmacias y cualquier otro punto de venta exclusiva al público.
+5. De acuerdo con el artículo 3.5 del texto refundido de la Ley de garantías y uso racional de los medicamentos y productos sanitarios, se prohíbe la venta al público por correspondencia y por procedimientos telemáticos de productos sanitarios sujetos a prescripción.
+A efectos de este real decreto se entiende como productos sujetos a prescripción:
+a) Los productos a medida.
+b) Los productos fabricados en serie mediante procesos de fabricación industrial con arreglo a las prescripciones escritas de cualquier persona autorizada.
+c) Los financiados por el Sistema Nacional de Salud.
+d) Los que requieran adaptación individualizada.
+e) Los destinados a ser utilizados, o aplicados exclusivamente por profesionales sanitarios. Igualmente se considerarán productos sujetos a prescripción, los productos sin finalidad médica enumerados en el anexo XVI del Reglamento (UE) 2017/745 del Parlamento Europeo y del Consejo, de 5 de abril de 2017, destinados a ser utilizados, o aplicados exclusivamente por otros profesionales.
+En el caso de productos que requieran inicialmente una adaptación individualizada y que sean susceptibles de entregas sucesivas como en el caso de las lentes de contacto, se permitirá la venta el público por correspondencia o procedimientos telemáticos siempre que se verifique que coincide con el producto inicialmente adaptado y se preste el asesoramiento que sea demandado por el usuario del producto.
+6. Podrá efectuarse la venta a través de máquinas expendedoras diseñadas al efecto, siempre que no resulte perjudicada la integridad y seguridad del producto, salvo en los casos de productos sujetos a prescripción.
+7. Queda prohibida la venta al público de productos sanitarios implantables, así como de cualquier otro producto destinado a ser utilizado, o aplicado exclusivamente por profesionales sanitarios o por los profesionales que utilicen o apliquen los productos sin finalidad médica enumerados en el anexo XVI del Reglamento (UE) 2017/745 del Parlamento Europeo y del Consejo, de 5 de abril de 2017.
+Los establecimientos sanitarios, dentro del ámbito de sus competencias, podrán realizar la venta al público de los productos indicados en párrafo anterior, previa comprobación de la correspondiente prescripción.
+8. Queda prohibida la venta ambulante de productos sanitarios.
+
+## 26 | Artículo 26. Establecimientos de venta al público de productos que requieren adaptación individualizada. | from 2023-03-23
+1. Los establecimientos que realicen la venta al público de productos que requieran una adaptación individualizada, deberán contar con el equipamiento necesario para realizar tal adaptación y disponer de un profesional cuya titulación acredite una cualificación adecuada para estas funciones. En el caso de productos ortopédicos y audioprótesis, a los efectos de determinar esta cualificación, se tendrá en cuenta lo dispuesto en los apartados 1 y 2 de la disposición final segunda.
+2. Antes de iniciar la actividad, los establecimientos deberán solicitar y obtener la autorización de la autoridad sanitaria de la comunidad autónoma donde estén establecidos, una vez que esta haya comprobado que reúnen los requisitos señalados en el apartado anterior. A estos efectos, presentarán los datos necesarios del establecimiento, del profesional cualificado y del equipamiento correspondiente.
+
+## 33 | Artículo 33. Régimen de responsabilidad. | from 2023-03-23
+1. Se presume, salvo prueba en contrario, que los daños que afecten a la salud del sujeto de la investigación clínica durante su realización y en el año siguiente a la finalización del tratamiento se han producido como consecuencia de la investigación. Sin embargo, una vez concluido el año, el sujeto de la investigación clínica está obligado a probar el nexo entre la investigación y el daño producido.
+2. A los efectos del régimen de responsabilidad previsto en este artículo serán objeto de resarcimiento todos los gastos derivados del menoscabo en la salud o estado físico de la persona sometida a la investigación clínica, así como los perjuicios económicos que se deriven directamente de dicho menoscabo, siempre que este no sea inherente a la patología objeto de estudio o a la evolución propia de su enfermedad como consecuencia de la ineficacia del tratamiento.
+3. El importe mínimo que se garantizará en concepto de responsabilidad será de 250.000 euros por persona sometida a la investigación clínica, pudiendo ser percibido en forma de indemnización a tanto alzado o de renta equivalente al mismo capital. Podrá establecerse un capital asegurado máximo o importe máximo de la garantía financiera por la investigación clínica y anualidad de 2.500.000 euros.
+
+## 36 | Artículo 36. Productos implantables, tarjeta de implante y registros nacionales de implantes. | from 2023-03-23
+1. Todo fabricante que comercialice en España productos implantables suministrará, junto con el producto y al menos en castellano, toda la información a la que hace referencia el artículo 18.1 del Reglamento (UE) 2017/745 del Parlamento Europeo y del Consejo, de 5 de abril de 2017, incluida la tarjeta de implante.
+2. Los centros sanitarios cumplimentarán la tarjeta de implante incluyendo la identificación del paciente y del centro sanitario.
+3. Los centros sanitarios entregarán al paciente la información a la que se refiere el apartado 1, junto con la tarjeta de implante cumplimentada. Toda esta información debe ser facilitada al menos en castellano.
+4. Las previsiones de los apartados anteriores no serán de aplicación en lo que se refiere a los implantes del artículo 18.3 del Reglamento (UE) 2017/745 del Parlamento Europeo y del Consejo, de 5 de abril de 2017.
+5. En el caso en que se haya dispuesto de un Registro Nacional de Implantes, los centros y profesionales sanitarios tendrán la obligación de comunicar los datos requeridos a los citados registros. Esta comunicación se realizará sin perjuicio de la comunicación que, en su caso, sea exigida por las autoridades sanitarias de las comunidades autónomas donde estén ubicados los centros sanitarios o profesionales que los implanten.
+6. Además de lo requerido en el artículo 27.9 del Reglamento (UE) 2017/745 del Parlamento Europeo y del Consejo, de 5 de abril de 2017, para los productos implantables de clase III, los centros y profesionales sanitarios deberán almacenar y conservar, preferiblemente por medios electrónicos, el UDI de los productos implantables de clase IIa y IIb que les hayan suministrado.

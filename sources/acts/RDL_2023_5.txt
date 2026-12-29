@@ -1,0 +1,453 @@
+# BOE-A-2023-15135 | Real Decreto-ley 5/2023, de 28 de junio, por el que se adoptan y prorrogan determinadas medidas de respuesta a las consecuencias económicas y sociales de la Guerra de Ucrania, de apoyo a la reconstrucción de la isla de La Palma y a otras situaciones de vulnerabilidad; de transposición de Directivas de la Unión Europea en materia de modificaciones estructurales de sociedades mercantiles y conciliación de la vida familiar y la vida profesional de los progenitores y los cuidadores; y de ejecución y cumplimiento del Derecho de la Unión Europea.
+# as in force on 2026-12-29; last update of the source: 20261125
+
+## 1 | Artículo 1. Ámbito objetivo. | from 2023-06-30
+El presente real decreto-ley tiene por objeto la regulación de las modificaciones estructurales, tanto internas como transfronterizas, de las sociedades mercantiles consistentes en la transformación, fusión, escisión y cesión global de activo y pasivo.
+
+## 2 | Artículo 2. Ámbito subjetivo. | from 2023-06-30
+El presente real decreto-ley es aplicable a todas las sociedades que tengan la consideración de mercantiles, bien por la naturaleza de su objeto, bien por la forma de su constitución.
+Las modificaciones estructurales de las sociedades cooperativas se regirán por su específico régimen legal.
+
+## 3 | Artículo 3. Limitaciones y exclusiones. | from 2023-06-30
+1. Las sociedades en liquidación podrán realizar una modificación estructural siempre que no haya comenzado la distribución de su patrimonio entre los socios.
+2. Las sociedades que se encuentren en concurso de acreedores o sometidas a un plan de reestructuración o, en su caso, a un plan de continuación, podrán proceder a una transformación, fusión, escisión o cesión global. La formación de la voluntad social, los derechos de los socios y la protección de los acreedores se ajustarán a lo previsto en el Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
+3. A los efectos de la aplicación de la regla del mejor interés de los acreedores de las sociedades sometidas a un plan de reestructuración, la cuota hipotética de liquidación se calculará por referencia a lo que se obtendría en un procedimiento concursal abierto en España.
+4. No podrán proceder a una transformación transfronteriza sociedades que se encuentren en liquidación concursal.
+5. Este real decreto-ley no se aplica a las sociedades objeto de los instrumentos, competencias y mecanismos de resolución previstos en el título IV de la Directiva 2014/59 UE.
+
+## 4 | Artículo 4. Proyecto de modificación estructural. | from 2023-06-30
+1. Los administradores de la sociedad o sociedades que realicen o participen en una modificación estructural deberán elaborar un proyecto que contendrá, al menos, las menciones siguientes:
+1.º La forma jurídica, razón social y domicilio social de la sociedad o sociedades participantes y, en su caso, los mismos datos respecto de la sociedad resultante.
+2.º La modificación y el calendario indicativo propuestos de realización de la operación.
+3.º Los derechos que vayan a conferirse por la sociedad resultante a los socios que gocen de derechos especiales o a los tenedores de valores o títulos que no sean acciones, participaciones o, en su caso, cuotas, o las medidas propuestas que les afecten.
+4.º Las implicaciones de la operación para los acreedores y, en su caso, toda garantía personal o real que se les ofrezca.
+5.º Toda ventaja especial otorgada a los miembros de los órganos de administración, dirección, supervisión o control de la sociedad o sociedades que realicen o participen en la modificación estructural.
+6.º Los detalles de la oferta de compensación en efectivo a los socios que dispongan del derecho a enajenar sus acciones, participaciones o, en su caso, cuotas.
+7.º Las consecuencias probables de la operación para el empleo.
+2. El proyecto contendrá además las menciones que para cada tipo de modificación estructural se establecen en este real decreto-ley.
+
+## 5 | Artículo 5. Informe del órgano de administración. | from 2023-06-30
+1. Los administradores elaborarán un informe para los socios y los trabajadores explicando y justificando los aspectos jurídicos y económicos de la modificación estructural, sus consecuencias para los trabajadores, así como, en particular, para la actividad empresarial futura de la sociedad y para sus acreedores.
+2. El informe incluirá una sección destinada a los socios y otra a los trabajadores. La sociedad podrá decidir si elabora un informe que contenga esas dos secciones, o si elabora informes por separado destinados, respectivamente, a los socios y los trabajadores.
+3. En la sección del informe destinada a los socios se explicarán, en particular:
+1.º La compensación en efectivo propuesta en el proyecto en caso de ejercicio por los socios que dispongan del derecho a enajenar sus acciones, participaciones o cuotas, y el método empleado para determinar tal compensación.
+2.º El tipo de canje de las acciones, participaciones o cuotas, el importe de cualquier compensación en efectivo que proceda y el método o métodos empleados para determinar dicho tipo, así como el procedimiento de canje, en el caso de fusiones y escisiones.
+3.º Las consecuencias de la modificación estructural para los socios.
+4.º El eventual impacto de género de la modificación propuesta en los órganos de administración, así como su incidencia en la responsabilidad social de la empresa.
+5.º Los derechos y las vías de recurso a disposición de los socios de conformidad con este real decreto-ley.
+4. La sección del informe destinada a los socios no será exigible cuando así lo hayan acordado todos los socios con derecho de voto de la sociedad o sociedades participantes y, además, todas las personas que, en su caso, según la ley o los estatutos sociales, fueran titulares de ese derecho o cuando así se establezca en el régimen particular de cada modificación estructural.
+5. En la sección del informe destinada a los trabajadores se explicarán:
+1.º Las consecuencias de la operación para las relaciones laborales, así como, en su caso, cualquier medida destinada a preservar dichas relaciones.
+2.º Cualquier cambio sustancial en las condiciones de empleo aplicables o en la ubicación de los centros de actividad de la sociedad.
+3.º El modo en que los factores contemplados en los apartados 1 y 2 afectan a las filiales de la sociedad.
+6. Al menos un mes antes de la fecha de celebración de la junta general que apruebe la operación, los administradores de la sociedad o sociedades participantes pondrán el informe o informes a disposición de los socios y de los representantes de los trabajadores de la sociedad o, cuando no existan tales representantes, de los propios trabajadores, junto con el proyecto de modificación estructural, de estar disponible. Dicha puesta a disposición se realizará mediante su inserción en la página web de la sociedad de existir esta y, en su defecto, mediante su remisión por vía electrónica. En las operaciones transfronterizas dicho plazo será de seis semanas.
+7. Cuando el órgano de administración reciba, en tiempo oportuno, una opinión sobre la información a que se refieren los apartados 1 y 5 de los representantes de los trabajadores o, cuando no existan tales representantes, de los propios trabajadores, se informará a los socios de dicha opinión, que se adjuntará al informe.
+8. No se requerirá la sección del informe destinada a los trabajadores cuando la sociedad y sus filiales, de haberlas, no tengan más trabajadores que los que formen parte del órgano de administración o de dirección o la modificación consista en una transformación interna.
+
+## 6 | Artículo 6. Informe de experto independiente. | from 2023-06-30
+1. Un experto independiente designado por el Registrador Mercantil, a solicitud de los administradores, examinará el proyecto de modificación estructural y elaborará un informe destinado a los socios en los términos previstos para cada tipo de operación. Ese informe se pondrá a su disposición al menos un mes antes de la fecha de la junta general que apruebe la modificación estructural.
+El informe se dividirá en distintas partes, según su objeto. En la primera parte, el informe incluirá la opinión del experto sobre:
+1.º si es adecuada la compensación en efectivo ofrecida a los socios que, como consecuencia de la modificación estructural, dispongan de un derecho a enajenar sus acciones; o
+2.º si es adecuado el tipo de canje de las acciones, participaciones o cuotas fijado en las fusiones y escisiones.
+2. En la segunda parte, el informe se pronunciará sobre la suficiencia del capital aportado. Esta segunda parte sólo será necesaria cuando la sociedad resultante o beneficiaria de la modificación estructural sea una sociedad anónima o comanditaria por acciones.
+3. En la tercera parte, el informe podrá contener, a solicitud de los administradores, una valoración sobre la adecuación de las garantías ofrecidas, en su caso, a los acreedores.
+4. En la primera parte del informe se deberá exponer los métodos seguidos por los administradores para determinar la compensación en efectivo propuesta o el tipo de canje fijado, explicar si esos métodos son adecuados con expresión de los valores a los que conducen, la importancia relativa atribuida a esos métodos en la determinación del valor considerado y, si existieran, las dificultades especiales de valoración, y manifestar si la compensación en efectivo o el tipo de canje están o no justificados.
+En particular, al valorar la compensación en efectivo, el experto tendrá en cuenta todo precio de mercado de las acciones, participaciones o cuotas en la sociedad antes del anuncio del proyecto o el valor de la sociedad sin considerar el efecto de la operación propuesta, determinado de conformidad con los métodos de valoración generalmente aceptados.
+5. El experto estará facultado para obtener de la sociedad o sociedades participantes toda la información necesaria para cumplir con su labor pericial.
+6. El informe deberá estar vigente en el momento de celebración de la junta general que apruebe la modificación estructural en la sociedad o sociedades participantes.
+7. No se exigirá el informe de experto sobre la compensación en efectivo o el tipo de canje cuando así lo hayan acordado todos los socios con derecho de voto de la sociedad o sociedades participantes en la operación o cuando así se establezca en el régimen particular de cada modificación estructural.
+
+## 7 | Artículo 7. Publicidad preparatoria del acuerdo. | from 2023-06-30
+1. Al menos un mes antes de la fecha de la junta general que vaya a acordar una modificación estructural, los administradores de la sociedad o sociedades participantes están obligados a insertar en la página web de dicha sociedad o sociedades además de los que se especifiquen para cada tipo de modificación estructural, los siguientes documentos:
+1.º El proyecto de modificación estructural;
+2.º Un anuncio por el que se informe a los socios, acreedores y representantes de los trabajadores de la sociedad, o, cuando no existan tales representantes, a los propios trabajadores, de que pueden presentar a la sociedad, a más tardar cinco días laborables antes de la fecha de la junta general, observaciones relativas al proyecto; y
+3.º El informe de experto independiente, cuando proceda, excluyendo, en su caso, la información confidencial que contuviera.
+La inserción de dichos documentos en la página web deberá mantenerse hasta que finalice el plazo para el ejercicio por los acreedores de los derechos que les correspondan.
+2. El hecho de la inserción de esos documentos en la página web se publicará de forma gratuita en el «Boletín Oficial del Registro Mercantil», con expresión de la página web en que figure y de la fecha de la inserción. La inserción en la web del proyecto y la fecha de la misma se acreditarán mediante la certificación del contenido de aquélla, remitido al correspondiente Registro Mercantil, debiéndose publicar en el «Boletín Oficial del Registro Mercantil» dentro de los cinco días siguientes a la recepción de la última certificación.
+3. Los administradores también pueden depositar dicha información voluntariamente en el Registro Mercantil correspondiente a cada una de ellas.
+4. Si la sociedad o sociedades que participan en la modificación estructural careciera de página web, los administradores están obligados a depositar los documentos previstos en el apartado 1 en el Registro Mercantil de su domicilio social. Efectuado el depósito, el registrador comunicará al Registrador Mercantil Central, para su inmediata publicación gratuita en el «Boletín Oficial del Registro Mercantil», el hecho del depósito y la fecha en que hubiere tenido lugar.
+5. La publicación del anuncio de convocatoria de las juntas de socios que hayan de resolver sobre la operación o la comunicación individual de ese anuncio a los socios no podrá realizarse antes de la publicación de la inserción o del depósito de la documentación en el «Boletín Oficial del Registro Mercantil».
+6. Los documentos previstos en el apartado 1 podrán presentarse telemáticamente en el Registro Mercantil competente con la firma electrónica cualificada de quienes los suscriban.
+7. El acceso a la documentación depositada en el Registro Mercantil o a la información presentada en el mismo será público y gratuito mediante el sistema de interconexión de registros.
+8. Los aranceles registrales por la publicidad prevista en los apartados anteriores no podrán superar la recuperación del coste de la prestación de tales servicios.
+
+## 8 | Artículo 8. Aprobación por la junta general. | from 2023-06-30
+1. Las modificaciones estructurales deben ser acordadas necesariamente por la junta general, con los requisitos y formalidades establecidos en el régimen de la sociedad o sociedades que participen en dicha operación, con las salvedades previstas en este real decreto-ley.
+2. La junta general de la sociedad tomará nota de los informes de administradores y, en su caso, de las opiniones presentadas por los trabajadores o sus representantes en relación con dichos informes. Asimismo, tomará nota de los informes de los expertos independientes, así como de las observaciones presentadas, en su caso, por socios, acreedores o trabajadores. A la vista de todo ello, la junta general de la sociedad acordará la aprobación o no del proyecto de modificación estructural.
+3. La junta general podrá supeditar la ejecución de la operación a la ratificación expresa por la propia junta de las disposiciones que regulan la implicación y participación de los trabajadores.
+4. En las sociedades anónimas, para la aprobación del proyecto por la junta general, será necesaria en primera convocatoria, la concurrencia de accionistas presentes o representados que posean, al menos, el cincuenta por ciento del capital suscrito con derecho de voto. En segunda convocatoria será suficiente la concurrencia del veinticinco por ciento de dicho capital. Cuando el capital presente o representado alcance, al menos, el cincuenta por ciento, bastará con que el acuerdo se adopte por mayoría absoluta. Se requerirá el voto favorable de los dos tercios del capital presente o representado en la junta cuando en segunda convocatoria concurran accionistas que representen el veinticinco por ciento o más del capital suscrito con derecho de voto sin alcanzar el cincuenta por ciento.
+5. En las sociedades de responsabilidad limitada, la aprobación del proyecto por la junta general requerirá el voto favorable de, al menos, dos tercios de los votos correspondientes a las participaciones en que se divida el capital social.
+6. Los estatutos sociales podrán elevar los quorum y mayorías previstas en los dos apartados anteriores siempre que no superen el noventa por ciento de los derechos de voto que corresponden al capital social presente o representado en la junta general.
+7. Todo cambio del proyecto de modificación estructural requerirá la misma mayoría.
+
+## 9 | Artículo 9. Acuerdo unánime de modificación estructural. | from 2023-06-30
+1. El acuerdo de modificación estructural podrá adoptarse sin necesidad de publicar o depositar los documentos exigidos por la ley, aunque deberán incorporarse a la escritura de modificación estructural, y sin anuncio sobre la posibilidad de formular observaciones ni informe de los administradores sobre el proyecto de modificación, cuando se adopte por la sociedad o por cada una de las sociedades participantes en junta universal y por unanimidad de todos los socios con derecho de voto y, en su caso, de quienes de acuerdo con la ley o los estatutos pudieran ejercer legítimamente ese derecho.
+2. Los derechos de información de los trabajadores sobre la modificación estructural, incluido el informe de los administradores sobre los efectos que pudiera tener sobre el empleo, no podrán ser restringidos por el hecho de que la modificación estructural sea aprobada en junta universal.
+
+## 10 | Artículo 10. Publicación del acuerdo. | from 2023-06-30
+1. El acuerdo de modificación estructural, una vez adoptado, se publicará en el «Boletín Oficial del Registro Mercantil» y en la página web de la sociedad o, a falta de ella, en uno de los diarios de mayor difusión en las provincias en las que cada una de las sociedades tenga su domicilio. En el anuncio se hará constar el derecho que asiste a los socios y acreedores de obtener el texto íntegro del acuerdo adoptado y del balance presentado.
+2. No será necesaria la publicación a que se refiere el apartado anterior cuando el acuerdo se comunique individualmente por escrito o vía electrónica a todos los socios y acreedores, por un procedimiento que asegure la recepción de aquél en la dirección que figure en la documentación de la sociedad.
+
+## 11 | Artículo 11. Impugnación del acuerdo. | from 2023-06-30
+No constituirán por sí solos, individual o conjuntamente, motivos de impugnación del acuerdo de modificación estructural, los siguientes:
+1.º La compensación en efectivo ofrecida en el proyecto por la enajenación de las acciones, participaciones o cuotas de los socios fue fijada inadecuadamente;
+2.º La relación de canje de las acciones, participaciones o cuotas fue fijada inadecuadamente; o
+3.º La información facilitada sobre la compensación en efectivo o la relación de canje no cumplía los requisitos legales.
+
+## 12 | Artículo 12. Protección de los socios: derecho a una compensación en efectivo y tipo de canje. | from 2023-06-30
+1. Los socios que conforme al régimen específico de la modificación estructural proyectada tengan el derecho a enajenar sus acciones, participaciones o cuotas a cambio de una compensación en efectivo adecuada, podrán ejercitarlo siempre que hayan votado en contra de la aprobación del correspondiente proyecto o sean titulares de acciones o participaciones sin voto.
+En concreto, los socios dispondrán de este derecho en las transformaciones internas, en las fusiones por absorción de sociedad participada al 90% cuando no se elaboren los informes de administradores y de expertos sobre el proyecto de fusión y en las operaciones transfronterizas cuando vayan a quedar sometidos a una ley extranjera.
+2. Los socios que pretendan ejercitar el derecho a enajenar sus acciones, participaciones o, cuotas, deberán comunicarlo a la sociedad en el plazo de 20 días desde la fecha de la junta general que haya aprobado el acuerdo de modificación estructural. La sociedad dispondrá de una dirección electrónica a la que los socios puedan comunicar su decisión.
+3. La compensación en efectivo establecida en el correspondiente proyecto de modificación se abonará dentro del plazo de dos meses a contar desde la fecha en que surta efecto la modificación.
+4. Cuando el socio que haya declarado su voluntad de ejercer el derecho de enajenación de sus acciones, participaciones o, cuotas, considere que la compensación en efectivo ofrecida por la sociedad no se ha fijado adecuadamente, tendrá derecho a reclamar una compensación en efectivo complementaria ante el Juzgado de lo Mercantil del domicilio social, cuya competencia será exclusiva, o el tribunal arbitral estatutariamente previsto, dentro del plazo de dos meses desde la fecha en que hayan recibido o hubieran debido recibir la compensación inicial.
+Será exclusivamente competente para conocer dicha reclamación, también en el ámbito internacional, el Juzgado de lo Mercantil del domicilio de la sociedad o, en su caso, el tribunal arbitral estatutariamente previsto.
+5. El ejercicio de los derechos previstos en este artículo no paralizará la operación de modificación estructural ni impedirá su inscripción en el Registro Mercantil.
+6. La protección de los socios en el tipo de canje de acciones, participaciones o cuotas, se realizará conforme a las reglas previstas para la fusión.
+
+## 13 | Artículo 13. Protección de los acreedores. | from 2023-06-30
+1. Los acreedores cuyos créditos hayan nacido con anterioridad a la publicación del correspondiente proyecto, aun no hayan vencido en el momento de dicha publicación, que no estén conformes con las garantías ofrecidas o con la falta de ellas en aquel proyecto y hayan notificado a la sociedad su disconformidad, podrán, dentro del plazo de 1 mes para las operaciones internas y 3 meses para las transfronterizas a partir de dicha publicación:
+1.º Acudir al Registrador Mercantil del domicilio social, si se ha emitido informe de experto independiente sobre las garantías considerándolas inadecuadas. En este caso, el Registrador Mercantil dará traslado en el plazo de 5 días a la sociedad para que ésta en el plazo 15 días pueda, en su caso, ampliarlas u ofrecer otras nuevas.
+Si tras ello el acreedor sigue insatisfecho, podrá en el plazo de 10 días solicitar al Juzgado de lo Mercantil competente las garantías que, en su caso, deba prestar la sociedad.
+2.º Acudir al Juzgado de lo Mercantil, si se ha emitido informe de experto independiente sobre las garantías considerándolas adecuadas. En este caso, el Juzgado de lo Mercantil tramitará el procedimiento y realizará la comunicación al Registrador Mercantil.
+3.º Solicitar del Registrador Mercantil que nombre un experto independiente en el plazo de cinco días, dentro del plazo de 3 meses desde la publicación del proyecto, si no se ha emitido informe de experto independiente sobre las garantías los acreedores. El experto se pronunciará en el plazo de 20 días en un único informe sobre la adecuación de las garantías de todos los acreedores que lo hayan solicitado.
+Si el informe de este experto considera que las garantías son inadecuadas, se estará a lo previsto en el número 1.º, y si considera que son adecuadas, a lo previsto en el número 2.º El coste de dicho informe será a cargo de la sociedad, salvo que esta hubiera hecho la declaración sobre la situación financiera prevista en este real decreto-ley, el informe del experto considere las garantías adecuadas o el juez, en su caso, desestime la reclamación judicial del acreedor.
+2. En los casos en que no sea necesaria la publicación del proyecto de fusión, la fecha de nacimiento del crédito a los efectos de la protección de los acreedores deberá ser anterior a la fecha de publicación del acuerdo de fusión adoptado por la junta general o, en los casos que así proceda, por el consejo de administración o a la fecha de la comunicación individual de ese acuerdo al acreedor.
+3. El ejercicio de los derechos previstos en este artículo no paralizará la operación de modificación estructural ni impedirá su inscripción en el Registro Mercantil.
+4. Los obligacionistas podrán ejercer sus derechos en los mismos términos que los restantes acreedores, salvo que la modificación estructural hubiere sido aprobada por la asamblea de obligacionistas.
+
+## 14 | Artículo 14. Adecuación y eficacia de las garantías. | from 2023-06-30
+1. Los acreedores, para que se le concedan o completen las garantías de sus créditos, deberán demostrar que la satisfacción de sus derechos está en riesgo debido a la modificación estructural y que no han obtenido garantías adecuadas de la sociedad. Se presumirá, salvo prueba en contrario, que las garantías son adecuadas o necesarias cuando el informe de experto independiente haya constatado esa adecuación o la sociedad haya emitido la declaración sobre la situación financiera en los términos previstos en el siguiente artículo.
+2. En todo caso, la eficacia de estas garantías quedará supeditada a que la modificación estructural surta efecto.
+
+## 15 | Artículo 15. Declaración sobre la situación financiera. | from 2023-06-30
+1. El órgano de administración de la sociedad que realice o participe en una operación podrá adjuntar para su publicación junto con el proyecto una declaración que refleje con exactitud la situación financiera actual en una fecha no anterior a un mes antes de la publicación de dicha declaración. En ella se hará constar que sobre la base de la información a su disposición y después de haber efectuado las averiguaciones que sean razonables, no conoce ningún motivo por el que la sociedad, después de que la operación surta efecto, no pueda responder de sus obligaciones al vencimiento de estas.
+2. Tratándose de una escisión, la declaración del órgano de administración se referirá además a la capacidad de la o las sociedades beneficiarias de responder de las obligaciones que se le hayan atribuido en virtud del proyecto de escisión al vencimiento de estas.
+
+## 16 | Artículo 16. Eficacia de la inscripción y validez de la operación. | from 2023-06-30
+1. El Registrador Mercantil procederá a la inscripción de la operación de modificación estructural una vez que compruebe que se han cumplido debidamente todas las condiciones exigidas y se han cumplimentado correctamente todos los trámites necesarios. A los efectos de este real decreto-ley, la eficacia de la modificación estructural se producirá desde la fecha de su inscripción en el Registro Mercantil.
+2. No podrá declararse la nulidad de una modificación estructural una vez inscrita. Quedan a salvo las acciones resarcitorias que correspondan a socios y terceros.
+3. También queda a salvo la aplicación de las disposiciones de derecho penal, de prevención y lucha contra la financiación del terrorismo y de derecho laboral y tributario, para imponer medidas y sanciones después de la fecha en que haya surtido efectos la modificación estructural. Asimismo, queda a salvo la legislación especial relativa al acceso, cesión o comunicación de información de naturaleza tributaria.
+
+## 17 | Artículo 17. Concepto. | from 2023-06-30
+En virtud de la transformación una sociedad adopta un tipo social distinto, conservando su personalidad jurídica.
+
+## 18 | Artículo 18. Supuestos de posible transformación. | from 2023-06-30
+1. Una sociedad mercantil inscrita podrá transformarse en cualquier otro tipo de sociedad mercantil.
+2. Una sociedad mercantil inscrita, así como una agrupación europea de interés económico, podrán transformarse en agrupación de interés económico. Igualmente, una agrupación de interés económico podrá transformarse en cualquier tipo de sociedad mercantil y en agrupación europea de interés económico.
+3. Una sociedad civil podrá transformarse en cualquier tipo de sociedad mercantil.
+4. Una sociedad anónima podrá transformarse en sociedad anónima europea. Igualmente, una sociedad anónima europea podrá transformarse en sociedad anónima.
+5. Una sociedad cooperativa podrá transformarse en sociedad mercantil, y una sociedad mercantil inscrita en sociedad cooperativa.
+6. Una sociedad cooperativa podrá transformarse en sociedad cooperativa europea y una sociedad cooperativa europea podrá transformarse en sociedad cooperativa.
+
+## 20 | Artículo 20. Proyecto de transformación. | from 2023-06-30
+1. El proyecto contendrá, además de las menciones enumeradas en las disposiciones comunes, las siguientes:
+1.º Los datos identificadores de la inscripción de la sociedad en el Registro Mercantil.
+2.º El proyecto de escritura social o estatutos de la sociedad que resulte de la transformación, así como, otros pactos sociales que vayan a constar en documento público.
+2. En las transformaciones internas no será necesario que el proyecto contenga ofrecimiento de garantías a los acreedores.
+3. El proyecto se acompañará de la siguiente documentación:
+1.º El balance de la sociedad a transformar, que deberá estar cerrado dentro de los seis meses anteriores a la fecha prevista para la reunión, junto con un informe sobre las modificaciones patrimoniales significativas que hayan podido tener lugar con posterioridad al mismo.
+2.º El informe del auditor de cuentas sobre el balance presentado, cuando la sociedad que se transforme esté obligada a someter sus cuentas a auditoría.
+3.º La acreditación de encontrarse al corriente en el cumplimiento de las obligaciones tributarias y frente a la Seguridad Social, mediante la aportación de los correspondientes certificados, válidos y emitidos por el órgano competente.
+
+## 21 | Artículo 21. Informe del órgano de administración. | from 2023-06-30
+1. El informe contendrá las menciones enumeradas en las disposiciones comunes del Título I.
+2. Los administradores de la sociedad están obligados a informar a la junta de socios a la que se someta la aprobación de la transformación, sobre cualquier modificación importante del activo o del pasivo acaecida entre la fecha del informe justificativo de la transformación y del balance puestos a disposición de los socios y la fecha de la reunión de la junta.
+3. No será precisa la puesta a disposición o envío de la información a que se refiere el apartado primero cuando el acuerdo de transformación se adopte en junta universal y por unanimidad.
+
+## 22 | Artículo 22. Informe de experto independiente. | from 2023-06-30
+El informe de experto independiente solo será necesario en los casos de transformación en sociedad anónima o sociedad comanditaria por acciones y tendrá como único objeto la valoración de las aportaciones no dinerarias.
+
+## 23 | Artículo 23. Requisitos del acuerdo de transformación. | from 2023-06-30
+1. El acuerdo de transformación se adoptará con los requisitos y formalidades establecidos en el régimen de la sociedad que se transforma.
+2. El acuerdo deberá incluir la aprobación del balance de la sociedad presentado para la transformación, con las modificaciones que en su caso resulten procedentes, así como de las menciones exigidas para la constitución de la sociedad cuyo tipo se adopte.
+
+## 24 | Artículo 24. Protección de los socios. | from 2023-06-30
+1. Los socios y los titulares de acciones o participaciones sin voto tendrán derecho a enajenar sus acciones o participaciones a la sociedad o a los socios o terceros que esta proponga a cambio de una compensación en efectivo adecuada, en los términos previstos para la protección de socios en las disposiciones comunes.
+2. Los socios que por efecto de la transformación hubieran de asumir una responsabilidad personal por las deudas sociales y no hubieran votado a favor del acuerdo de transformación quedarán automáticamente separados de la sociedad, si no se adhieren fehacientemente a él dentro del plazo de un mes a contar desde la fecha de su adopción cuando hubieren asistido a la junta de socios, o desde la comunicación de ese acuerdo cuando no hubieran asistido. La valoración de las acciones o participaciones correspondientes a los socios que resulten separados se hará conforme a lo previsto en las disposiciones comunes.
+
+## 25 | Artículo 25. Subsistencia de las obligaciones de los socios. | from 2023-06-30
+1. La transformación por sí sola no liberará a los socios del cumplimiento de sus obligaciones frente a la sociedad.
+2. Si el tipo social en que se transforma la sociedad exige el desembolso íntegro del capital social, habrá de procederse al desembolso con carácter previo al acuerdo de transformación o, en su caso, a una reducción de capital con finalidad de condonación de dividendos pasivos. En el primer caso, la realidad de los desembolsos efectuados se acreditará ante el notario autorizante de la escritura pública y los documentos acreditativos se incorporarán a la misma en original o testimonio.
+
+## 26 | Artículo 26. Participación de los socios en la sociedad transformada. | from 2023-06-30
+1. El acuerdo de transformación no podrá modificar la participación social de los socios si no es con el consentimiento de todos los que permanezcan en la sociedad.
+2. En el caso de una sociedad con uno o más socios industriales que se transforme en un tipo social en el que no existan tales socios, la participación de éstos en el capital de la nueva sociedad transformada será la que corresponda a la cuota de participación que les hubiera sido asignada en la escritura de constitución de la sociedad o, en su defecto, la que se convenga entre todos los socios, reduciéndose proporcionalmente en ambos casos la participación de los demás socios.
+La subsistencia, en su caso, de la obligación personal del socio industrial en la sociedad una vez transformada exigirá siempre el consentimiento del socio y deberá instrumentarse como prestación accesoria en las condiciones que se establezcan en los estatutos sociales.
+
+## 27 | Artículo 27. Sociedades que tuvieran emitidas obligaciones u otros valores. | from 2023-06-30
+La transformación de una sociedad que tuviera emitidas obligaciones u otros valores en otro tipo social al que no le esté permitido emitirlos y la de una sociedad anónima que tuviera emitidas obligaciones convertibles en acciones en otro tipo social diferente, sólo podrán acordarse si previamente se hubiera procedido a la amortización o a la conversión, en su caso, de las obligaciones emitidas.
+
+## 28 | Artículo 28. Titulares de derechos especiales. | from 2023-06-30
+1. La transformación no podrá tener lugar si, dentro del mes siguiente a la publicación en el «Boletín Oficial del Registro Mercantil» del acuerdo de la misma o del envío de la comunicación individual por escrito, se opusieran titulares de derechos especiales distintos de las acciones, de las participaciones o de las cuotas que no puedan mantenerse después de la transformación.
+2. Esa oposición no producirá efecto alguno si es realizada por un socio que hubiere votado a favor de la transformación.
+
+## 29 | Artículo 29. Modificaciones adicionales a la transformación. | from 2023-06-30
+1. La transformación de la sociedad podrá ir acompañada de la incorporación de nuevos socios.
+2. Cuando la transformación vaya acompañada de la modificación del objeto, el domicilio, el capital social u otros extremos de la escritura o de los estatutos, habrán de observarse los requisitos específicos de esas operaciones conforme a las disposiciones que rijan el nuevo tipo social.
+
+## 30 | Artículo 30. Escritura pública de transformación. | from 2023-06-30
+1. La escritura pública de transformación habrá de ser otorgada por la sociedad y por todos los socios que pasen a responder personalmente de las deudas sociales.
+2. Además de las menciones exigidas para la constitución de la sociedad cuyo tipo se adopte, la escritura pública de transformación habrá de contener la relación de socios que hubieran quedado automáticamente separados y el capital que representen, así como la cuota, las acciones o participaciones que se atribuyan a cada socio en la sociedad transformada.
+
+## 31 | Artículo 31. Eficacia de la transformación. | from 2023-06-30
+La eficacia de la transformación quedará supeditada a la inscripción de la escritura pública en el Registro Mercantil, que solo se podrá llevar a cabo una vez acreditado el cumplimiento de las condiciones anteriormente referidas.
+
+## 32 | Artículo 32. Responsabilidad de los socios por las deudas sociales y protección de acreedores. | from 2023-06-30
+1. Los socios que en virtud de la transformación asuman responsabilidad personal e ilimitada por las deudas sociales responderán en la misma forma de las deudas anteriores a la transformación.
+2. Salvo que los acreedores sociales hayan consentido expresamente la transformación, subsistirá la responsabilidad de los socios que respondían personalmente de las deudas de la sociedad transformada por las deudas sociales contraídas con anterioridad a la transformación de la sociedad. Esta responsabilidad prescribirá a los cinco años a contar desde la publicación de la transformación en el «Boletín Oficial del Registro Mercantil».
+3. En las transformaciones internas no serán aplicables las disposiciones comunes sobre protección de acreedores.
+
+## 33 | Artículo 33. Concepto. | from 2023-06-30
+En virtud de la fusión, dos o más sociedades mercantiles inscritas se integran en una única sociedad mediante la transmisión en bloque de sus patrimonios y la atribución a los socios de las sociedades que se extinguen de acciones, participaciones o cuotas de la sociedad resultante, que puede ser de nueva creación o una de las sociedades que se fusionan.
+
+## 34 | Artículo 34. Clases de fusión. | from 2023-06-30
+1. La fusión en una nueva sociedad implicará la extinción de cada una de las sociedades que se fusionan y la transmisión en bloque de los respectivos patrimonios sociales a la nueva entidad, que adquirirá por sucesión universal los derechos y obligaciones de aquéllas.
+2. Si la fusión hubiese de resultar de la absorción de una o más sociedades por otra ya existente, ésta adquirirá por sucesión universal los patrimonios de las sociedades absorbidas, que se extinguirán, aumentando, en su caso, el capital social de la sociedad absorbente en la cuantía que proceda.
+
+## 35 | Artículo 35. Continuidad en la participación. | from 2023-06-30
+1. Los socios de las sociedades extinguidas se integrarán en la sociedad resultante de la fusión, recibiendo un número de acciones o participaciones, o una cuota, en proporción a su respectiva participación en aquellas sociedades.
+2. En el caso de una sociedad con uno o más socios industriales que se fusione en otra en la que no puedan existir tales socios, la participación de éstos en el capital de la sociedad resultante de la fusión se determinará atribuyendo a cada uno de ellos la participación en el capital de la sociedad extinguida correspondiente a la cuota de participación que le hubiera sido asignada en la escritura de constitución, o en su defecto, la que se convenga entre todos los socios de dicha sociedad, reduciéndose proporcionalmente en ambos casos la participación de los demás socios.
+La subsistencia, en su caso, de la obligación personal del socio industrial en la sociedad que resulte de la fusión, exigirá siempre el consentimiento del socio y deberá instrumentarse como prestación accesoria cuando no puedan existir socios industriales.
+
+## 36 | Artículo 36. Tipo de canje. | from 2023-06-30
+1. En las operaciones de fusión el tipo de canje de las acciones, participaciones o cuotas de las sociedades que participan en la misma debe establecerse sobre la base del valor razonable de su patrimonio.
+2. Cuando sea conveniente para ajustar el tipo de canje, los socios podrán recibir, además, una compensación en dinero que no exceda del diez por ciento del valor nominal de las acciones, de las participaciones o del valor contable de las cuotas atribuidas.
+
+## 37 | Artículo 37. Prohibición de canje de participaciones propias. | from 2023-06-30
+Las acciones, participaciones o cuotas de las sociedades que se fusionan, que estuvieran en poder de cualquiera de ellas o en poder de otras personas que actuasen en su propio nombre, pero por cuenta de esas sociedades, no podrán canjearse por acciones, participaciones o cuotas de la sociedad resultante de la fusión y, en su caso, deberán ser amortizadas o extinguidas.
+
+## 39 | Artículo 39. Proyecto común de fusión. | from 2023-06-30
+1. Los administradores de cada una de las sociedades que participen en la fusión habrán de redactar y suscribir un proyecto común de fusión. Si falta la firma de alguno de ellos, se señalará al final del proyecto, con indicación de la causa.
+2. Una vez suscrito el proyecto común de fusión, los administradores de las sociedades que se fusionen se abstendrán de realizar cualquier clase de acto o de concluir cualquier contrato que pudiera comprometer la aprobación del proyecto o modificar sustancialmente la relación de canje de las acciones, participaciones o cuotas.
+3. El proyecto de fusión quedará sin efecto si no hubiera sido aprobado por las juntas de socios de todas las sociedades que participen en la fusión dentro de los seis meses siguientes a su fecha.
+
+## 40 | Artículo 40. Contenido del proyecto común de fusión. | from 2023-06-30
+El proyecto común de fusión además de las menciones contempladas en las disposiciones comunes incluirá:
+1.º Los datos identificadores de la inscripción de las sociedades participantes en el Registro Mercantil.
+2.º Los de la sociedad resultante de la fusión o, en su caso, el proyecto de escritura y estatutos de la sociedad de nueva creación.
+3.º El tipo de canje de las acciones, participaciones o cuotas, la compensación complementaria en dinero si se hubiera previsto y, en su caso, el procedimiento de canje.
+4.º La incidencia que la fusión haya de tener sobre las aportaciones de industria o en las prestaciones accesorias en las sociedades que se extinguen y las compensaciones que vayan a otorgarse, en su caso, a los socios afectados en la sociedad resultante.
+5.º La fecha a partir de la cual los titulares de las nuevas acciones, participaciones o cuotas tendrán derecho a participar en las ganancias sociales y cualesquiera peculiaridades relativas a este derecho.
+6.º La fecha a partir de la cual la fusión tendrá efectos contables.
+7.º La información sobre la valoración del activo y pasivo del patrimonio de cada sociedad que se transmita a la sociedad resultante.
+8.º Las fechas de las cuentas de las sociedades que se fusionan utilizadas para establecer las condiciones en que se realiza la fusión.
+9.º La acreditación de encontrarse al corriente en el cumplimiento de las obligaciones tributarias y frente a la Seguridad Social, mediante la aportación de los correspondientes certificados, válidos y emitidos por el órgano competente.
+
+## 41 | Artículo 41. Informe de expertos sobre el proyecto de fusión. | from 2023-06-30
+1. Cuando alguna de las sociedades que participen en la fusión sea anónima o comanditaria por acciones, los administradores de cada una de las sociedades que se fusionan deberán solicitar del registrador mercantil correspondiente al domicilio social el nombramiento de uno o varios expertos independientes y distintos, para que, por separado, emitan informe sobre el proyecto común de fusión.
+No obstante, los administradores de todas las sociedades que se fusionan a que se refiere el apartado anterior podrán pedir al Registrador Mercantil que designe uno o varios expertos para la elaboración de un único informe. La competencia para el nombramiento corresponderá al Registrador Mercantil del domicilio social de la sociedad absorbente o del que figure en el proyecto común de fusión como domicilio de la nueva sociedad.
+2. Los expertos nombrados podrán obtener de las sociedades que participan en la fusión, sin limitación alguna, toda la información necesaria para cumplir con su labor pericial.
+3. El informe del experto o de los expertos estará dividido, en al menos, dos partes: en la primera, deberá exponer los métodos seguidos por los administradores para establecer el tipo de canje de las acciones, participaciones o cuotas de los socios de las sociedades que se extinguen; y en la segunda, deberá manifestar la opinión de si el patrimonio de las sociedades que se extinguen es igual, al menos, al capital de la nueva sociedad o al importe del aumento del capital de la sociedad absorbente cuando la nueva sociedad o la sociedad absorbente sea una sociedad anónima o comanditaria por acciones.
+4. El contenido del informe del experto o de los expertos sobre el proyecto de fusión estará integrado únicamente por la segunda parte cuando, en todas las sociedades que participen en la fusión, así lo hayan acordado todos los socios con derecho de voto y, además, todas las personas que, en su caso, según la ley o los estatutos sociales, fueran titulares de ese derecho.
+5. En los demás casos el informe será facultativo.
+6. El informe del experto independiente deberá estar vigente en el momento de la celebración de las juntas generales de accionistas que aprueben la fusión para cada una de las sociedades intervinientes.
+
+## 42 | Artículo 42. Fusión posterior a una adquisición de sociedad con endeudamiento de la adquirente. | from 2023-06-30
+1. En caso de fusión entre dos o más sociedades, si alguna de ellas hubiera contraído deudas en los tres años inmediatamente anteriores para adquirir el control de otra que participe en la operación de fusión o para adquirir activos de la misma esenciales para su normal explotación o que sean de importancia por su valor patrimonial, serán de aplicación las siguientes reglas:
+1.º El proyecto de fusión deberá indicar los recursos y los plazos previstos para la satisfacción por la sociedad resultante de las deudas contraídas para la adquisición del control o de los activos.
+2.º El informe de los administradores sobre el proyecto de fusión debe indicar las razones que hubieran justificado la adquisición del control o de los activos y que justifiquen, en su caso, la operación de fusión y contener un plan económico y financiero, con expresión de los recursos y la descripción de los objetivos que se pretenden conseguir.
+3.º El informe de los expertos sobre el proyecto de fusión debe contener un juicio sobre la razonabilidad de las indicaciones a que se refieren los dos números anteriores.
+2. En estos supuestos será necesario el informe de expertos incluso cuando se trate de acuerdo unánime de fusión.
+
+## 43 | Artículo 43. Balance de fusión. | from 2023-06-30
+1. El último balance de ejercicio aprobado podrá considerarse balance de fusión, siempre que hubiere sido cerrado dentro de los seis meses anteriores a la fecha del proyecto de fusión.
+Si el balance anual no cumpliera con ese requisito, será preciso elaborar un balance cerrado con posterioridad al primer día del tercer mes precedente a la fecha del proyecto de fusión, siguiendo los mismos métodos y criterios de presentación del último balance anual.
+2. En ambos casos podrán modificarse las valoraciones contenidas en el último balance en atención a las modificaciones importantes del valor razonable que no aparezcan en los asientos contables.
+3. Si en la fusión participan una o varias sociedades anónimas cotizadas cuyos valores estén ya admitidos a negociación en un mercado regulado, domiciliado en la Unión Europea, el balance de fusión podrá ser sustituido por el informe financiero semestral de cada una de ellas exigido por la legislación sobre mercado de valores, siempre que dicho informe hubiere sido cerrado y hecho público dentro de los seis meses anteriores a la fecha del proyecto de fusión. Dicho informe no precisará estar auditado. El informe se pondrá a disposición de los accionistas en la misma forma que la establecida para el balance de fusión. La misma regla será aplicable a los emisores de valores admitidos a negociación en un mercado regulado, domiciliado en la Unión Europea.
+
+## 44 | Artículo 44. Verificación y aprobación del balance. | from 2023-06-30
+El balance de fusión y las modificaciones de las valoraciones contenidas en el mismo deberán ser verificados por el auditor de cuentas de la sociedad, cuando exista obligación de auditar, y habrán de ser sometidos a la aprobación de la junta general que resuelva sobre la fusión a cuyos efectos deberá mencionarse expresamente en el orden del día de la junta.
+Esta regla no será de aplicación cuando conforme a las disposiciones de este real decreto-ley no se requiera aprobación del acuerdo de fusión por la junta general.
+
+## 45 | Artículo 45. Impugnación del balance de fusión. | from 2023-06-30
+La impugnación del balance de fusión no podrá suspender por sí sola la ejecución de la fusión.
+
+## 46 | Artículo 46. Información sobre la fusión. | from 2023-06-30
+1. Antes de la publicación del anuncio de convocatoria de las juntas generales que hayan de resolver sobre la fusión o de la comunicación individual de ese anuncio a los socios, los administradores deberán insertar en la página web de la sociedad, con posibilidad de descargarlos e imprimirlos o, si no tuviera página web, poner a disposición de los socios, obligacionistas, titulares de derechos especiales y de los representantes de los trabajadores, en el domicilio social, además de los especificados en las disposiciones comunes, los siguientes documentos:
+1.º Las cuentas anuales y los informes de gestión de los tres últimos ejercicios, así como los correspondientes informes de los auditores de cuentas de las sociedades en las que fueran legalmente exigibles.
+2.º El balance de fusión de cada una de las sociedades, cuando sea distinto del último balance anual aprobado, acompañado, si fuera exigible, del informe de auditoría o, en el caso de fusión de sociedades cotizadas, el informe financiero semestral por el que el balance se hubiera sustituido.
+3.º Los estatutos sociales vigentes incorporados a escritura pública y, en su caso, los pactos relevantes que vayan a constar en documento público.
+4.º El proyecto de escritura de constitución de la nueva sociedad o, si se trata de una absorción, el texto íntegro de los estatutos de la sociedad absorbente o, a falta de estos, de la escritura por la que se rija, incluyendo destacadamente las modificaciones que hayan de introducirse.
+5.º La identidad de los administradores de las sociedades que participan en la fusión, la fecha desde la que desempeñan sus cargos y, en su caso, las mismas indicaciones de quienes vayan a ser propuestos como administradores como consecuencia de la fusión.
+2. Si la sociedad no tuviera página web, los socios, los obligacionistas, los titulares de derechos especiales y los representantes de los trabajadores que así lo soliciten por cualquier medio admitido en Derecho tendrán derecho al examen en el domicilio social de copia íntegra de los documentos a que se refiere el apartado anterior, así como a la entrega o al envío gratuitos, por medios electrónicos, de un ejemplar de cada uno de ellos.
+3. Las modificaciones importantes del activo o del pasivo acaecidas en cualquiera de las sociedades que se fusionan, entre la fecha de redacción del proyecto de fusión y la de la reunión de la junta general que haya de aprobarla, habrán de comunicarse a la junta de todas las sociedades que se fusionan. A tal efecto, los administradores de la sociedad en que se hubieran producido las modificaciones deberán ponerlas en conocimiento de los administradores de las restantes sociedades para que puedan informar a sus respectivas juntas. Esta información no será exigible cuando, en todas y cada una de las sociedades que participen en la fusión, lo acuerden todos los socios con derecho de voto y, en su caso, quienes de acuerdo con la ley o los estatutos pudieran ejercer legítimamente ese derecho.
+
+## 47 | Artículo 47. Acuerdo de fusión. | from 2023-06-30
+1. La fusión habrá de ser acordada necesariamente por la junta general de cada una de las sociedades que participen en ella, ajustándose estrictamente al proyecto común de fusión, con los requisitos y formalidades establecidos en el régimen de las sociedades que se fusionan. Cualquier acuerdo de una sociedad que modifique unilateralmente el proyecto de fusión equivaldrá al rechazo de la propuesta.
+2. La publicación de la convocatoria de la junta o la comunicación individual de ese anuncio a los socios habrán de realizarse con un mes de antelación, como mínimo, a la fecha prevista para la celebración de la junta; deberán incluir las menciones mínimas del proyecto de fusión legalmente exigidas; y harán constar la fecha de inserción de los documentos indicados en el artículo anterior en la página web de la sociedad o, si ésta no tuviera página web, el derecho que corresponde a todos los socios, obligacionistas, titulares de derechos especiales y representantes de los trabajadores a examinar en el domicilio social copia de esos documentos, así como a obtener la entrega o el envío gratuitos de los mismos por medios electrónicos.
+3. Cuando la fusión se realice mediante la creación de una nueva sociedad, el acuerdo de fusión deberá incluir las menciones legalmente exigidas para la constitución de aquélla.
+
+## 48 | Artículo 48. Exigencias especiales del acuerdo de fusión. | from 2023-06-30
+1. El acuerdo de fusión exigirá, además, el consentimiento de todos los socios que, por virtud de la fusión, pasen a responder ilimitadamente de las deudas sociales, así como el de los socios de las sociedades que se extingan que hayan de asumir obligaciones personales en la sociedad resultante de la fusión.
+2. También será necesario el consentimiento individual de los titulares de derechos especiales distintos de las acciones o participaciones cuando no disfruten, en la sociedad resultante de la fusión, de derechos equivalentes a los que les correspondían en la sociedad extinguida, a no ser que la modificación de tales derechos hubiera sido aprobada, en su caso, por la asamblea de esos titulares.
+
+## 49 | Artículo 49. Protección de los socios en la relación de canje. | from 2023-06-30
+1. Los socios de las sociedades que se fusionen, que consideren que la relación de canje establecida en el proyecto no es adecuada, pueden impugnarla y reclamar un pago en efectivo ante el Juzgado de lo Mercantil del domicilio social, cuya competencia será exclusiva, o el tribunal arbitral estatutariamente previsto, siempre que no hayan votado a favor de la aprobación del acuerdo de fusión o no tengan derecho de voto, dentro del plazo de dos meses desde la fecha de publicación del acuerdo de la junta general. La decisión del Juzgado o tribunal arbitral será vinculante para la sociedad resultante de la fusión.
+2. La sociedad resultante podrá compensar a los socios con acciones o participaciones propias en lugar del pago en efectivo.
+3. La impugnación de la relación de canje no paralizará la fusión ni impedirá su inscripción en el Registro Mercantil.
+
+## 50 | Artículo 50. Escritura pública de fusión. | from 2023-06-30
+1. Las sociedades que se fusionan elevarán el acuerdo de fusión adoptado a escritura pública, a la cual se incorporará el balance de fusión de aquéllas o, en el caso de fusión de sociedades cotizadas, el informe financiero semestral por el que el balance se hubiera sustituido.
+2. Si la fusión se realizara mediante la creación de una nueva sociedad, la escritura deberá contener, además, las menciones legalmente exigidas para la constitución de la misma en atención al tipo elegido.
+Si se realizara por absorción, la escritura contendrá las modificaciones estatutarias que se hubieran acordado por la sociedad absorbente con motivo de la fusión y el número, clase y serie de las acciones o las participaciones o cuotas que hayan de ser atribuidas, en cada caso, a cada uno de los nuevos socios.
+
+## 51 | Artículo 51. Inscripción de la fusión. | from 2023-06-30
+1. La eficacia de la fusión se producirá con la inscripción de la nueva sociedad o, en su caso, con la inscripción de la absorción en el Registro Mercantil competente, que solo se podrá llevar a cabo una vez acreditado el cumplimiento de las condiciones anteriormente referidas.
+2. Una vez inscrita la fusión se cancelarán los asientos registrales de las sociedades extinguidas.
+
+## 52 | Artículo 52. Responsabilidad por las deudas sociales anteriores a la fusión. | from 2023-06-30
+Salvo que los acreedores sociales hayan consentido de modo expreso la fusión, los socios responsables personalmente de las deudas de las sociedades que se extingan por la fusión contraídas con anterioridad a esa fusión, continuarán respondiendo de esas deudas. Esta responsabilidad prescribirá a los cinco años a contar desde la publicación de la fusión en el «Boletín Oficial del Registro Mercantil».
+
+## 53 | Artículo 53. Absorción de sociedad íntegramente participada. | from 2023-06-30
+1. Cuando la sociedad absorbente fuera titular de forma directa o indirecta de todas las acciones o participaciones sociales en que se divida el capital de la sociedad o sociedades, la operación podrá realizarse sin necesidad de que concurran los siguientes requisitos:
+1.º La inclusión en el proyecto de fusión de las menciones relativas al tipo de canje de las acciones o participaciones, a las modalidades de entrega de las acciones o participaciones de la sociedad resultante a los socios de la sociedad o sociedades absorbidas, a la fecha de participación en las ganancias sociales de la sociedad resultante o a cualesquiera peculiaridades relativas a este derecho o a la información sobre la valoración del activo y pasivo del patrimonio de cada sociedad que se transmite a la sociedad resultante o a las fechas de las cuentas de las sociedades que se fusionan.
+2.º Los informes de administradores y expertos sobre el proyecto de fusión.
+3.º El aumento de capital de la sociedad absorbente.
+4.º La aprobación de la fusión por las juntas generales de la sociedad o sociedades absorbidas.
+2. Cuando la sociedad absorbente fuese titular de forma indirecta de todas las acciones o participaciones sociales en que se divide el capital de la sociedad absorbida, además de tener en cuenta lo dispuesto en el apartado anterior, será siempre necesario el informe de expertos y será exigible, en su caso, el aumento de capital de la sociedad absorbente. Cuando la fusión provoque una disminución del patrimonio neto de sociedades que no intervienen en la fusión por la participación que tienen en la sociedad absorbida, la sociedad absorbente deberá compensar a estas últimas sociedades por el valor razonable de esa participación.
+
+## 54 | Artículo 54. Absorción de sociedad participada al noventa por ciento. | from 2023-06-30
+1. Cuando la sociedad absorbente fuera titular directa del noventa por ciento o más, pero no de la totalidad del capital de la sociedad o de las sociedades anónimas o de responsabilidad limitada que vayan a ser objeto de absorción, no serán necesarios los informes de administradores y de expertos sobre el proyecto de fusión, siempre que en éste se ofrezca por la sociedad absorbente a los socios de las sociedades absorbidas la adquisición de sus acciones o participaciones sociales, estimadas en su valor razonable, dentro del plazo de dos meses a contar desde la fecha de la inscripción de la absorción en el Registro Mercantil.
+2. En el proyecto de fusión deberá constar el valor establecido para la adquisición de las acciones o participaciones sociales. Los socios que, dentro del plazo de 20 días desde la fecha de la junta general que haya aprobado el acuerdo de modificación estructural manifiesten la voluntad de transmitir las acciones o participaciones sociales a la sociedad absorbente, pero que no estuvieran de acuerdo con el valor que para las mismas se hubiera hecho constar en el proyecto, podrán reclamar una compensación en efectivo complementaria en los términos previstos en las disposiciones comunes para la protección de los socios.
+3. Las acciones o participaciones de los socios de la sociedad absorbida que no fueran adquiridas deberán ser canjeadas por acciones o participaciones propias que la absorbente tuviera en cartera. En otro caso, y siempre que no tenga que celebrarse la junta a solicitud de la minoría, los administradores están autorizados, si así lo prevé el proyecto de fusión, a elevar el capital en la medida estrictamente necesaria para el canje.
+
+## 55 | Artículo 55. Junta general de la sociedad absorbente. | from 2023-06-30
+1. Cuando la sociedad absorbente fuera titular directa del noventa por ciento o más del capital social de la sociedad o de las sociedades anónimas o de responsabilidad limitada que vayan a ser objeto de absorción, no será necesaria la aprobación de la fusión por la junta general de la sociedad absorbente, siempre que con un mes de antelación como mínimo a la fecha prevista para la celebración de la junta o juntas de las sociedades absorbidas que deban pronunciarse sobre el proyecto de fusión, o, en caso de sociedad íntegramente participada, a la fecha prevista para la formalización de la absorción, se hubiera publicado el proyecto por cada una de las sociedades participantes en la operación con un anuncio, publicado en la página web de la sociedad o, caso de no existir, en el "Boletín Oficial del Registro Mercantil" o en uno de los diarios de mayor difusión en la provincia en las que cada una de las sociedades tenga su domicilio, en el que se haga constar el derecho que corresponde a los socios de la sociedad absorbente y a los acreedores de las sociedades que participan en la fusión a examinar en el domicilio social el proyecto común y las cuentas anuales y los informes de gestión de los últimos tres ejercicios, así como los informes de los correspondientes auditores de las sociedades en que fueran legalmente exigibles y, en su caso, los informes de los administradores, los informes de los expertos independientes, o los balances de fusión cuando fueran distintos del último balance aprobado, o, en caso de sociedad cotizada, el informe financiero semestral, así como a obtener cuando no se haya publicado en la página web, la entrega o el envío gratuitos del texto íntegro de los mismos.
+En el anuncio deberá mencionarse el derecho de los socios que representen, al menos, el uno por ciento del capital social a exigir la celebración de la junta de la sociedad absorbente para la aprobación de la absorción en el plazo de un mes desde la publicación del proyecto en los términos establecidos en este real decreto-ley.
+2. La publicación del proyecto por cada una de las dos sociedades en los términos indicados en el párrafo anterior eximirá a tales sociedades de la publicación del acuerdo de fusión,
+3. Los administradores de la sociedad absorbente estarán obligados a convocar la junta para que apruebe la absorción cuando, dentro de los quince días siguientes a la publicación del último de los anuncios a los que se refiere el apartado anterior, lo soliciten socios que representen, al menos, el uno por ciento del capital social. En este supuesto, la junta debe ser convocada para su celebración dentro de los dos meses siguientes a la fecha en que se hubiera requerido notarialmente a los administradores para convocarla.
+
+## 56 | Artículo 56. Supuestos asimilados a la absorción de sociedades íntegramente participadas. | from 2023-06-30
+1. Lo dispuesto para la absorción de sociedades íntegramente participadas será de aplicación, en la medida que proceda, a la fusión, en cualquiera de sus clases, de sociedades íntegramente participadas de forma directa o indirecta por el mismo socio o por socios que tengan idéntica participación en todas las sociedades que se fusiones, así como a la fusión por absorción cuando la sociedad absorbida fuera titular de forma directa o indirecta de todas las acciones o participaciones de la sociedad absorbente.
+2. Cuando la sociedad absorbida fuese titular de forma indirecta de todas las acciones o participaciones sociales en que se divide el capital de la sociedad absorbente o cuando las sociedades absorbida y absorbente estén participadas indirectamente por el mismo socio, será siempre necesario el informe de expertos y será exigible, en su caso, el aumento de capital de la sociedad absorbente. Cuando la fusión provoque una disminución del patrimonio neto de sociedades que no intervienen en la fusión por la participación que tienen en la sociedad absorbente o absorbida, la sociedad absorbente deberá compensar a dichas sociedades por el valor razonable de esa participación.
+
+## 57 | Artículo 57. Operación asimilada a la fusión. | from 2023-06-30
+También constituye una fusión la operación mediante la cual una sociedad se extingue transmitiendo en bloque su patrimonio a la sociedad que posee la totalidad de las acciones, participaciones o cuotas correspondientes a aquélla.
+
+## 58 | Artículo 58. Clases y requisitos. | from 2023-06-30
+1. La escisión de una sociedad mercantil inscrita podrá revestir cualquiera de las siguientes modalidades:
+1.ª Escisión total.
+2.ª Escisión parcial.
+3.ª Segregación.
+2. Las sociedades beneficiarias de la escisión podrán ser de un tipo mercantil diferente al de la sociedad que se escinde.
+3. Sólo podrá acordarse la escisión si las acciones o las aportaciones de los socios a la sociedad que se escinde se encuentran íntegramente desembolsadas.
+
+## 59 | Artículo 59. Escisión total. | from 2023-06-30
+Se entiende por escisión total la extinción de una sociedad, con división de todo su patrimonio en dos o más partes, cada una de las cuales se transmite en bloque por sucesión universal a una sociedad de nueva creación o es absorbida por una sociedad ya existente, recibiendo los socios un número de acciones, participaciones o cuotas de las sociedades beneficiarias proporcional a su respectiva participación en la sociedad que se escinde y, en su caso, cuando sea conveniente para ajustar el tipo de canje, los socios podrán recibir, además, una compensación en dinero que no exceda del diez por ciento del valor nominal de las acciones, de las participaciones o del valor contable de las cuotas atribuidas.
+
+## 60 | Artículo 60. Escisión parcial. | from 2023-06-30
+1. Se entiende por escisión parcial el traspaso en bloque por sucesión universal de una o varias partes del patrimonio de una sociedad, cada una de las cuales forme una unidad económica, a una o varias sociedades de nueva creación o ya existentes, recibiendo los socios de la sociedad que se escinde un número de acciones, participaciones o cuotas sociales de las sociedades beneficiarias de la escisión proporcional a su respectiva participación en la sociedad que se escinde y, en su caso, cuando sea conveniente para ajustar el tipo de canje, los socios podrán recibir, además, una compensación en dinero que no exceda del diez por ciento del valor nominal de las acciones, de las participaciones o del valor contable de las cuotas atribuidas y reduciendo ésta el capital social en la cuantía necesaria.
+2. Si la parte del patrimonio que se transmite en bloque está constituida por una o varias empresas o establecimientos comerciales, industriales o de servicios, podrán ser atribuidas a la sociedad beneficiaria las deudas contraídas para la organización o el funcionamiento de la empresa que se traspasa.
+
+## 61 | Artículo 61. Segregación. | from 2023-06-30
+Se entiende por segregación el traspaso en bloque por sucesión universal de una o varias partes del patrimonio de una sociedad, cada una de las cuales forme una unidad económica, a una o varias sociedades, recibiendo a cambio la sociedad segregada acciones, participaciones o cuotas de las sociedades beneficiarias.
+
+## 62 | Artículo 62. Constitución de sociedad íntegramente participada mediante transmisión del patrimonio. | from 2023-06-30
+Se aplicarán también, en cuanto procedan, las normas de la escisión a la operación mediante la cual una sociedad transmite en bloque su patrimonio a otra sociedad de nueva creación, recibiendo a cambio todas las acciones, participaciones o cuotas de socio de la sociedad beneficiaria.
+
+## 63 | Artículo 63. Régimen jurídico de la escisión. | from 2023-06-30
+La escisión se regirá por las normas establecidas para la fusión en este real decreto-ley, con las salvedades contenidas en este capítulo, entendiendo que las referencias a la sociedad resultante de la fusión equivalen a referencias a las sociedades beneficiarias de la escisión.
+
+## 64 | Artículo 64. Proyecto de escisión. | from 2023-06-30
+En el proyecto de escisión, además de las menciones enumeradas para el proyecto de fusión interna, se incluirán:
+1.º En su caso, la atribución a los socios de la sociedad escindida de acciones, participaciones o cuotas en las sociedades beneficiarias, en la sociedad escindida, o en ambas, y el criterio en el que se base dicha atribución.
+2.º La descripción precisa del patrimonio activo y pasivo de la sociedad escindida y una declaración sobre el modo en que tal patrimonio se repartirá entre las sociedades beneficiarias o seguirá en poder de la sociedad escindida en caso de escisión parcial o de escisión por segregación, incluidas las disposiciones relativas al tratamiento del patrimonio activo o pasivo no atribuidos expresamente en el proyecto, tales como activos o pasivos desconocidos en la fecha en que se elabore el proyecto.
+3.º La acreditación de encontrarse al corriente en el cumplimiento de las obligaciones tributarias y frente a la Seguridad Social, mediante la aportación de los correspondientes certificados, válidos y emitidos por el órgano competente.
+
+## 65 | Artículo 65. Atribución de elementos del activo y del pasivo. | from 2023-06-30
+1. En caso de escisión total, cuando un elemento del activo o del pasivo de la sociedad escindida no se haya atribuido a ninguna sociedad beneficiaria en el proyecto de escisión y la interpretación de este no permita decidir sobre el reparto, se distribuirá ese elemento del activo, su contravalor o el elemento pasivo entre todas las sociedades beneficiarias de manera proporcional al activo atribuido a cada una de ellas en el proyecto de escisión.
+2. Esta misma regla se aplicará en caso de escisión parcial o de escisión por segregación, distribuyendo el elemento del activo o del pasivo entre todas las sociedades beneficiarias y la sociedad escindida.
+
+## 66 | Artículo 66. Atribución de acciones, participaciones o cuotas a los socios. | from 2023-06-30
+En los casos de escisión total o de escisión parcial, siempre que no se atribuyan a los socios de la sociedad que se escinde acciones, participaciones o cuotas de todas las sociedades beneficiarias, será necesario el consentimiento individual de los afectados.
+
+## 67 | Artículo 67. Informe de los administradores sobre el proyecto de escisión. | from 2023-06-30
+En el informe sobre el proyecto de escisión que habrán de redactar los administradores de las sociedades participantes en la escisión se deberá expresar que han sido emitidos los informes sobre las aportaciones no dinerarias previstos en este real decreto-ley para el caso de que las sociedades beneficiarias de la escisión sean anónimas o comanditarias por acciones, así como el Registro Mercantil en que esos informes estén depositados o vayan a depositarse.
+
+## 68 | Artículo 68. Informe de expertos independientes. | from 2023-06-30
+1. Cuando las sociedades que participen en la escisión sean anónimas o comanditarias por acciones, el proyecto de escisión deberá someterse al informe de uno o varios expertos independientes designados por el Registrador Mercantil del domicilio de cada una de esas sociedades. Dicho informe comprenderá, además, la valoración del patrimonio no dinerario que se transmita a cada sociedad.
+2. No obstante lo establecido en el apartado anterior, los administradores de todas las sociedades que participan en la escisión podrán solicitar al Registrador mercantil del domicilio de cualquiera de ellas el nombramiento de uno o varios expertos para la elaboración de un único informe.
+3. El informe o informes de los expertos no serán necesarios cuando así lo acuerden la totalidad de los socios con derecho de voto y, en su caso, de quienes de acuerdo con la ley o los estatutos pudieran ejercer legítimamente el derecho de voto, de cada una de las sociedades que participan en la escisión, sin perjuicio de su necesidad en cuanto a la valoración del patrimonio aportado en relación al capital de las sociedades beneficiarias.
+
+## 69 | Artículo 69. Modificaciones patrimoniales posteriores al proyecto de escisión. | from 2023-06-30
+Los administradores de la sociedad escindida están obligados a informar a su junta general sobre cualquier modificación importante del patrimonio acaecida entre la fecha de elaboración del proyecto de escisión y la fecha de reunión de la junta. La misma información deberán proporcionar, en los casos de escisión por absorción, los administradores de las sociedades beneficiarias y éstos a los administradores de la sociedad escindida, para que, a su vez, informen a su junta general.
+
+## 70 | Artículo 70. Protección de los acreedores y responsabilidad por las obligaciones incumplidas. | from 2023-06-30
+1. Sin perjuicio de lo dispuesto en las disposiciones comunes sobre protección de acreedores, de las deudas nacidas antes de la publicación del proyecto de escisión y aun no vencidas en ese momento asumidas frente a los acreedores de la sociedad escindida o segregada por una sociedad beneficiaria que resulten incumplidas, responderán solidariamente todas las sociedades beneficiarias hasta el importe de los activos netos atribuidos a cada una de ellas en la escisión y, si subsistiera, la propia sociedad escindida, hasta el importe de los activos netos que permanezcan en ella.
+2. En esos mismos términos responderán solidariamente las sociedades beneficiarias de las deudas de la sociedad escindida nacidas antes de la publicación del proyecto de escisión y no vencidas en ese momento.
+3. La responsabilidad solidaria de las sociedades participantes en la escisión o segregación prescribirá los cinco años.
+
+## 71 | Artículo 71. Simplificación de requisitos. | from 2023-06-30
+1. En el caso de escisión, si las acciones, participaciones o cuotas de cada una de las nuevas sociedades se atribuyen a los socios de la sociedad que se escinde proporcionalmente a los derechos que tenían en el capital de ésta, no serán necesarios el informe de los administradores sobre el proyecto de escisión ni el informe de expertos independientes, así como tampoco el balance de escisión.
+2. No será necesario para la realización de la segregación con creación de nuevas sociedades o en favor de sociedades íntegramente participadas:
+1.º El informe de los administradores.
+2.º El informe de experto independiente, salvo en lo referente a si el patrimonio aportado por las sociedades que se extinguen es igual, al menos, al capital de la nueva sociedad o al importe del aumento del capital de la sociedad beneficiaria, cuando esta sea una sociedad anónima o comanditaria por acciones.
+
+## 72 | Artículo 72. Cesión global de activo y pasivo. | from 2023-06-30
+1. Una sociedad inscrita podrá transmitir en bloque todo su patrimonio por sucesión universal, a uno o a varios socios o terceros, a cambio de una contraprestación que no podrá consistir en acciones, participaciones o cuotas de socio del cesionario.
+2. La sociedad cedente quedará extinguida si la contraprestación fuese recibida total y directamente por los socios. En todo caso, la contraprestación que reciba cada socio deberá respetar las normas aplicables a la cuota de liquidación.
+
+## 73 | Artículo 73. Cesión global plural. | from 2023-06-30
+Cuando la cesión global se realice a dos o más cesionarios, cada parte del patrimonio que se ceda habrá de constituir una unidad económica.
+
+## 74 | Artículo 74. Proyecto de cesión global. | from 2023-06-30
+1. Los administradores de la sociedad habrán de redactar y suscribir un proyecto de cesión global, que contendrá, además de las informaciones previstas en las disposiciones comunes, las siguientes menciones:
+1.º Los datos de identificación del cesionario o cesionarios.
+2.º La fecha a partir de la cual la cesión tendrá efectos contables.
+3.º La información sobre la valoración del activo y pasivo del patrimonio, la designación y, en su caso, el reparto preciso de los elementos del activo y del pasivo que han de transmitirse a cada cesionario.
+4.º La contraprestación que hayan de recibir la sociedad o los socios. Cuando la contraprestación se atribuya a los socios, se especificará el criterio en que se funde el reparto.
+5.º La acreditación de encontrarse al corriente en el cumplimiento de las obligaciones tributarias y frente a la Seguridad Social, mediante la aportación de los correspondientes certificados, válidos y emitidos por el órgano competente.
+2. Los administradores deberán presentar para su depósito en el Registro Mercantil un ejemplar del proyecto de cesión global.
+
+## 75 | Artículo 75. Informe de los administradores. | from 2023-06-30
+Los administradores elaborarán un informe explicando y justificando detalladamente el proyecto de cesión global.
+
+## 76 | Artículo 76. Informe de experto independiente. | from 2023-06-30
+El informe de experto independiente en la cesión global tendrá carácter facultativo.
+
+## 77 | Artículo 77. Acuerdo de cesión global. | from 2023-06-30
+1. La cesión global habrá de ser acordada necesariamente por la junta general de la sociedad cedente, ajustándose estrictamente al proyecto de cesión global, con los requisitos establecidos para la adopción del acuerdo de fusión.
+2. No será necesario el acuerdo de la junta general de la sociedad o sociedades cesionarias, bastando el acuerdo del consejo de administración, salvo que la cesión global tenga por objeto la adquisición de los activos esenciales.
+
+## 78 | Artículo 78. Escritura e inscripción de la cesión global. | from 2023-06-30
+1. La cesión global se hará constar en escritura pública otorgada por la sociedad cedente y por el cesionario o cesionarios. La escritura recogerá el acuerdo de cesión global adoptado por la sociedad cedente, que solo se podrá llevar a cabo una vez acreditado el cumplimiento de las condiciones anteriormente referidas.
+2. La eficacia de la cesión global se producirá con la inscripción en el Registro Mercantil de la sociedad cedente. Si la sociedad se extinguiera como consecuencia de la cesión, se cancelarán sus asientos registrales.
+
+## 79 | Artículo 79. Responsabilidad solidaria por las obligaciones incumplidas. | from 2023-06-30
+1. Sin perjuicio de lo establecido en las disposiciones comunes sobre protección de acreedores, de las deudas incumplidas que hayan nacido antes de la publicación del proyecto de cesión no vencidas en ese momento y que hayan sido asumidas frente a los acreedores de la sociedad cedente por un cesionario responderán solidariamente los demás cesionarios, hasta el límite del activo neto atribuido a cada uno de ellos en la cesión. Así mismo, responderá según los casos, los socios hasta el límite de lo que hubieran recibido como contraprestación por la cesión, o la propia sociedad que no se hubiera extinguido, hasta el importe de los activos netos que permanezcan en ella.
+2. La responsabilidad solidaria de los cesionarios y los socios prescribirá a los cinco años.
+
+## 90 | Artículo 90. Certificado previo a la modificación estructural. | from 2023-06-30
+1. Corresponde al Registrador Mercantil del domicilio social de la sociedad española que va a realizar o participar en una operación en la que España sea el Estado de origen, controlar la legalidad de la operación en lo que atañe a las partes del procedimiento que estén sujetas al Derecho español y expedir un certificado previo que acredite que se han cumplido todas las condiciones exigidas y que se han cumplimentado correctamente todos los procedimientos y formalidades necesarias.
+2. La solicitud por parte de la sociedad para obtener el certificado previo se acompañará de la escritura de elevación a público del acuerdo de modificación estructural adoptado por la junta general, a la que se unirá la siguiente documentación:
+1.º El proyecto de modificación estructural.
+2.º El informe del órgano de administración, en su caso, y la opinión de los representantes de los trabajadores si se hubiera recibido.
+3.º El informe de experto independiente.
+4.º Las observaciones presentadas, en su caso, por socios, acreedores o representantes de los trabajadores.
+5.º La declaración sobre la situación financiera de la sociedad, cuando se hubiera emitido.
+6.º La aprobación, en su caso, del socio o socios afectados por un aumento de sus obligaciones económicas.
+7.º Los certificados de encontrarse al corriente en el cumplimiento de las obligaciones tributarias y frente a la Seguridad Social.
+3. Además, la solicitud deberá contener información sobre los siguientes extremos:
+1.º El número de trabajadores de la sociedad en el momento de la elaboración del proyecto de la operación.
+2.º La existencia de filiales y su respectiva ubicación geográfica.
+3.º El cumplimiento de las obligaciones debidas por la sociedad a organismos públicos.
+4.º El inicio, en su caso, de los procedimientos relativos a la determinación de los derechos de participación de los trabajadores.
+4. La solicitud de la sociedad y la escritura de elevación a público del acuerdo de modificación estructural adoptado por la junta general podrán presentarse electrónicamente en el Registro Mercantil del domicilio social de la sociedad. El Registrador efectuará el control de legalidad y se pronunciará sobre el certificado previo en el plazo de tres meses.
+Cuando, debido a la complejidad de la operación, no sea posible realizar dicho control en los plazos establecidos en el párrafo anterior, el Registrador Mercantil notificará a la sociedad los motivos de cualquier retraso antes del vencimiento de dichos plazos.
+5. Si la modificación proyectada cumple todas las condiciones exigidas, y se han observado todos los procedimientos y formalidades necesarias, el Registrador Mercantil expedirá el certificado y lo notificará a la sociedad, haciéndolo constar en la hoja de ésta. En caso contrario, el Registrador no expedirá el certificado previo, informará a la sociedad de los motivos de su decisión y le ofrecerá la oportunidad de subsanar los defectos observados en un plazo no superior a 30 días. De no producirse la subsanación en dicho plazo, el Registrador denegará el certificado previo y la operación no podrá llevarse a cabo.
+
+## 91 | Artículo 91. Control de legalidad en caso de sospecha de abuso o fraude. | from 2023-06-30
+1. Excepcionalmente, el plazo inicial de tres meses se ampliará por un máximo de tres meses más si a resultas de la documentación e información presentadas el Registrador Mercantil tuviera sospechas fundadas de que la operación sometida se realiza con fines abusivos o fraudulentos, que tengan por objeto o produzcan el efecto de eludir el Derecho de la Unión o el Derecho español, o sirva a fines delictivos.
+2. El Registrador podrá, en función del motivo de su sospecha:
+1.º Requerir a la sociedad información adicional que considere necesaria, que podrá incluir, entre otras cuestiones, la finalidad de la operación, el sector, la inversión, la facturación neta y las pérdidas y ganancias, la composición del balance, el lugar donde quedarán situados las actividades económicas de la sociedad, el centro de administración efectiva, la residencia fiscal, el lugar de trabajo de sus empleados, los activos y su ubicación, o los titulares reales de la sociedad.
+2.º Solicitar al organismo o entidad pública que corresponda la información adicional que considere necesaria, en particular sobre el estado de cumplimiento por la sociedad de sus obligaciones en el área de competencia de dicho organismo o entidad. A estos efectos, el Registrador estará autorizado para recabar, en tiempo útil, dicha información de las autoridades del ámbito tributario, económico, social o penal. También podrá solicitar información, en su caso, a las autoridades competentes del Estado de destino, cuyo Derecho regirá la sociedad resultante de la operación.
+3. El Registrador Mercantil llevará a cabo una valoración global de la información y documentación que haya recibido conforme a los procedimientos previstos en esta sección. A estos efectos el Registrador Mercantil podrá acudir a un experto independiente, cuyo coste correrá a cargo de la sociedad solicitante.
+4. Cuando, debido a la complejidad de la operación, no sea posible realizar la valoración en los plazos establecidos en los apartados anteriores, el Registrador Mercantil notificará a la sociedad los motivos de cualquier retraso antes del vencimiento de dichos plazos.
+5. Si de esa valoración global resultara de manera clara que la operación se lleva a cabo con fines abusivos o fraudulentos o con intención delictiva, el Registrador Mercantil denegará el certificado previo e informará a la sociedad de los motivos de su decisión. En otro caso, expedirá el certificado y lo notificará a la sociedad.
+
+## 92 | Artículo 92. Recursos y vigencia del certificado previo. | from 2023-06-30
+1. La denegación por el Registrador Mercantil del certificado previo agotará la vía administrativa y podrá ser recurrida por la sociedad ante el Juzgado de lo Mercantil competente en el plazo máximo de dos meses desde su notificación.
+2. El plazo de vigencia del certificado previo será de seis meses, prorrogable por causa justificada a juicio del Registrador Mercantil por seis meses más.
+
+## dt-1 | Disposición transitoria primera. Régimen transitorio aplicable en materia de modificaciones estructurales de sociedades mercantiles. | from 2023-06-30
+Las disposiciones del libro primero del presente real decreto-ley se aplicarán a las modificaciones estructurales de sociedades mercantiles cuyos proyectos no hubieren sido aún aprobados por las sociedades implicadas con anterioridad a la entrada en vigor de este real decreto-ley.

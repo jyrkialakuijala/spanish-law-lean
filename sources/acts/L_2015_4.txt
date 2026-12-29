@@ -1,0 +1,46 @@
+# BOE-A-2015-4606 | Ley 4/2015, de 27 de abril, del Estatuto de la víctima del delito.
+# as in force on 2026-12-29; last update of the source: 20251219
+
+## 2 | Artículo 2. Ámbito subjetivo. Concepto general de víctima. | from 2015-10-28
+Las disposiciones de esta Ley serán aplicables:
+a) Como víctima directa, a toda persona física que haya sufrido un daño o perjuicio sobre su propia persona o patrimonio, en especial lesiones físicas o psíquicas, daños emocionales o perjuicios económicos directamente causados por la comisión de un delito.
+b) Como víctima indirecta, en los casos de muerte o desaparición de una persona que haya sido causada directamente por un delito, salvo que se tratare de los responsables de los hechos:
+1.º A su cónyuge no separado legalmente o de hecho y a los hijos de la víctima o del cónyuge no separado legalmente o de hecho que en el momento de la muerte o desaparición de la víctima convivieran con ellos; a la persona que hasta el momento de la muerte o desaparición hubiera estado unida a ella por una análoga relación de afectividad y a los hijos de ésta que en el momento de la muerte o desaparición de la víctima convivieran con ella; a sus progenitores y parientes en línea recta o colateral dentro del tercer grado que se encontraren bajo su guarda y a las personas sujetas a su tutela o curatela o que se encontraren bajo su acogimiento familiar.
+2.º En caso de no existir los anteriores, a los demás parientes en línea recta y a sus hermanos, con preferencia, entre ellos, del que ostentara la representación legal de la víctima.
+Las disposiciones de esta Ley no serán aplicables a terceros que hubieran sufrido perjuicios derivados del delito.
+
+## 8 | Artículo 8. Período de reflexión en garantía de los derechos de la víctima. | from 2015-10-28
+1. Los Abogados y Procuradores no podrán dirigirse a las víctimas directas o indirectas de catástrofes, calamidades públicas u otros sucesos que hubieran producido un número elevado de víctimas que cumplan los requisitos que se determinen reglamentariamente y que puedan constituir delito, para ofrecerles sus servicios profesionales hasta transcurridos 45 días desde el hecho.
+Esta prohibición quedará sin efecto en el caso de que la prestación de estos servicios profesionales haya sido solicitada expresamente por la víctima.
+2. El incumplimiento de esta prohibición dará lugar a responsabilidad disciplinaria por infracción muy grave, sin perjuicio de las demás responsabilidades que procedan.
+
+## 13 | Artículo 13. Participación de la víctima en la ejecución. | from 2015-10-28
+1. Las víctimas que hubieran solicitado, conforme a la letra m) del artículo 5.1, que les sean notificadas las resoluciones siguientes, podrán recurrirlas de acuerdo con lo establecido en la Ley de Enjuiciamiento Criminal, aunque no se hubieran mostrado parte en la causa:
+a) El auto por el que el Juez de Vigilancia Penitenciaria autoriza, conforme a lo previsto en el párrafo tercero del artículo 36.2 del Código Penal, la posible clasificación del penado en tercer grado antes de que se extinga la mitad de la condena, cuando la víctima lo fuera de alguno de los siguientes delitos:
+1.º Delitos de homicidio.
+2.º Delitos de aborto del artículo 144 del Código Penal.
+3.º Delitos de lesiones.
+4.º Delitos contra la libertad.
+5.º Delitos de tortura y contra la integridad moral.
+6.º Delitos contra la libertad e indemnidad sexual.
+7.º Delitos de robo cometidos con violencia o intimidación.
+8.º Delitos de terrorismo.
+9.º Delitos de trata de seres humanos.
+b) El auto por el que el Juez de Vigilancia Penitenciaria acuerde, conforme a lo previsto en el artículo 78.3 del Código Penal, que los beneficios penitenciarios, los permisos de salida, la clasificación en tercer grado y el cómputo de tiempo para la libertad condicional se refieran al límite de cumplimiento de condena, y no a la suma de las penas impuestas, cuando la víctima lo fuera de alguno de los delitos a que se refiere la letra a) de este apartado o de un delito cometido en el seno de un grupo u organización criminal.
+c) El auto por el que se conceda al penado la libertad condicional, cuando se trate de alguno de los delitos a que se refiere el párrafo segundo del artículo 36.2 del Código Penal o de alguno de los delitos a que se refiere la letra a) de este apartado, siempre que se hubiera impuesto una pena de más de cinco años de prisión.
+La víctima deberá anunciar al Secretario judicial competente su voluntad de recurrir dentro del plazo máximo de cinco días contados a partir del momento en que se hubiera notificado conforme a lo dispuesto en los párrafos segundo y tercero del artículo 7.1, e interponer el recurso dentro del plazo de quince días desde dicha notificación.
+Para el anuncio de la presentación del recurso no será necesaria la asistencia de abogado.
+2. Las víctimas estarán también legitimadas para:
+a) Interesar que se impongan al liberado condicional las medidas o reglas de conducta previstas por la ley que consideren necesarias para garantizar su seguridad, cuando aquél hubiera sido condenado por hechos de los que pueda derivarse razonablemente una situación de peligro para la víctima;
+b) Facilitar al Juez o Tribunal cualquier información que resulte relevante para resolver sobre la ejecución de la pena impuesta, las responsabilidades civiles derivadas del delito o el comiso que hubiera sido acordado.
+3. Antes de que el Juez de Vigilancia Penitenciaria tenga que dictar alguna de las resoluciones indicadas en el apartado 1 de este artículo, dará traslado a la víctima para que en el plazo de cinco días formule sus alegaciones, siempre que ésta hubiese efectuado la solicitud a que se refiere la letra m) del apartado 1 del artículo 5 de esta Ley.
+
+## 15 | Artículo 15. Servicios de justicia restaurativa. | from 2015-10-28
+1. Las víctimas podrán acceder a servicios de justicia restaurativa, en los términos que reglamentariamente se determinen, con la finalidad de obtener una adecuada reparación material y moral de los perjuicios derivados del delito, cuando se cumplan los siguientes requisitos:
+a) el infractor haya reconocido los hechos esenciales de los que deriva su responsabilidad;
+b) la víctima haya prestado su consentimiento, después de haber recibido información exhaustiva e imparcial sobre su contenido, sus posibles resultados y los procedimientos existentes para hacer efectivo su cumplimiento;
+c) el infractor haya prestado su consentimiento;
+d) el procedimiento de mediación no entrañe un riesgo para la seguridad de la víctima, ni exista el peligro de que su desarrollo pueda causar nuevos perjuicios materiales o morales para la víctima; y
+e) no esté prohibida por la ley para el delito cometido.
+2. Los debates desarrollados dentro del procedimiento de mediación serán confidenciales y no podrán ser difundidos sin el consentimiento de ambas partes. Los mediadores y otros profesionales que participen en el procedimiento de mediación, estarán sujetos a secreto profesional con relación a los hechos y manifestaciones de que hubieran tenido conocimiento en el ejercicio de su función.
+3. La víctima y el infractor podrán revocar su consentimiento para participar en el procedimiento de mediación en cualquier momento.

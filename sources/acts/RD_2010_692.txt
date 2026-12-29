@@ -1,0 +1,19 @@
+# BOE-A-2010-8824 | Real Decreto 692/2010, de 20 de mayo, por el que se establecen las normas mínimas para la protección de los pollos destinados a la producción de carne y se modifica el Real Decreto 1047/1994, de 20 de mayo, relativo a las normas mínimas para la protección de terneros.
+# as in force on 2026-12-29; last update of the source: 20251219
+
+## 2 | Artículo 2. Ámbito de aplicación. | from 2010-06-30
+1. El presente real decreto se aplicará a todos los pollos destinados a la producción de carne, incluyendo a los que se encuentren en explotaciones que puedan tener otra clasificación zootécnica distinta de la de producción de acuerdo con el Real Decreto 1084/2005, de 16 de septiembre, de ordenación de la avicultura de carne.
+2. No obstante lo previsto en el apartado anterior, no será de aplicación en los siguientes supuestos:
+a) Explotaciones con capacidad autorizada menor de 500 pollos.
+b) Explotaciones en las que sólo se críen pollos destinados a la selección, multiplicación o recría.
+c) Incubadoras.
+d) Cría extensiva en gallinero o cría de pollos en gallinero con salida libre, en granja al aire libre o en granja de cría en libertad, contempladas en Anexo V, letras b), c), d) y e) del Reglamento (CE) n.º 543/2008 de la Comisión, de 16 de junio de 2008, por el que se establecen normas de desarrollo del Reglamento (CE) n.º 1234/2007 del Consejo en lo que atañe a la comercialización de carne de aves de corral.
+e) Producción ecológica de pollos, de conformidad con el Reglamento (CE) n.º 834/2007, del Consejo, de 28 de junio de 2007, sobre producción y etiquetado de los productos ecológicos y por el que se deroga el Reglamento (CEE) n.º 2092/91.
+
+## 5 | Artículo 5. Requisitos para la crianza de los pollos. | from 2010-06-30
+1. Todos los gallineros deberán cumplir, al menos, los requisitos establecidos en el anexo I.
+2. La autoridad competente o el veterinario oficial deberán realizar las inspecciones, el control y el seguimiento obligatorios, incluidos los previstos en el anexo III.
+3. La densidad máxima de población en una explotación o en un gallinero de una explotación no excederá en ningún momento de 33 kilogramos de peso vivo por metro cuadrado de zona utilizable.
+4. No obstante lo dispuesto en el apartado anterior, la autoridad competente podrá autorizar que los pollos se críen con una densidad de población más elevada, siempre que el titular o el criador cumpla los requisitos contemplados en el anexo II, además de los requisitos que establece el anexo I, y que la densidad máxima de población en una explotación o en un gallinero de una explotación no exceda en ningún momento de 39 kilogramos de peso vivo por metro cuadrado de zona utilizable.
+5. Cuando se cumplan los criterios que establece el anexo V, la autoridad competente podrá autorizar que la densidad máxima de población que cita el apartado 4 se incremente en 3 kilogramos de peso vivo por metro cuadrado de zona utilizable, como máximo.
+6. El titular de la explotación informará a la autoridad competente de la identidad del criador, responsable a efectos de bienestar animal, y ésta lo registrará en el Registro general de explotaciones ganaderas, de acuerdo con el Real Decreto 479/2004, de 26 de marzo, por el que se establece y regula el Registro general de explotaciones ganaderas.

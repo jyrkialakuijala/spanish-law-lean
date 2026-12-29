@@ -1,0 +1,102 @@
+# BOE-A-2014-318 | Real Decreto 4/2014, de 10 de enero, por el que se aprueba la norma de calidad para la carne, el jamón, la paleta y la caña de lomo ibérico.
+# as in force on 2026-12-29; last update of the source: 20261204
+
+## 3 | Artículo 3. Denominación de venta. | from 2014-01-12
+1. La denominación de venta de los productos regulados por este real decreto se compone obligatoriamente de tres designaciones, que deben concordar en género y figurar por el orden que se indica a continuación:
+a) Designación por tipo de producto:
+i) Para productos elaborados: Jamón, paleta, caña de lomo o lomo embuchado o lomo.
+ii) Para los productos obtenidos del despiece de la canal comercializados en fresco: La designación de la pieza procedente del despiece, de acuerdo con las denominaciones de mercado, así como sus distintas preparaciones y presentaciones comerciales, en su caso.
+b) Designación por alimentación y manejo:
+i) «De bellota»: Para productos procedentes de animales sacrificados inmediatamente después del aprovechamiento exclusivo de bellota, hierba y otros recursos naturales de la dehesa, sin aporte de pienso suplementario, en las condiciones de manejo que se señalan en el artículo 6.
+ii) Para los productos procedentes de animales cuya alimentación y manejo, hasta alcanzar el peso de sacrificio, no estén entre los contemplados en el punto anterior se utilizarán las siguientes designaciones:
+1. «De cebo de campo»: Tratándose de animales que aunque hayan podido aprovechar recursos de la dehesa o del campo, han sido alimentados con piensos, constituidos fundamentalmente por cereales y leguminosas, y cuyo manejo se realice en explotaciones extensivas o intensivas al aire libre pudiendo tener parte de la superficie cubierta, teniendo en cuenta al respecto lo señalado en el artículo 7.
+2. «De cebo»: En caso de animales alimentados con piensos, constituidos fundamentalmente por cereales y leguminosas, cuyo manejo se realice en sistemas de explotación intensiva, de acuerdo con lo señalado en el artículo 8.
+c) Designación por tipo racial:
+i) «100% ibérico»: Cuando se trate de productos procedentes de animales con un 100% de pureza genética de la raza ibérica, cuyos progenitores tengan así mismo un 100% de pureza racial ibérica y estén inscritos en el correspondiente libro genealógico.
+ii) «Ibérico»: Cuando se trate de productos procedentes de animales con al menos el 50% de su porcentaje genético correspondiente a la raza porcina ibérica, con progenitores de las siguientes características:
+Para obtener animales del 75% ibérico se emplearán hembras de raza 100% ibérica inscritas en libro genealógico y machos procedentes del cruce de madre de raza 100% ibérica y padre de raza 100% duroc, ambos inscritos en el correspondiente libro genealógico de la raza.
+Para obtener animales del 50% ibérico se emplearán hembras de raza 100% ibérica y machos de raza 100% duroc, ambos inscritos en el correspondiente libro genealógico de la raza.
+La justificación del factor racial de los progenitores se realizará mediante «certificado racial», emitido por la correspondiente asociación oficialmente reconocida para la gestión del Libro Genealógico. En el caso de los machos cruzados que intervienen en el cruce para obtener animales del 75% ibérico, el procedimiento de justificación del factor racial se decidirá por la Mesa de Coordinación de la Norma de Calidad del Ibérico.
+La verificación del factor racial de los animales con destino al sacrificio para la obtención de productos ibéricos será realizada por una entidad de inspección acreditada por la Entidad Nacional de Acreditación.
+En el etiquetado de los productos deberá incluirse como mención obligatoria el porcentaje genético de raza porcina ibérica, en las condiciones que se señalan en el artículo 4.4.
+2. Para los productos obtenidos del despiece de la canal que se comercializan en fresco la designación indicada del tipo de alimentación y manejo es opcional, y se podrá utilizar sólo en el caso de que la trazabilidad de la pieza o de su preparación y presentación comercial permita identificar el lote de alimentación correspondiente.
+3. Se aplicarán las denominaciones citadas en el apartado 1 a las porciones procedentes de los productos regulados por la presente norma. Se entenderá por porción cualquier fracción o parte obtenida del troceado o fileteado de los productos obtenidos del despiece de la canal que se comercializan en fresco así como del troceado o loncheado del jamón, la paleta y la caña de lomo, una vez elaborados.
+4. Las designaciones raciales, y de alimentación y manejo se aplicarán exclusivamente a los productos regulados por la presente norma que cumplan con las condiciones que se establecen en la misma.
+5. Las denominaciones de venta se asignarán basándose en los datos obtenidos del informe, emitido por las entidades de inspección, que debe acompañar al animal a su llegada al matadero.
+
+## 4 | Artículo 4. Etiquetado. | from 2014-01-12
+1. El etiquetado de los productos recogidos en esta norma deberá cumplir lo dispuesto en las disposiciones de etiquetado de los productos alimenticios que le sean de aplicación. Sin perjuicio de lo establecido en la legislación sobre información alimentaria al consumidor, en el etiquetado, facturas, albaranes, publicidad, folletos y cartelería en el punto de venta, así como en las acciones promocionales o publicitarias, deberá figurar completa la denominación de venta de los productos objeto de la presente norma, además de en las piezas completas, con o sin hueso, troceados o loncheados para el jamón, paleta y caña de lomo, o bien fileteados o en porciones en los productos procedentes del despiece de la canal que se comercialicen en fresco, de acuerdo con las denominaciones establecidas en el artículo 3 del presente real decreto.
+2. Queda prohibida la utilización incompleta de la denominación de venta, la adición a la misma de términos diferentes a los designados en el Artículo 3 o el uso aislado de alguno de los términos que la componen, excepto el tipo de producto, tanto para los productos de esta norma como los que se encuentren fuera de ella. Se excluyen de esta prohibición los productos de ibérico regulados en la norma de calidad de productos cárnicos.
+3. Las designaciones que componen la denominación de venta, según se define en el artículo 3 del presente real decreto, deberán figurar en lugar destacado y en todo caso en el mismo campo visual que la marca comercial, del etiquetado con el mismo tipo de letra, tamaño, grosor y color, en todos sus términos.
+4. Además de la denominación de venta, los productos regulados por esta norma, salvo la carne fresca, deberán indicar en el etiquetado las siguientes menciones obligatorias:
+a) Para los productos procedentes de animales cuya designación por tipo racial no sea «100% ibérico», el porcentaje de raza ibérica del animal del que procede el producto, se indicará con la expresión «% raza ibérica». Esta indicación deberá aparecer muy próxima a la denominación del producto, utilizando un tamaño de fuente con una altura de la x correspondiente al menos al 75 % de la altura de la x de la denominación del producto y no inferior al tamaño mínimo requerido en el artículo 13, apartado 2, del Reglamento (EU) N.º 1169/2011.
+b) La expresión «certificado por» seguida del nombre del organismo independiente de control o su acrónimo.
+Esta expresión deberá situarse en el etiquetado próxima a la denominación de venta y de forma visible.
+5. Podrán utilizarse en el etiquetado y en acciones de promoción o publicidad las siguientes menciones facultativas:
+– «Pata negra», que queda reservada exclusivamente a la designación «de bellota 100% ibérico», que cumpla con las condiciones establecidas en el artículo 3.
+– «Dehesa» o «montanera», que quedan reservadas exclusivamente a la designación «de bellota», en las condiciones establecidas en el artículo 3.
+6. En el etiquetado y publicidad de los productos, quedan reservados exclusivamente a la designación «de bellota» los nombres, logotipos, imágenes, símbolos, o menciones facultativas que evoquen o hagan alusión a algún aspecto relacionado o referido con la bellota o la dehesa. Se prohíbe así mismo el empleo de los términos «recebo» e «ibérico puro».
+7. La marca comercial que se asigne al producto final no podrá inducir a confusión al consumidor, sobre sus características raciales y las condiciones de alimentación o manejo, tanto a través de la propia denominación de la marca, como de su imagen gráfica.
+
+## 6 | Artículo 6. Condiciones de manejo para los animales que dan origen a productos con la designación «de bellota». | from 2014-01-12
+1. Las parcelas y recintos utilizados para la alimentación de animales cuyos productos vayan a comercializarse con arreglo a la mención «de bellota», deberán estar identificados en la capa montanera incluida en el Sistema de Información Geográfica de Parcelas Agrícolas (SIGPAC), establecido en el Real decreto 2128/2004, de 29 de octubre, por el que se regula el sistema de información geográfica de parcelas agrícolas, como aptos para su utilización para el engorde de animales» de bellota», conforme a las designaciones establecidas en el presente real decreto.
+2. El aprovechamiento de los recursos de la dehesa en época de montanera deberá realizarse teniendo en cuenta la superficie arbolada cubierta de la parcela o recinto y la carga ganadera máxima admisible que figura en el anexo de este Real decreto, modulada en su caso a la baja en función de la disponibilidad de bellota del año. La valoración de dicha disponibilidad será realizada anualmente por las entidades de inspección, previamente a la entrada de los animales.
+3. La entrada de los animales a la montanera deberá realizarse entre el 1 de octubre y el 15 de diciembre, estableciéndose como período para su sacrificio entre el 15 de diciembre y el 31 de marzo.
+4. Las condiciones mínimas que habrán de reunir los animales en cuanto a su peso y edad, serán las siguientes:
+– El peso medio del lote a la entrada en montanera estará situado entre 92 y 115 kg.
+– La reposición mínima en montanera será de 46 kg, durante más de 60 días.
+– La edad mínima al sacrificio será de 14 meses.
+– El peso mínimo individual de la canal será de 115 kg, excepto para los animales 100% ibéricos que será de 108 kg.
+
+## 7 | Artículo 7. Condiciones de manejo para los animales que dan origen a productos con la designación «de cebo de campo». | from 2014-01-12
+1. Los animales se cebarán en explotaciones de cebo extensivas que deberán cumplir los requisitos establecidos en el Real Decreto 1221/2009, de 17 de julio, por el que se establecen normas básicas de las explotaciones de ganado porcino extensivo y por el que se modifica el Real Decreto 1547/2004, de 25 de junio, por el que se establecen las normas de ordenación de las explotaciones cunícolas.
+2. Así mismo los animales podrán cebarse en explotaciones de cebo en instalaciones intensivas al aire libre pudiendo tener parte de la superficie cubierta, debiendo cumplir los requisitos establecidos en el Real Decreto 324/2000, de 3 de marzo, por el que se establecen normas básicas de ordenación de las explotaciones porcinas. En lo que hace referencia a las condiciones de cría, sin perjuicio de lo establecido en el Real Decreto 1135/2002, de 31 de octubre, relativo a las normas mínimas para la protección de cerdos, los animales de producción de más de 110 kilos de peso vivo deben disponer de una superficie mínima de suelo libre total por animal de 100 m2., en su fase de cebo.
+3. La estancia mínima en dichas explotaciones, previa a su sacrificio, será de 60 días.
+4. La edad mínima al sacrificio será de 12 meses.
+5. El peso mínimo individual de la canal será de 115 kg, excepto para los animales 100% ibéricos que será de 108 kg.
+
+## 8 | Artículo 8. Condiciones de manejo para los animales que dan origen a productos con la designación «de cebo». | from 2014-01-12
+1. Sin perjuicio de las condiciones de cría establecidas en el Real Decreto 1135/2002, de 31 de octubre, relativo a las normas mínimas para la protección de cerdos, los animales de producción de más de 110 kilos de peso vivo que den origen a productos con la designación «de cebo» deben disponer de una superficie mínima de suelo libre total por animal de 2 m2., en su fase de cebo.
+2. La edad mínima al sacrificio será de 10 meses.
+3. El peso mínimo individual de la canal será de 115 kg, excepto para los animales 100% ibéricos que será de 108 kg.
+
+## 9 | Artículo 9. Identificación de canales y marcado de piezas. | from 2014-01-12
+1. Tras el sacrificio, en el matadero se realizará el pesaje individual de las canales, mediante báscula cuyo sistema de medida sea fiable y no manipulable, descalificando aquellas que no cumplan con el peso mínimo, establecido en este Real Decreto, según el tipo racial de los animales. El matadero será responsable de verificar el cumplimiento de los pesos mínimos y de la descalificación de las canales que no los cumplan y dejará constancia en su registro de trazabilidad, emitiendo asimismo un informe para cada lote de sacrificio, con el número de canales aptas y descalificadas.
+En el marco de la Mesa de Coordinación de la Norma de Calidad del Ibérico se procederá a establecer el protocolo de control de los sistemas de pesado utilizados por los mataderos.
+2. Además, en el matadero, antes de separar la cabeza, las canales deberán ser identificadas individualmente con el código del lote de sacrificio que estará relacionado inequívocamente, en los registros de trazabilidad del matadero, con los códigos de los animales o del lote o fracción de lote de alimentación que incluya.
+3. En el matadero los jamones y paletas de cada lote de productos obtenidos de animales sacrificados a partir de la entrada en vigor del presente Real decreto, se identificarán, con un precinto inviolable que será de distinto color para cada denominación de venta:
+– Negro: De bellota 100% ibérico.
+– Rojo: De bellota ibérico.
+– Verde: De cebo de campo ibérico.
+– Blanco: De cebo ibérico.
+Dicho precinto incluirá de forma indeleble y perfectamente legible una numeración individual y única de la pieza en un tamaño suficiente para ser legible, de tal forma que se correlacione, en los registros de trazabilidad, con la canal o media canal de la que proceda dentro del lote de sacrificio. Estos precintos serán asignados a las canales que cumplan los requisitos de cada designación por la Asociación Interprofesional del Cerdo Ibérico (ASICI) quien podrá examinar en el matadero su correcta colocación en las piezas y llevará la contabilidad de los colocados, entregados y utilizados. ASICI informará periódicamente a la autoridad competente de la Comunidad Autónoma de destino de las canales o piezas para su elaboración, de todas las posibles incidencias que se produzcan en esta etapa.
+En el caso particular de los productos amparados por una Denominación de Origen o una Indicación Geográfica Protegida que empleen las denominaciones de venta establecidas en la presente norma, podrán utilizar sus propios precintos, siempre que se empleen los colores y menciones indicados en la norma, y demás requisitos y condiciones previstos en el presente artículo.
+Los precintos se mantendrán en las piezas en todo momento, incluidos puntos de venta y establecimientos de restauración y no podrá colocarse ningún otro precinto adicional, por parte de cualquier operador o un tercero, salvo que respete los colores y menciones en caso de que las incluya, previstos en esta norma.
+4. En el caso de los productos obtenidos del despiece de la canal que se comercializan en fresco, la identificación deberá estar contemplada en una etiqueta adherida al envase del producto que contendrá, asimismo, la denominación de venta del producto.
+5. Para la caña de lomo se hará una primera identificación en la sala de despiece, y posteriormente se hará el marcado o identificación de la misma, de forma inviolable, indeleble y perfectamente legible, una vez adobada y embutida en la correspondiente tripa, de forma que se asegure la trazabilidad de la pieza, respetando el color que corresponda en los precintos de jamones y paletas a esa denominación de venta.
+6. Los productos procedentes del despiece de la canal, fileteados o en porciones deberán proceder de lotes homogéneos en cuanto a raza y se identificarán en el envase con una etiqueta en la que aparezca un número de identificación por el que quede garantizada su trazabilidad así como la denominación de venta del producto.
+Los productos elaborados que se comercialicen en lonchas o en porciones deberán proceder de lotes homogéneos en cuanto a raza y alimentación e incorporarán una etiqueta al envase del mismo color que el precinto de la pieza de la que procedan en la que aparecerá un número de identificación que se pueda rastrear y quede garantizada su trazabilidad y la denominación de venta del producto.
+7. La descalificación de la canal, la carencia de identificación, su ilegibilidad o la imposibilidad de correlacionar las piezas, las porciones, los loncheados o fileteados con el lote o lotes de alimentación o producto, supondrá la pérdida del derecho a utilizar en el etiquetado las denominaciones de venta incluidas en el artículo 3.
+
+## 12 | Articulo 12. Características del jamón, la paleta y la caña de lomo ibéricos. | from 2014-01-12
+Para obtener productos de la mejor calidad, el jamón, la paleta y la caña de lomo ibéricos, deberán ajustarse a los pesos y tiempos mínimos de elaboración. Al objeto de poder verificar el cumplimiento de los tiempos mínimos de elaboración de jamones y paletas a lo largo de la vida del producto, se colocará en sitio visible una identificación inviolable y perfectamente legible mediante un sistema que incluya al menos los dos dígitos de la semana de entrada en salazón y los dos dígitos finales del año.
+Estos pesos y tiempos mínimos contados a partir del día de entrada en salazón serán los siguientes:
+1. Jamón:
+a) Los tiempos mínimos de elaboración para el jamón en función de los pesos serán:
+Peso piezas elaboradas (Kg) | Tiempo mínimo de elaboración // < 7 | 600 días // ≥ 7 | 730 días
+b) Los pesos mínimos del jamón elaborado una vez etiquetado, en el momento de la salida de la instalación de la industria final, serán:
+– Jamón 100% ibérico: ≥ 5,75 kg.
+– Jamón ibérico: ≥ 7 kg.
+2. Paleta:
+a) Independientemente del peso el tiempo mínimo de elaboración será de 365 días.
+b) Los pesos mínimos de la paleta elaborada una vez etiquetada, en el momento de la salida de la instalación de la industria final, serán:
+– Paleta 100% ibérica: ≥ 3,7 kg.
+– Paleta ibérica: ≥ 4 kg.
+3. Caña de lomo. El tiempo mínimo del proceso de elaboración para el lomo será de 70 días.
+
+## da-3 | Disposición adicional tercera. Cláusula de reconocimiento mutuo. | from 2014-01-12
+Los requisitos de la norma de calidad que se aprueba no se aplicarán a los productos legalmente fabricados o comercializados de acuerdo con otras especificaciones en otros Estados Miembros de la Unión Europea, ni a los productos originarios de los países de la Asociación Europea de Libre Comercio (AELC), ni partes contratantes en el Acuerdo del Espacio Económico Europeo (EEE), ni a los Estados que tengan un acuerdo de asociación aduanera con la Unión Europea.
+
+## da-4 | Disposición adicional cuarta. Equivalencias para los cerdos de raza alentejana de Portugal. | from 2016-06-12
+A efectos del cumplimiento de este real decreto, los animales de raza Alentejana inscritos en el Libro Genealógico gestionado por una organización o asociación de criadores oficialmente reconocida para esta raza por las autoridades competentes de Portugal, serán equivalentes a los animales de raza Ibérica inscritos también en su Libro Genealógico, aplicándoles los mismos requisitos que a estos.
+Los productos procedentes de estos animales podrán utilizar las designaciones por tipo racial establecidas en artículo 3.1.c) en las mismas condiciones que los procedentes de animales ibéricos.

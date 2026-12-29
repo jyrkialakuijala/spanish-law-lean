@@ -1,0 +1,16 @@
+# BOE-A-2002-831 | Real Decreto 3/2002, de 11 de enero, por el que se establecen las normas mínimas de protección de las gallinas ponedoras.
+# as in force on 2026-12-29; last update of the source: 20251218
+
+## 1 | Artículo 1. Objeto y ámbito de aplicación. | from 2002-01-01
+1. El presente Real Decreto tiene por objeto establecer las normas mínimas de protección de las gallinas ponedoras.
+2. El presente Real Decreto no será de aplicación a:
+a) Los establecimientos de menos de 350 gallinas ponedoras.
+b) Los establecimientos de cría de gallinas ponedoras reproductoras.
+Dichos establecimientos permanecen sujetos a los requisitos pertinentes establecidos en el Real Decreto 348/2000, de 10 de marzo, por el que se incorpora al ordenamiento jurídico la Directiva 98/58/CE, relativa a la protección de los animales en las explotaciones ganaderas.
+
+## 3 | Artículo 3. Requisitos. | from 2021-07-29
+1. Los propietarios o poseedores de gallinas ponedoras deberán cumplir, además de los requisitos establecidos en el Real Decreto 348/2000, los requisitos generales que se establecen en el anexo I del presente real decreto. El titular de la explotación se asegurará de que todas las personas que trabajan con aves en la misma tengan una formación adecuada y suficiente, de acuerdo con los principios recogidos en el artículo 4.2 del Real Decreto 637/2021, de 27 de julio, por el que se establecen las normas básicas de ordenación de las granjas. Los cursos tendrán el contenido establecido en el anexo IV de dicho real decreto.
+2. Asimismo, deberán cumplir en cada caso, según el sistema de cría, los siguientes requisitos:
+a) Para la cría en jaulas no acondicionadas, los establecidos en el anexo II. No obstante, este sistema de cría quedará prohibido a partir del 1 de enero de 2012 y la construcción o puesta en servicio por primera vez de jaulas no acondicionadas quedarán prohibidas a partir del 1 de enero de 2003.
+b) Para la cría en jaulas acondicionadas, los establecidos en el anexo III.
+c) Para la cría mediante sistemas alternativos, los establecidos en el anexo IV.

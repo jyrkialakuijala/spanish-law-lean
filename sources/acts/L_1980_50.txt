@@ -1,0 +1,403 @@
+# BOE-A-1980-22501 | Ley 50/1980, de 8 de octubre, de Contrato de Seguro.
+# as in force on 2026-12-29; last update of the source: 20261005
+
+## 2 | Artículo segundo. | from 1981-04-17
+Las distintas modalidades del contrato de seguro, en defecto de Ley que les sea aplicable, se regirán por la presente Ley, cuyos preceptos tienen carácter imperativo, a no ser que en ellos se disponga otra cosa. No obstante, se entenderán válidas las cláusulas contractuales que sean más beneficiosas para el asegurado.
+
+## 3 | Artículo tercero. | from 1981-04-17
+Las condiciones generales, que en ningún caso podrán tener carácter lesivo para los asegurados, habrán de incluirse por el asegurador en la proposición de seguro si la hubiere y necesariamente en la póliza de contrato o en un documento complementario, que se suscribirá por el asegurado y al que se entregará copia del mismo. Las condiciones generales y particulares se redactarán de forma clara y precisa. Se destacarán de modo especial las cláusulas limitativas de los derechos de los asegurados, que deberán ser específicamente aceptadas por escrito.
+Las condiciones generales del contrato estarán sometidas a la vigilancia de la Administración Pública en los términos previstos por la Ley.
+Declarada por el Tribunal Supremo la nulidad de alguna de las cláusulas de las condiciones generales de un contrato, la Administración Pública competente obligará a los aseguradores a modificar las cláusulas idénticas contenidas en sus pólizas.
+
+## 4 | Artículo cuarto. | from 1981-04-17
+El contrato de seguro será nulo, salvo en los casos previstos por la Ley, si en el momento de su conclusión no existía el riesgo o había ocurrido el siniestro.
+
+## 5 | Artículo quinto. | from 1981-04-17
+El contrato de seguro y sus modificaciones o adiciones deberán ser formalizadas por escrito. El asegurador está obligado a entregar al tomador del seguro la póliza o, al menos, el documento de cobertura provisional. En las modalidades de seguro en que por disposiciones especiales no se exija la emisión de la póliza el asegurador estará obligado a entregar el documento que en ellas se establezca.
+
+## 6 | Artículo sexto. | from 1981-04-17
+La solicitud de seguro no vinculará al solicitante. La proposición de seguro por el asegurador vinculará al proponente durante un plazo de quince días.
+Por acuerdo de las partes, los efectos del seguro podrán retrotraerse al momento en que se presentó la solicitud o se formuló la proposición.
+
+## 7 | Artículo séptimo. | from 1981-04-17
+El tomador del seguro puede contratar el seguro por cuenta propia o ajena. En caso de duda se presumirá que el tomador ha contratado por cuenta propia. El tercer asegurado puede ser una persona determinada o determinable por el procedimiento que las partes acuerden.
+Si el tomador del seguro y el asegurado son personas distintas, las obligaciones y los deberes que derivan del contrato corresponden al tomador del seguro, salvo aquellos que por su naturaleza deban ser cumplidos por el asegurado. No obstante, el asegurador no podrá rechazar el cumplimiento por parte del asegurado de las obligaciones y deberes que correspondan al tomador del seguro.
+Los derechos que derivan del contrato corresponderán al asegurado o, en su caso, al beneficiario, salvo los especiales derechos del tomador en los seguros de vida.
+
+## 8 | Artículo octavo. | from 2016-01-01
+La póliza del contrato deberá redactarse, a elección del tomador del seguro, en cualquiera de las lenguas españolas oficiales en el lugar donde aquélla se formalice. Si el tomador lo solicita, deberá redactarse en otra lengua distinta, de conformidad con la Directiva 92/96, del Consejo de la Unión Europea, de 10 de noviembre de 1992. Contendrá, como mínimo, las indicaciones siguientes:
+1. Nombre y apellidos o denominación social de las partes contratantes y su domicilio, así como la designación del asegurado y beneficiario, en su caso.
+2. El concepto en el cual se asegura.
+3. Naturaleza del riesgo cubierto, describiendo, de forma clara y comprensible, las garantías y coberturas otorgadas en el contrato, así como respecto a cada una de ellas, las exclusiones y limitaciones que les afecten destacadas tipográficamente.
+4. Designación de los objetos asegurados y de su situación.
+5. Suma asegurada o alcance de la cobertura.
+6. Importe de la prima, recargos e impuestos.
+7. Vencimiento de las primas, lugar y forma de pago.
+8. Duración del contrato, con expresión del día y la hora en que comienzan y terminan sus efectos.
+9. Si interviene un mediador en el contrato, el nombre y tipo de mediador.
+En caso de póliza flotante, se especificará, además, la forma en que debe hacerse la declaración del abono.
+Si el contenido de la póliza difiere de la proposición de seguro o de las cláusulas acordadas, el tomador del seguro podrá reclamar a la Entidad aseguradora en el plazo de un mes a contar desde la entrega de la póliza para que subsane la divergencia existente. Transcurrido dicho plazo sin efectuar la reclamación, se estará a lo dispuesto en la póliza. Lo establecido en este párrafo se insertará en toda póliza del contrato de seguro.
+
+## 10 | Artículo diez. | from 2023-06-30
+El tomador del seguro tiene el deber, antes de la conclusión del contrato, de declarar al asegurador, de acuerdo con el cuestionario que éste le someta, todas las circunstancias por él conocidas que puedan influir en la valoración del riesgo. Quedará exonerado de tal deber si el asegurador no le somete cuestionario o cuando, aun sometiéndoselo, se trate de circunstancias que puedan influir en la valoración del riesgo y que no estén comprendidas en él.
+El asegurador podrá rescindir el contrato mediante declaración dirigida al tomador del seguro en el plazo de un mes, a contar del conocimiento de la reserva o inexactitud del tomador del seguro. Corresponderán al asegurador, salvo que concurra dolo o culpa grave por su parte, las primas relativas al período en curso en el momento que haga esta declaración.
+Si el siniestro sobreviene antes de que el asegurador haga la declaración a la que se refiere el párrafo anterior, la prestación de éste se reducirá proporcionalmente a la diferencia entre la prima convenida y la que se hubiese aplicado de haberse conocido la verdadera entidad del riesgo. Si medió dolo o culpa grave del tomador del seguro quedará el asegurador liberado del pago de la prestación.
+El tomador de un seguro sobre la vida no está obligado a declarar si él o el asegurado han padecido cáncer una vez hayan transcurridos cinco años desde la finalización del tratamiento radical sin recaída posterior. Una vez transcurrido el plazo señalado, el asegurador no podrá considerar la existencia de antecedentes oncológicos a efectos de la contratación del seguro, quedando prohibida toda discriminación o restricción a la contratación por este motivo.
+
+## 11 | Artículo once. | from 2016-01-01
+1. El tomador del seguro o el asegurado deberán durante la vigencia del contrato comunicar al asegurador, tan pronto como le sea posible, la alteración de los factores y las circunstancias declaradas en el cuestionario previsto en el artículo anterior que agraven el riesgo y sean de tal naturaleza que si hubieran sido conocidas por éste en el momento de la perfección del contrato no lo habría celebrado o lo habría concluido en condiciones más gravosas.
+2. En los seguros de personas el tomador o el asegurado no tienen obligación de comunicar la variación de las circunstancias relativas al estado de salud del asegurado, que en ningún caso se considerarán agravación del riesgo.
+
+## 12 | Artículo doce. | from 1981-04-17
+El asegurador puede, en un plazo de dos meses a contar del día en que la agravación le ha sido declarada, proponer una modificación del contrato. En tal caso, el tomador dispone de quince días a contar desde la recepción de esta proposición para aceptarla o rechazarla. En caso de rechazo, o de silencio por parte del tomador, el asegurador puede, transcurrido dicho plazo, rescindir el contrato previa advertencia al tomador, dándole para que conteste un nuevo plazo de quince días, transcurridos los cuales y dentro de los ocho siguientes comunicará al tomador la rescisión definitiva.
+El asegurador igualmente podrá rescindir el contrato comunicándolo por escrito al asegurado dentro de un mes, a partir del día en que tuvo conocimiento de la agravación del riesgo. En el caso de que el tomador del seguro o el asegurado no haya efectuado su declaración y sobreviniere un siniestro, el asegurador queda liberado de su prestación si el tomador o el asegurado ha actuado con mala fe. En otro caso, la prestación del asegurador se reducirá proporcionalmente a la diferencia entre la prima convenida y la que se hubiera aplicado de haberse conocido la verdadera entidad del riesgo.
+
+## 13 | Artículo trece. | from 1981-04-17
+El tomador del seguro o el asegurado podrán, durante el curso del contrato, poner en conocimiento del asegurador todas las circunstancias que disminuyan el riesgo y sean de tal naturaleza que si hubieran sido conocidas por éste en el momento de la perfección del contrato lo habría concluido en condiciones más favorables.
+En tal caso, al finalizar el período en curso cubierto por la prima, deberá reducirse el importe de la prima futura en la proporción correspondiente, teniendo derecho el tomador en caso contrario a la resolución del contrato y a la devolución de la diferencia entre la prima satisfecha y la que le hubiera correspondido pagar, desde el momento de la puesta en conocimiento de la disminución del riesgo.
+
+## 14 | Artículo catorce. | from 1981-04-17
+El tomador del seguro está obligado al pago de la prima en las condiciones estipuladas en la póliza. Si se han pactado primas periódicas, la primera de ellas será exigible una vez firmado el contrato. Si en la póliza no se determina ningún lugar para el pago de la prima, se entenderá que éste ha de hacerse en el domicilio del tomador del seguro.
+
+## 15 | Artículo quince. | from 1981-04-17
+Si por culpa del tomador la primera prima no ha sido pagada, o la prima única no lo ha sido a su vencimiento, el asegurador tiene derecho a resolver el contrato o a exigir el pago de la prima debida en vía ejecutiva con base en la póliza. Salvo pacto en contrario, si la prima no ha sido pagada antes de que se produzca el siniestro, el asegurador quedará liberado de su obligación.
+En caso de falta de pago de una de las primas siguientes, la cobertura del asegurador queda suspendida un mes después del día de su vencimiento. Si el asegurador no reclama el pago dentro de los seis meses siguientes al vencimiento de la prima se entenderá que el contrato queda extinguido. En cualquier caso, el asegurador, cuando el contrato esté en suspenso, sólo podrá exigir el pago de la prima del período en curso.
+Si el contrato no hubiere sido resuelto o extinguido conforme a los párrafos anteriores, la cobertura vuelve a tener efecto a las veinticuatro horas del días en que el tomador pagó su prima.
+
+## 16 | Artículo dieciséis. | from 1981-04-17
+El tomador del seguro o el asegurado o el beneficiario deberán comunicar al asegurador el acaecimiento del siniestro dentro del plazo máximo de siete días de haberlo conocido, salvo que se haya fijado en la póliza un plazo más amplio. En caso de incumplimiento, el asegurador podrá reclamar los daños y perjuicios causados por la falta de declaración.
+Este efecto no se producirá si se prueba que el asegurador ha tenido conocimiento del siniestro por otro medio.
+El tomador del seguro o el asegurado deberá, además, dar al asegurador toda clase de informaciones sobre las circunstancias y consecuencias del siniestro. En caso de violación de este deber, la pérdida del derecho a la indemnización sólo se producirá en el supuesto de que hubiese concurrido dolo o culpa grave.
+
+## 17 | Artículo diecisiete. | from 1981-04-17
+El asegurado o el tomador del seguro deberán emplear los medios a su alcance para aminorar las consecuencias del siniestro. El incumplimiento de este deber dará derecho al asegurador a reducir su prestación en la proporción oportuna, teniendo en cuenta la importancia de los daños derivados del mismo y el grado de culpa del asegurado.
+Si este incumplimiento se produjera con la manifiesta intención de perjudicar o engañar al asegurador, éste quedará liberado de toda prestación derivada del siniestro.
+Los gastos que se originen por el cumplimiento de la citada obligación, siempre que no sean inoportunos o desproporcionados a los bienes salvados serán de cuenta del asegurador hasta el límite fijado en el contrato, incluso si tales gastos no han tenido resultados efectivos o positivos. En defecto de pacto se indemnizarán los gastos efectivamente originados. Tal indemnización no podrá exceder de la suma asegurada.
+El asegurador que en virtud del contrato sólo deba indemnizar una parte del daño causado por el siniestro, deberá reembolsar la parte proporcional de los gastos de salvamento, a menos que el asegurado o el tomador del seguro hayan actuado siguiendo las instrucciones del asegurador.
+
+## 18 | Artículo dieciocho. | from 1981-04-17
+El asegurador está obligado a satisfacer la indemnización al término de las investigaciones y peritaciones necesarias para establecer la existencia del siniestro y, en su caso, el importe de los daños que resulten del mismo. En cualquier supuesto, el asegurador deberá efectuar, dentro de los cuarenta días, a partir de la recepción de la declaración del siniestro, el pago del importe mínimo de lo que el asegurador pueda deber, según las circunstancias por él conocidas.
+Cuando la naturaleza del seguro lo permita y el asegurado lo consienta, el asegurador podrá sustituir el pago de la indemnización por la reparación o la reposición del objeto siniestrado.
+
+## 19 | Artículo diecinueve. | from 1981-04-17
+El asegurador estará obligado al pago de la prestación, salvo en el supuesto de que el siniestro haya sido causado por mala fe del asegurado.
+
+## 20 | Artículo veinte. | from 1995-11-10
+Si el asegurador incurriere en mora en el cumplimiento de la prestación, la indemnización de daños y perjuicios, no obstante entenderse válidas las cláusulas contractuales que sean más beneficiosas para el asegurado, se ajustará a las siguientes reglas:
+1.º Afectará, con carácter general, a la mora del asegurador respecto del tomador del seguro o asegurado y, con carácter particular, a la mora respecto del tercero perjudicado en el seguro de responsabilidad civil y del beneficiario en el seguro de vida.
+2.º Será aplicable a la mora en la satisfacción de la indemnización, mediante pago o por la reparación o reposición del objeto siniestrado, y también a la mora en el pago del importe mínimo de lo que el asegurador pueda deber.
+3.º Se entenderá que el asegurador incurre en mora cuando no hubiere cumplido su prestación en el plazo de tres meses desde la producción del siniestro o no hubiere procedido al pago del importe mínimo de lo que pueda deber dentro de los cuarenta días a partir de la recepción de la declaración del siniestro.
+4.º La indemnización por mora se impondrá de oficio por el órgano judicial y consistirá en el pago de un interés anual igual al del interés legal del dinero vigente en el momento en que se devengue, incrementado en el 50 por 100; estos intereses se considerarán producidos por días, sin necesidad de reclamación judicial.
+No obstante, transcurridos dos años desde la producción del siniestro, el interés anual no podrá ser inferior al 20 por 100.
+5.º En la reparación o reposición del objeto siniestrado la base inicial de cálculo de los intereses será el importe líquido de tal reparación o reposición, sin que la falta de liquidez impida que comiencen a devengarse intereses en la fecha a que se refiere el apartado 6.º subsiguiente. En los demás casos será base inicial de cálculo la indemnización debida, o bien el importe mínimo de lo que el asegurador pueda deber.
+6.º Será término inicial del cómputo de dichos intereses la fecha del siniestro.
+No obstante, si por el tomador del seguro, el asegurado o el beneficiario no se ha cumplido el deber de comunicar el siniestro dentro del plazo fijado en la póliza o, subsidiariamente, en el de siete días de haberlo conocido, el término inicial del cómputo será el día de la comunicación del siniestro.
+Respecto del tercero perjudicado o sus herederos lo dispuesto en el párrafo primero de este número quedará exceptuado cuando el asegurador pruebe que no tuvo conocimiento del siniestro con anterioridad a la reclamación o al ejercicio de la acción directa por el perjudicado o sus herederos, en cuyo caso será término inicial la fecha de dicha reclamación o la del citado ejercicio de la acción directa.
+7.º Será término final del cómputo de intereses en los casos de falta de pago del importe mínimo de lo que el asegurador pueda deber, el día en que con arreglo al número precedente comiencen a devengarse intereses por el importe total de la indemnización, salvo que con anterioridad sea pagado por el asegurador dicho importe mínimo, en cuyo caso será término final la fecha de este pago. Será término final del plazo de la obligación de abono de intereses de demora por la aseguradora en los restantes supuestos el día en que efectivamente satisfaga la indemnización, mediante pago, reparación o reposición, al asegurado, beneficiario o perjudicado.
+8.º No habrá lugar a la indemnización por mora del asegurador cuando la falta de satisfacción de la indemnización o de pago del importe mínimo esté fundada en una causa justificada o que no le fuere imputable.
+9.º Cuando el Consorcio de Compensación de Seguros deba satisfacer la indemnización como fondo de garantía, se entenderá que incurre en mora únicamente en el caso de que haya transcurrido el plazo de tres meses desde la fecha en que se le reclame la satisfacción de la indemnización sin que por el Consorcio se haya procedido al pago de la misma con arreglo a su normativa específica, no siéndole de aplicación la obligación de indemnizar por mora en la falta de pago del importe mínimo. En lo restante, cuando el Consorcio intervenga como fondo de garantía, y, sin excepciones, cuando el Consorcio contrate como asegurador directo, será íntegramente aplicable el presente artículo.
+10.º En la determinación de la indemnización por mora del asegurador no será de aplicación lo dispuesto en el artículo 1108 del Código Civil, ni lo preceptuado en el párrafo cuarto del artículo 921 de la Ley de Enjuiciamiento Civil, salvo las previsiones contenidas en este último precepto para la revocación total o parcial de la sentencia.
+
+## 21 | Artículo veintiuno. | from 2006-07-19
+Las comunicaciones efectuadas por un corredor de seguros al asegurador en nombre del tomador del seguro surtirán los mismos efectos que si la realizara el propio tomador, salvo indicación en contrario de éste.
+En todo caso se precisará el consentimiento expreso del tomador del seguro para suscribir un nuevo contrato o para modificar o rescindir el contrato de seguro en vigor.
+
+## 22 | Artículo veintidós. | from 2016-01-01
+1. La duración del contrato será determinada en la póliza, la cual no podrá fijar un plazo superior a diez años. Sin embargo, podrá establecerse que se prorrogue una o más veces por un período no superior a un año cada vez.
+2. Las partes pueden oponerse a la prórroga del contrato mediante una notificación escrita a la otra parte, efectuada con un plazo de, al menos, un mes de anticipación a la conclusión del período del seguro en curso cuando quien se oponga a la prórroga sea el tomador, y de dos meses cuando sea el asegurador.
+3. El asegurador deberá comunicar al tomador, al menos con dos meses de antelación a la conclusión del período en curso, cualquier modificación del contrato de seguro.
+4. Las condiciones y plazos de la oposición a la prórroga de cada parte, o su inoponibilidad, deberán destacarse en la póliza.
+5. Lo dispuesto en los apartados precedentes no será de aplicación en cuanto sea incompatible con la regulación del seguro sobre la vida.
+
+## 23 | Artículo veintitrés. | from 1981-04-17
+Las acciones que se deriven del contrato de seguro prescribirán en el término de dos años si se trata de seguro de daños y de cinco si el seguro es de personas.
+
+## 24 | Artículo veinticuatro. | from 1981-04-17
+Será juez competente para el conocimiento de las acciones derivadas del contrato de seguro el del domicilio del asegurado, siendo nulo cualquier pacto en contrario.
+
+## 25 | Artículo veinticinco. | from 1981-04-17
+Sin perjuicio de lo establecido en el artículo cuarto, el contrato de seguro contra daños es nulo si en el momento de su conclusión no existe un interés del asegurado a la indemnización del daño.
+
+## 26 | Artículo veintiséis. | from 1981-04-17
+El seguro no puede ser objeto de enriquecimiento injusto para el asegurado. Para la determinación del daño se atenderá al valor del interés asegurado en el momento inmediatamente anterior a la realización del siniestro.
+
+## 27 | Artículo veintisiete. | from 1981-04-17
+La suma asegurada representa el límite máximo de la indemnización a pagar por el asegurador en cada siniestro.
+
+## 28 | Artículo veintiocho. | from 1990-12-21
+No obstante lo dispuesto en el artículo veintiséis, las partes, de común acuerdo, podrán fijar en la póliza o con posterioridad a la celebración del contrato el valor del interés asegurado que habrá de tenerse en cuenta para el cálculo de la indemnización.
+Se entenderá que la póliza es estimada cuando el asegurador y el asegurado hayan aceptado expresamente en ella el valor asignado al interés asegurado.
+El asegurador únicamente podrá impugnar el valor estimado cuando su aceptación haya sido prestada por violencia, intimidación o dolo, o cuando por error la estimación sea notablemente superior al valor real, correspondiente al momento del acaecimiento del siniestro, fijado pericialmente.
+
+## 30 | Artículo treinta. | from 1981-04-17
+Si en el momento de la producción del siniestro la suma asegurada es inferior al valor del interés, el asegurador indemnizará el daño causado en la misma proporción en la que aquélla cubre el interés asegurado.
+Las partes, de común acuerdo, podrán excluir en la póliza o con posterioridad a la celebración del contrato, la aplicación de la regla proporcional prevista en el párrafo anterior.
+
+## 31 | Artículo treinta y uno. | from 1981-04-17
+Si la suma asegurada supera notablemente el valor del interés asegurado, cualquiera de las partes del contrato podrá exigir la reducción de la suma y de la prima, debiendo restituir el asegurador el exceso de las primas percibidas. Si se produjere el siniestro, el asegurador indemnizará el daño efectivamente causado.
+Cuando el sobreseguro previsto en el párrafo anterior se debiera a mala fe del asegurado, el contrato será ineficaz. El asegurador de buena fe podrá, no obstante, retener las primas vencidas y la del período en curso.
+
+## 32 | Artículo treinta y dos. | from 1981-04-17
+Cuando en dos o más contratos estipulados por el mismo tomador con distintos aseguradores se cubran los efectos que un mismo riesgo puede producir sobre el mismo interés y durante idéntico período de tiempo el tomador del seguro o el asegurado deberán, salvo pacto en contrario, comunicar a cada asegurador los demás seguros que estipule. Si por dolo se omitiera esta comunicación, y en caso de sobreseguro se produjera el siniestro, los aseguradores no están obligados a pagar la indemnización.
+Una vez producido el siniestro, el tomador del seguro o el asegurado deberá comunicarlo, de acuerdo con lo previsto en el artículo dieciséis, a cada asegurador, con indicación del nombre de los demás.
+Los aseguradores contribuirán al abono de la indemnización en proporción a la propia suma asegurada, sin que pueda superarse la cuantía del daño. Dentro de este límite el asegurado puede pedir a cada asegurador la indemnización debida, según el respectivo contrato. El asegurador que ha pagado una cantidad superior a la que proporcionalmente le corresponda podrá repetir contra el resto de los aseguradores.
+Si el importe total de las sumas aseguradas superase notablemente el valor del interés, será de aplicación lo previsto en el artículo treinta y uno.
+
+## 33 | Artículo treinta y tres. | from 1981-04-17
+Cuando mediante uno o varios contratos de seguros, referentes al mismo interés, riesgo y tiempo, se produce un reparto de cuotas determinadas entre varios aseguradores, previo acuerdo entre ellos y el tomador, cada asegurador está obligado, salvo pacto en contrario, al pago de la indemnización solamente en proporción a la cuota respectiva.
+No obstante lo previsto en el párrafo anterior, si en el pacto de coaseguro existe un encargo a favor de uno o varios aseguradores para suscribir los documentos contractuales o para pedir el cumplimiento del contrato o contratos al asegurado en nombre del resto de los aseguradores, se entenderá que durante toda la vigencia de la relación aseguradora los aseguradores delegados están legitimados para ejercitar todos los derechos y para recibir cuantas declaraciones y reclamaciones correspondan al asegurado. El asegurador que ha pagado una cantidad superior a la que le corresponda podrá repetir contra el resto de los aseguradores.
+
+## 34 | Artículo treinta y cuatro. | from 1981-04-17
+En caso de transmisión del objeto asegurado, el adquirente se subroga en el momento de la enajenación en los derechos y obligaciones que correspondían en el contrato de seguro al anterior titular. Se exceptúa el supuesto de pólizas nominativas para riesgos no obligatorios, si en las condiciones generales existe pacto en contrario.
+El asegurado está obligado a comunicar por escrito al adquirente la existencia del contrato del seguro de la cosa transmitida. Una vez verificada la transmisión, también deberá comunicarla por escrito al asegurador o a sus representantes en el plazo de quince días.
+Serán solidariamente responsables del pago de las primas vencidas en el momento de la transmisión el adquirente y el anterior titular o, en caso de que éste hubiera fallecido, sus herederos.
+
+## 35 | Artículo treinta y cinco. | from 1981-04-17
+El asegurador podrá rescindir el contrato dentro de los quince días siguientes a aquel en que tenga conocimiento de la transmisión verificada. Ejercitado su derecho y notificado por escrito al adquirente, el asegurador queda obligado durante el plazo de un mes, a partir de la notificación. El asegurador deberá restituir la parte de prima que corresponda a períodos de seguro, por los que, como consecuencia de la rescisión, no haya soportado el riesgo.
+El adquirente de cosa asegurada también puede rescindir el contrato si lo comunica por escrito al asegurador en el plazo de quince días, contados desde que conoció la existencia del contrato.
+En este caso, el asegurador adquiere el derecho a la prima correspondiente al período que hubiera comenzado a correr cuando se produce la rescisión.
+
+## 36 | Artículo treinta y seis. | from 1981-04-17
+Las pólizas a la orden o al portador no se pueden rescindir por transmisión del objeto asegurado.
+
+## 37 | Artículo treinta y siete. | from 2004-09-01
+Las normas de los artículos 34 a 36 se aplicarán en caso de muerte del tomador del seguro o del asegurado y, declarado el concurso de uno de ellos, en caso de apertura de la fase de liquidación.
+
+## 38 | Artículo treinta y ocho. | from 2015-07-23
+Una vez producido el siniestro, y en el plazo de cinco días a partir de la notificación prevista en el artículo dieciséis, el asegurado o el tomador deberán comunicar por escrito al asegurador la relación de los objetos existentes al tiempo del siniestro, la de los salvados y la estimación de los daños.
+Incumbe al asegurado la prueba de la preexistencia de los objetos. No obstante, el contenido de la póliza constituirá una presunción a favor del asegurado cuando razonablemente no puedan aportarse pruebas más eficaces.
+Si las partes se pusiesen de acuerdo en cualquier momento sobre el importe y la forma de la indemnización, el asegurador deberá pagar la suma convenida o realizar las operaciones necesarias para reemplazar el objeto asegurado, si su naturaleza así lo permitiera.
+Si no se lograse el acuerdo dentro del plazo previsto en el artículo dieciocho, cada parte designará un Perito, debiendo constar por escrito la aceptación de éstos. Si una de las partes no hubiera hecho la designación, estará obligada a realizarla en los ocho días siguientes a la fecha en que sea requerida por la que hubiere designado el suyo, y de no hacerlo en este último plazo se entenderá que acepta el dictamen que emita el Perito de la otra parte, quedando vinculado por el mismo.
+En caso de que los Peritos lleguen a un acuerdo, se reflejará en un acta conjunta, en la que se harán constar las causas del siniestro, la valoración de los daños, las demás circunstancias que influyan en la determinación de la indemnización, según la naturaleza del seguro de que se trate y la propuesta del importe líquido de la indemnización.
+Cuando no haya acuerdo entre los peritos, ambas partes designarán un tercer perito de conformidad. De no existir esta, se podrá promover expediente en la forma prevista en la Ley de la Jurisdicción Voluntaria o en la legislación notarial. En estos casos, el dictamen pericial se emitirá en el plazo señalado por las partes o, en su defecto, en el de treinta días a partir de la aceptación de su nombramiento por el perito tercero.
+El dictamen de los Peritos, por unanimidad o por mayoría, se notificará a las partes de manera inmediata y en forma indubitada, siendo vinculante para éstos, salvo que se impugne judicialmente por alguna de las partes, dentro del plazo de treinta días, en el caso del asegurador y ciento ochenta en el del asegurado, computados ambos desde la fecha de su notificación. Si no se interpusiere en dichos plazos la correspondiente acción, el dictamen pericial devendrá inatacable.
+Si el dictamen de los Peritos fuera impugnado, el asegurador deberá abonar el importe mínimo a que se refiere el artículo dieciocho, y si no lo fuera abonará el importe de la indemnización señalado por los Peritos en un plazo de cinco días.
+En el supuesto de que por demora del asegurador en el pago del importe de la indemnización devenida inatacable el asegurado se viere obligado a reclamarlo judicialmente, la indemnización correspondiente se verá incrementada con el interés previsto en el artículo veinte, que, en este caso, empezará a devengarse desde que la valoración devino inatacable para el asegurador y, en todo caso, con el importe de los gastos originados al asegurado por el proceso, a cuya indemnización hará expresa condena la sentencia, cualquiera que fuere el procedimiento judicial aplicable.
+
+## 39 | Artículo treinta y nueve. | from 1981-04-17
+Cada parte satisfará los honorarios de su Perito. Los del Perito tercero y demás gastos que ocasione la tasación pericial serán de cuenta y cargo por mitad del asegurado y del asegurador. No obstante, si cualquiera de las partes hubiera hecho necesaria la peritación por haber mantenido una valoración del daño manifiestamente desproporcionada, será ella la única responsable de dichos gastos.
+
+## 40 | Artículo cuarenta. | from 1981-04-17
+El derecho de los acreedores hipotecarios, pignoraticios o privilegiados sobre bienes especialmente afectos se extenderá a las indemnizaciones que correspondan al propietario por razón de los bienes hipotecados, pignorados o afectados de privilegio, si el siniestro acaeciere después de la constitución de la garantía real o del nacimiento del privilegio. A este fin el tomador del seguro o el asegurado deberán comunicar al asegurador la constitución de la hipoteca, de la prenda o el privilegio cuando tuviera conocimiento de su existencia.
+El asegurador a quien se haya notificado la existencia de estos derechos no podrá pagar la indemnización debida sin el consentimiento del titular del derecho real o del privilegio. En caso de contienda entre los interesados o si la indemnización hubiera de hacerse efectiva antes del vencimiento de la obligación garantizada, se depositará su importe en la forma que convenga a los interesados, y en defecto de convenio en la establecida en los artículos mil ciento setenta y seis y siguientes del Código Civil.
+Si el asegurador pagare la indemnización, transcurrido el plazo de tres meses desde la notificación del siniestro a los acreedores sin que éstos se hubiesen presentado, quedará liberado de su obligación.
+
+## 41 | Artículo cuarenta y uno. | from 1981-04-17
+La extinción del contrato de seguro no será oponible al acreedor hipotecario, pignoraticio o privilegiado hasta que transcurra un mes desde que se le comunicó el hecho que motivó la extinción.
+Los acreedores a que se refiere este artículo podrán pagar la prima impagada por el tomador del seguro o por el asegurado, aun cuando éstos se opusieren. A este efecto, el asegurador deberá notificar a dichos acreedores el impago en que ha incurrido el asegurado.
+
+## 43 | Artículo cuarenta y tres. | from 1981-04-17
+El asegurador, una vez pagada la indemnización, podrá ejercitar los derechos y las acciones que por razón del siniestro correspondieran al asegurado frente las personas responsables, del mismo, hasta el límite de la indemnización.
+El asegurador no podrá ejercitar en perjuicio del asegurado los derechos en que se haya subrogado. El asegurado será responsable de los perjuicios que, con sus actos u omisiones, pueda causar al asegurador en su derecho a subrogarse.
+El asegurador no tendrá derecho a la subrogación contra ninguna de las personas cuyos actos u omisiones den origen a responsabilidad del asegurado, de acuerdo con la Ley, ni contra el causante del siniestro que sea, respecto del asegurado, pariente en línea directa o colateral dentro del tercer grado civil de consanguinidad, padre adoptante o hijo adoptivo que convivan con el asegurado. Pero esta norma no tendrá efecto si la responsabilidad proviene de dolo o si la responsabilidad está amparada mediante un contrato de seguro. En este último supuesto, la subrogación estará limitada en su alcance de acuerdo con los términos de dicho contrato.
+En caso de concurrencia de asegurador y asegurado frente a tercero responsable, el recobro obtenido se repartirá entre ambos en proporción a su respectivo interés.
+
+## 44 | Artículo cuarenta y cuatro. | from 1995-11-10
+El asegurador no cubre los daños por hechos derivados de conflictos armados, haya precedido o no declaración oficial de guerra, ni los derivados de riesgos extraordinarios sobre las personas y los bienes, salvo pacto en contrario.
+No será de aplicación a los contratos de seguros por grandes riesgos, tal como se delimitan en esta Ley, el mandato contenido en el artículo 2 de la misma.
+
+## 46 | Artículo cuarenta y seis. | from 1981-04-17
+La cobertura del seguro se extenderá a los objetos descritos en la póliza. Si se tratare de seguro sobre mobiliario, la cobertura incluirá los daños producidos por el incendio en las cosas de uso ordinario o común del asegurado, de sus familiares, dependientes y de las personas que con él convivan.
+Salvo pacto expreso en contrario, no quedarán comprendidos en la cobertura del seguro los daños que cause el incendio en los valores mobiliarios públicos o privados, efectos de comercio, billetes de Banco, piedras y metales preciosos, objetos artísticos o cualesquiera otros objetos de valor que se hallaren en el objeto asegurado, aun cuando se pruebe su preexistencia y su destrucción o deterioro por el siniestro.
+
+## 47 | Artículo cuarenta y siete. | from 1981-04-17
+La destrucción o deterioro de los objetos asegurados fuera del lugar descrito en la póliza excluirá la indemnización del asegurador, a menos que su traslado o cambio le hubiere sido previamente comunicado por escrito y éste no hubiese manifestado en el plazo de quince días su disconformidad.
+
+## 48 | Artículo cuarenta y ocho. | from 1990-12-21
+El asegurador estará obligado a indemnizar los daños producidos por el incendio cuando éste se origine por caso fortuito, por malquerencia de extraños, por negligencia propia o de las personas de quienes se responda civilmente.
+El asegurador no estará obligado a indemnizar los daños provocados por el incendio cuando éste se origine por dolo o culpa grave del asegurado.
+
+## 49 | Artículo cuarenta y nueve. | from 1981-04-17
+El asegurador indemnizará todos los daños y pérdidas materiales causados por la acción directa del fuego, así como los producidos por las consecuencias inevitables del incendio y en particular:
+Primero.–Los daños que ocasionen las medidas necesarias adoptadas por la autoridad o el asegurado para impedir, cortar o extinguir el incendio, con exclusión de los gastos que ocasione la aplicación de tales medidas, salvo pacto en contrario.
+Segundo.–Los gastos que ocasione al asegurado el transporte de los efectos asegurados o cualesquiera otras medidas adoptadas con el fin de salvarlos del incendio.
+Tercero.–Los menoscabos que sufran los objetos salvados por las circunstancias descritas en los dos números anteriores.
+Cuarto.–El valor de los objetos desaparecidos, siempre que el asegurado acredite su preexistencia y salvo que el asegurador pruebe que fueron robados o hurtados.
+Quinto.–Cualesquiera otros que se consignen en la póliza.
+
+## 51 | Artículo cincuenta y uno. | from 1981-04-17
+La indemnización del asegurador comprenderá necesariamente, de acuerdo con lo dispuesto en el artículo veintisiete:
+Primero.–El valor del interés asegurado cuando el objeto asegurado, efectivamente sea sustraído y no fuera hallado en el plazo señalado en el contrato.
+Segundo.–El daño que la comisión del delito, en cualquiera de sus formas, causare en el objeto asegurado.
+
+## 52 | Artículo cincuenta y dos. | from 1990-12-21
+El asegurador, salvo pacto en contrario, no vendrá obligado a reparar los efectos del siniestro cuando éste se haya producido por cualquiera de las siguientes causas:
+Primera. -Por negligencia grave del asegurado, del tomador del seguro o de las personas que de ellos dependan o con ellos convivan.
+Segunda.-Cuando el objeto asegurado sea sustraído fuera del lugar descrito en la póliza o con ocasión de su transporte, a no ser que una u otras circunstancias hubieran sido expresamente consentidas por el asegurador.
+Tercera. -Cuando la sustracción se produzca con ocasión de siniestros derivados de riesgos extraordinarios.
+
+## 53 | Artículo cincuenta y tres. | from 1981-04-17
+Producido y debidamente comunicado el siniestro al asegurador, se observarán las reglas siguientes:
+Primera.–Si el objeto asegurado es recuperado antes del transcurso del plazo señalado en la póliza, el asegurado deberá recibirlo, a menos que en ella le hubiera reconocido expresamente la facultad de su abandono al asegurador.
+Segunda.–Si el objeto asegurado es recuperado transcurrido el plazo pactado, y una vez pagada la indemnización, el asegurado podrá retener la indemnización percibida abandonando al asegurador la propiedad del objeto asegurado, o readquirirlo, restituyendo, en este caso, la indemnización percibida por la cosa o cosas restituidas.
+
+## 57 | Artículo cincuenta y siete. | from 1981-04-17
+El seguro de transporte terrestre puede contratarse por viaje o por un tiempo determinado. En cualquier caso, el asegurador indemnizará, de acuerdo con lo convenido en el contrato de seguro, los daños que sean consecuencia de siniestros acaecidos durante el plazo de vigencia del contrato, aunque sus efectos se manifiesten con posterioridad, pero siempre dentro de los seis meses siguientes a la fecha de su expiración.
+El asegurador no responderá por el daño debido a la naturaleza intrínseca o vicios propios de las mercancías transportadas.
+
+## 58 | Artículo cincuenta y ocho. | from 1981-04-17
+Salvo pacto expreso en contrario, se entenderá que la cobertura del seguro comienza desde que se entregan las mercancías al porteador para su transporte en el punto de partida del viaje asegurado, y terminará cuando se entreguen al destinatario en el punto de destino, siempre que la entrega se realice dentro del plazo previsto en la póliza.
+No obstante, cuando se pacte expresamente, el seguro puede extenderse a los riesgos que afecten a las mercancías desde que salen del almacén o domicilio del cargador para su entrega al transportista hasta que entran para su entrega en el domicilio o almacén del destinatario.
+
+## 62 | Artículo sesenta y dos. | from 1981-04-17
+En defecto de estimación, la indemnización cubrirá en caso de pérdida total, el precio que tuvieran las mercancías en el lugar y en el momento en que se cargaran y, además, todos los gastos realizados para entregarlas al transportista y el precio de seguro si recayera sobre el asegurado.
+No obstante lo dispuesto en el párrafo anterior, cuando el seguro cubre los riesgos de mercancías que se destinen a la venta, la indemnización se regulará por el valor que las mercancías tuvieran en el lugar de destino.
+
+## 65 | Artículo sesenta y cinco. | from 1981-04-17
+En defecto de pacto expreso, el asegurador deberá indemnizar:
+Primero.–La pérdida de beneficios que produzca el siniestro durante el período previsto en la póliza.
+Segundo.–Los gastos generales que continúan gravando al asegurado después de la producción del siniestro.
+Tercero.–Los gastos que sean consecuencia directa del siniestro asegurado.
+
+## 67 | Artículo sesenta y siete. | from 1981-04-17
+Si el contrato tuviera exclusivamente por objeto la pérdida de beneficios las partes no podrán predeterminar el importe de la indemnización.
+
+## 68 | Artículo sesenta y ocho. | from 1981-04-17
+Por el seguro de caución el asegurador se obliga, en caso de incumplimiento por el tomador del seguro de sus obligaciones legales o contractuales, a indemnizar al asegurado a título de resarcimiento o penalidad los daños patrimoniales sufridos dentro de los límites establecidos en la Ley o en el contrato. Todo pago hecho por el asegurador deberá serle reembolsado por el tomador del seguro.
+
+## 70 | Artículo setenta. | from 1981-04-17
+Se reputará existente la insolvencia definitiva del deudor en los siguientes supuestos:
+Primero.–Cuando haya sido declarado en quiebra mediante resolución judicial firme.
+Segundo.–Cuando haya sido aprobado judicialmente un convenio en el que se establezca una quita del importe.
+Tercero.–Cuando se haya despachado mandamiento de ejecución o apremio, sin que del embargo resulten bienes libres bastantes para el pago.
+Cuarto.–Cuando el asegurado y el asegurador, de común acuerdo, consideren que el crédito resulta incobrable.
+No obstante cuanto antecede, transcurridos seis meses desde el aviso del asegurado al asegurador del impago del crédito, éste abonará a aquél el cincuenta por ciento de la cobertura pactada, con carácter provisional y a cuenta de ulterior liquidación definitiva.
+
+## 71 | Artículo setenta y uno. | from 1981-04-17
+En caso de siniestro, la cuantía de la indemnización vendrá determinada por un porcentaje establecido en el contrato, de la pérdida final que resulte de añadir al crédito impagado los gastos originados por las gestiones de recobro, los gastos procesales y cualesquiera otros expresamente pactados. Dicho porcentaje no podrá comprender los beneficios del asegurado, ni ser inferior al cincuenta por ciento de la pérdida final.
+
+## 73 | Artículo setenta y tres. | from 1995-11-10
+Por el seguro de responsabilidad civil el asegurador se obliga, dentro de los límites establecidos en la Ley y en el contrato, a cubrir el riesgo del nacimiento a cargo del asegurado de la obligación de indemnizar a un tercero los daños y perjuicios causados por un hecho previsto en el contrato de cuyas consecuencias sea civilmente responsable el asegurado, conforme a derecho.
+Serán admisibles, como límites establecidos en el contrato, aquellas cláusulas limitativas de los derechos de los asegurados ajustadas al artículo 3 de la presente Ley que circunscriban la cobertura de la aseguradora a los supuestos en que la reclamación del perjudicado haya tenido lugar dentro de un período de tiempo, no inferior a un año, desde la terminación de la última de las prórrogas del contrato o, en su defecto, de su período de duración. Asimismo, y con el mismo carácter de cláusulas limitativas conforme a dicho artículo 3 serán admisibles, como límites establecidos en el contrato, aquéllas que circunscriban la cobertura del asegurador a los supuestos en que la reclamación del perjudicado tenga lugar durante el período de vigencia de la póliza siempre que, en este caso, tal cobertura se extienda a los supuestos en los que el nacimiento de la obligación de indemnizar a cargo del asegurado haya podido tener lugar con anterioridad, al menos, de un año desde el comienzo de efectos del contrato, y ello aunque dicho contrato sea prorrogado.
+
+## 74 | Artículo setenta y cuatro. | from 1981-04-17
+Salvo pacto en contrario, el asegurador asumirá la dirección jurídica frente a la reclamación del perjudicado, y serán de su cuenta los gastos de defensa que se ocasionen. El asegurado deberá prestar la colaboración necesaria en orden a la dirección jurídica asumida por el asegurador.
+No obstante lo dispuesto en el párrafo anterior, cuando quien reclame esté también asegurado con el mismo asegurador o exista algún otro posible conflicto de intereses, éste comunicará inmediatamente al asegurado la existencia de esas circunstancias, sin perjuicio de realizar aquellas diligencias que por su carácter urgente sean necesarias para la defensa. El asegurado podrá optar entre el mantenimiento de la dirección jurídica por el asegurador o confiar su propia defensa a otra persona. En este último caso, el asegurador quedará obligado a abonar los gastos de tal dirección jurídica hasta el límite pactado en la póliza.
+
+## 76 | Artículo setenta y seis. | from 1981-04-17
+El perjudicado o sus herederos tendrán acción directa contra el asegurador para exigirle el cumplimiento de la obligación de indemnizar, sin perjuicio del derecho del asegurador a repetir contra el asegurado, en el caso de que sea debido a conducta dolosa de éste, el daño o perjuicio causado a tercero. La acción directa es inmune a las excepciones que puedan corresponder al asegurador contra el asegurado. El asegurador puede, no obstante, oponer la culpa exclusiva del perjudicado y las excepciones personales que tenga contra éste. A los efectos del ejercicio de la acción directa, el asegurado estará obligado a manifestar al tercero perjudicado o a sus herederos la existencia del contrato de seguro y su contenido.
+
+## 77 | Artículo setenta y siete. | from 1981-04-17
+Por el contrato de reaseguro el reasegurador se obliga a reparar, dentro de los límites establecidos en la Ley y en el contrato la deuda que nace en el patrimonio del reasegurado a consecuencia de la obligación por éste asumida como asegurador en un contrato de seguro.
+El pacto de reaseguro interno, efectuado entre el asegurador directo y otros aseguradores, no afectará al asegurado, que podrá, en todo caso, exigir la totalidad de la indemnización a dicho asegurador, sin perjuicio del derecho de repetición que a éste corresponda frente a los reaseguradores, en virtud del pacto interno.
+
+## 78 | Artículo setenta y ocho. | from 1981-04-17
+El asegurado no podrá exigir directamente del reasegurador indemnización ni prestación alguna. En caso de liquidación voluntaria o forzosa de su asegurador gozarán de privilegio especial sobre el saldo acreedor que arroje la cuenta del asegurador con el reasegurador.
+Las alteraciones y modificaciones de la suma asegurada, del valor del interés, y, en general, de las condiciones del seguro directo deberán comunicarse al reasegurador en la forma y en los plazos establecidos en el contrato.
+
+## 79 | Artículo setenta y nueve. | from 1981-04-17
+No será de aplicación al contrato de reaseguro el mandato contenido en el artículo segundo de esta Ley.
+
+## 82 | Artículo ochenta y dos. | from 1981-04-17
+En los seguros de personas el asegurador, aun después de pagada la indemnización, no puede subrogarse en los derechos que en su caso correspondan al asegurado contra un tercero como consecuencia del siniestro. Se exceptúa de lo dispuesto en el párrafo anterior lo relativo a los gastos de asistencia sanitaria.
+
+## 83 | Artículo ochenta y tres. | from 2025-07-26
+Por el seguro de vida el asegurador se obliga, mediante el cobro de la prima estipulada y dentro de los límites establecidos en la Ley y en el contrato, a satisfacer al beneficiario un capital, una renta u otras prestaciones convenidas, en el caso de muerte o bien de supervivencia del asegurado, o de ambos eventos conjuntamente.
+El seguro sobre la vida puede estipularse sobre la vida propia o la de un tercero, tanto para caso de muerte como para caso de supervivencia o ambos conjuntamente, así como sobre una o varias cabezas.
+Son seguros sobre la vida aquellos en que, cumpliendo lo establecido en los párrafos anteriores, la prestación convenida en la póliza ha sido determinada por el asegurador mediante la utilización de criterios y bases de técnica actuarial.
+En los seguros para caso de muerte, si son distintas las personas del tomador del seguro y del asegurado, será preciso el consentimiento de este, dado por escrito, salvo que pueda presumirse de otra forma su interés por la existencia del seguro.
+A los efectos de lo indicado en el artículo 4, en los seguros sobre la vida se entiende que existe riesgo si en el momento de la contratación no se ha producido el evento objeto de la cobertura otorgada en la póliza.
+Si el asegurado es menor de edad, será necesaria, además, la autorización por escrito de sus representantes legales. Si el asegurado es una persona con discapacidad, será necesaria igualmente la autorización por escrito de la persona que ejerza la medida de apoyo representativa.
+No se podrá contratar un seguro para caso de muerte sobre la cabeza de menores de catorce años de edad. Se exceptúan de esta prohibición, los contratos de seguros en los que la cobertura de muerte resulte inferior o igual a la prima satisfecha por la póliza o al valor de rescate.
+
+## 84 | Artículo ochenta y cuatro. | from 1981-04-17
+El tomador del seguro podrá designar beneficiario o modificar la designación anteriormente realizada, sin necesidad de consentimiento del asegurador.
+La designación del beneficiario podrá hacerse en la póliza, en una posterior declaración escrita comunicada al asegurador o en testamento.
+Si en el momento del fallecimiento del asegurado no hubiere beneficiario concretamente designado, ni reglas para su determinación, el capital formará parte del patrimonio del tomador.
+
+## 85 | Artículo ochenta y cinco. | from 1981-04-17
+En caso de designación genérica de los hijos de una persona como beneficiarios, se entenderán como hijos todos sus descendientes con derecho a herencia. Si la designación se hace en favor de los herederos del tomador, del asegurado o de otra persona, se considerarán como tales los que tengan dicha condición en el momento del fallecimiento del asegurado. Si la designación se hace en favor de los herederos sin mayor especificación, se considerarán como tales los del tomador del seguro que tengan dicha condición en el momento del fallecimiento del asegurado. La designación del cónyuge como beneficiario atribuirá tal condición igualmente al que lo sea en el momento del fallecimiento del asegurado. Los beneficiarios que sean herederos conservarán dicha condición aunque renuncien a la herencia.
+
+## 86 | Artículo ochenta y seis. | from 1981-04-17
+Si la designación se hace en favor de varios beneficiarios, la prestación convenida se distribuirá, salvo estipulación en contrario, por partes iguales. Cuando se haga en favor de los herederos, la distribución tendrá lugar en proporción a la cuota hereditaria, salvo pacto en contrario. La parte no adquirida por un beneficiario acrecerá a los demás.
+
+## 87 | Artículo ochenta y siete. | from 1981-04-17
+El tomador del seguro puede revocar la designación del beneficiario en cualquier momento, mientras no haya renunciado expresamente y por escrito a tal facultad. La revocación deberá hacerse en la misma forma establecida para la designación.
+El tomador perderá los derechos de rescate, anticipo, reducción y pignoración de la póliza si renuncia a la facultad de revocación.
+
+## 88 | Artículo ochenta y ocho. | from 1981-04-17
+La prestación del asegurador deberá ser entregada al beneficiario, en cumplimiento del contrato, aun contra las reclamaciones de los herederos legítimos y acreedores de cualquier clase del tomador del seguro. Unos y otros podrán, sin embargo, exigir al beneficiario el reembolso del importe de las primas abonadas por el contratante en fraude de sus derechos.
+Cuando el tomador del seguro sea declarado en concurso o quiebra, los órganos de representación de los acreedores podrán exigir al asegurador la reducción del seguro.
+
+## 89 | Artículo ochenta y nueve. | from 1981-04-17
+En caso de reticencia e inexactitud en las declaraciones del tomador, que influyan en la estimación del riesgo, se estará a lo establecido en las disposiciones generales de esta Ley. Sin embargo, el asegurador no podrá impugnar el contrato una vez transcurrido el plazo de un año, a contar desde la fecha de su conclusión, a no ser que las partes hayan fijado un término más breve en la póliza y, en todo caso, salvo que el tomador del seguro haya actuado con dolo.
+Se exceptúa de esta norma la declaración inexacta relativa a la edad del asegurado, que se regula en el artículo siguiente.
+
+## 90 | Artículo noventa. | from 1981-04-17
+En el supuesto de indicación inexacta de la edad del asegurado, el asegurador sólo podrá impugnar el contrato si la verdadera edad del asegurado en el momento de la entrada en vigor del contrato excede de los límites de admisión establecidos por aquél.
+En otro caso, si como consecuencia de una declaración inexacta de la edad, la prima pagada es inferior a la que correspondería pagar, la prestación del asegurador se reducirá en proporción a la prima percibida. Si, por el contrario, la prima pagada es superior a la que debería haberse abonado, el asegurador está obligado a restituir el exceso de las primas percibidas sin intereses.
+
+## 91 | Artículo noventa y uno. | from 1981-04-17
+En el seguro para caso de muerte el asegurador sólo se libera de su obligación si el fallecimiento del asegurado tiene lugar por alguna de las circunstancias expresamente excluidas en la póliza.
+
+## 92 | Artículo noventa y dos. | from 1981-04-17
+La muerte del asegurado, causada dolosamente por el beneficiario, privará a éste del derecho a la prestación establecida en el contrato, quedando ésta integrada en el patrimonio del tomador.
+
+## 93 | Artículo noventa y tres. | from 1981-04-17
+Salvo pacto en contrario, el riesgo de suicidio del asegurado quedará cubierto a partir del transcurso de un año del momento de la conclusión del contrato. A estos efectos se entiende por suicidio la muerte causada consciente y voluntariamente por el propio asegurado.
+
+## 95 | Artículo noventa y cinco. | from 1981-04-17
+Una vez transcurrido el plazo previsto en la póliza, que no podrá ser superior a dos años desde la vigencia del contrato, no se aplicará el párrafo dos del artículo quince sobre falta de pago de la prima. A partir de dicho plazo, la falta de pago de la prima producirá la reducción del seguro conforme a la tabla de valores inserta en la póliza.
+La reducción del seguro se producirá igualmente cuando lo solicite el tomador, una vez transcurrido aquel plazo.
+El tomador tiene derecho a la rehabilitación de la póliza, en cualquier momento, antes del fallecimiento del asegurado, debiendo cumplir para ello las condiciones establecidas en la póliza.
+
+## 96 | Artículo noventa y seis. | from 1981-04-17
+El tomador que haya pagado las dos primeras anualidades de la prima a la que corresponda el plazo inferior previsto en la póliza podrá ejercitar el derecho de rescate mediante la oportuna solicitud, conforme a las tablas de valores fijadas en la póliza.
+
+## 98 | Artículo noventa y ocho. | from 1981-04-17
+En los seguros de supervivencia y en los seguros temporales para caso de muerte no será de aplicación lo dispuesto en los artículos noventa y cuatro, noventa y cinco, noventa y seis y noventa y siete. Los aseguradores podrán, no obstante, conceder al tomador los derechos de rescate, reducción y anticipos en los términos que se determinen en el contrato.
+
+## 99 | Artículo noventa y nueve. | from 1981-04-17
+El tomador podrá, en cualquier momento, ceder o pignorar la póliza, siempre que no haya sido designado beneficiario con carácter irrevocable. La cesión o pignoración de la póliza implica la revocación del beneficiario.
+Si la póliza se emite a la orden, la cesión o pignoración se realizarán mediante endoso.
+El tomador deberá comunicar por escrito fehacientemente al asegurador la cesión o pignoración realizada.
+
+## 100 | Artículo ciento. | from 1981-04-17
+Sin perjuicio de la delimitación del riesgo que las partes efectúen en el contrato, se entiende por accidente la lesión corporal que deriva de una causa violenta súbita, externa y ajena a la intencionalidad del asegurado, que produzca invalidez temporal o permanente o muerte.
+Las disposiciones contenidas en los artículos ochenta y tres a ochenta y seis del seguro de vida y en el párrafo 1 del artículo ochenta y siete son aplicables a los seguros de accidentes.
+
+## 101 | Artículo ciento uno. | from 1981-04-17
+El tomador debe comunicar al asegurador la celebración de cualquier otro seguro de accidentes que se refiera a la misma persona. El incumplimiento de este deber sólo puede dar lugar a una reclamación por los daños y perjuicios que originen, sin que el asegurador pueda deducir de la suma asegurada cantidad alguna por este concepto.
+
+## 102 | Artículo ciento dos. | from 1981-04-17
+Si el asegurado provoca intencionadamente el accidente, el asegurador se libera del cumplimiento de su obligación.
+En el supuesto de que el beneficiario cause dolosamente el siniestro quedará nula la designación hecha a su favor. La indemnización corresponderá al tomador o, en su caso, a la de los herederos de éste.
+
+## 103 | Artículo ciento tres. | from 1981-04-17
+Los gastos de asistencia sanitaria serán por cuenta del asegurador, siempre que se haya establecido su cobertura expresamente en la póliza y que tal asistencia se haya efectuado en las condiciones previstas en el contrato. En todo caso, estas condiciones no podrán excluir las necesarias asistencias de carácter urgente.
+
+## 106 | Artículo ciento seis. | from 1981-04-17
+Los seguros de enfermedad y de asistencia sanitaria quedarán sometidos a las normas contenidas en la sección anterior en cuanto sean compatibles con este tipo de seguros.
+
+## 106-bis | Artículo ciento seis bis. | from 2016-01-01
+1. Por el seguro de decesos el asegurador se obliga, dentro de los límites establecidos en este título y en el contrato, a prestar los servicios funerarios pactados en la póliza para el caso en que se produzca el fallecimiento del asegurado.
+El exceso de la suma asegurada sobre el coste del servicio prestado por el asegurador corresponderá al tomador o, en su defecto, a los herederos.
+2. En el supuesto de que el asegurador no hubiera podido proporcionar la prestación por causas ajenas a su voluntad, fuerza mayor o por haberse realizado el servicio a través de otros medios distintos a los ofrecidos por la aseguradora, el asegurador quedará obligado a satisfacer la suma asegurada a los herederos del asegurado fallecido, no siendo responsable de la calidad de los servicios prestados.
+3. En caso de concurrencia de seguros de decesos en una misma aseguradora, el asegurador estará obligado a devolver, a petición del tomador, las primas pagadas de la póliza que haya decidido anular desde que se produjo la concurrencia.
+4. En caso de fallecimiento, si se hubiera producido la concurrencia de seguros de decesos en más de una aseguradora, el asegurador que no hubiera podido cumplir con su obligación de prestar el servicio funerario en los términos y condiciones previstos en el contrato, vendrá obligado al pago de la suma asegurada a los herederos del asegurado fallecido.
+5. La oposición a la prórroga del contrato sólo podrá ser ejercida por el tomador.
+
+## 106-ter | Artículo ciento seis ter. | from 2016-01-01
+1. Por el seguro de dependencia el asegurador se obliga, dentro de los límites establecidos en este título y en el contrato, para el caso de que se produzca la situación de dependencia, al cumplimiento de la prestación convenida con la finalidad de atender, total o parcialmente, directa o indirectamente, las consecuencias perjudiciales para el asegurado que se deriven de dicha situación.
+2. A los efectos de este artículo, se entiende por situación de dependencia la prevista en la normativa reguladora de la promoción de la autonomía personal y atención a las personas en situación de dependencia.
+3. La prestación de asegurador podrá consistir en:
+a) Abonar al asegurado el capital o la renta convenida.
+b) Reembolsar al asegurado los gastos derivados de la asistencia.
+c) Garantizar al asegurado la prestación de los servicios de asistencia, debiendo el asegurador poner a disposición del asegurado dichos servicios y asumir directamente su coste.
+4. La oposición a la prórroga del contrato sólo podrá ser ejercida por el tomador.
+
+## 106-quater | Artículo ciento seis quáter. | from 2016-01-01
+En los seguros de asistencia sanitaria, dependencia y de decesos, las entidades aseguradoras garantizarán a los asegurados la libertad de elección del prestador del servicio, dentro de los límites y condiciones establecidos en el contrato. En estos casos la entidad aseguradora deberá poner a disposición del asegurado, de forma fácilmente accesible, una relación de prestadores de servicios que garantice una efectiva libertad de elección, salvo en aquellos contratos en los que expresamente se prevea un único prestador.
+En los seguros de decesos será de aplicación lo dispuesto en el artículo 106 bis.2 cuando los herederos contratasen los servicios por medios distintos a los ofrecidos por la aseguradora conforme al párrafo anterior.
+
+## da-1 | Disposición adicional primera. Soporte duradero. | from 2003-11-06
+Siempre que esta ley exija que el contrato de seguro o cualquier otra información relacionada con el mismo conste por escrito, este requisito se entenderá cumplido si el contrato o la información se contienen en papel u otro soporte duradero que permita guardar, recuperar fácilmente y reproducir sin cambios el contrato o la información.
+
+## da-4 | Disposición adicional cuarta. No discriminación por razón de discapacidad. | from 2026-10-23
+No se podrá discriminar a las personas con discapacidad en la contratación de seguros. A tal efecto, se prohíbe la denegación del acceso a la contratación, el establecimiento de procedimientos diferenciados respecto de los habitualmente empleados por el asegurador, así como la imposición de condiciones más gravosas o de coberturas o prestaciones menos favorables por razón de discapacidad, salvo que concurran causas objetivas, justificadas, proporcionadas y documentadas de forma previa.
+Asimismo, el sector asegurador deberá garantizar la plena accesibilidad de sus servicios y asegurar un trato respetuoso y adecuado a las personas con discapacidad.
+
+## da-5 | Disposición adicional quinta. No discriminación por razón de VIH/SIDA u otras condiciones de salud. | from 2023-06-30
+1. No se podrá discriminar a las personas que tengan VIH/SIDA, ni por otras condiciones de salud. En particular, se prohíbe la denegación de acceso a la contratación, el establecimiento de procedimientos de contratación diferentes de los habitualmente utilizados por el asegurador o la imposición de condiciones más onerosas, por razón de tener VIH/SIDA, o por otras condiciones de salud, salvo que se encuentren fundadas en causas justificadas, proporcionadas y razonables, que se hallen documentadas previa y objetivamente.
+2. En ningún caso podrá denegarse el acceso a la contratación, establecer procedimientos de contratación diferentes de los habitualmente utilizados por el asegurador, imponer condiciones más onerosas o discriminar de cualquier otro modo a una persona por haber sufrido una patología oncológica, una vez transcurridos cinco años desde la finalización del tratamiento radical sin recaída posterior.
+3. El Gobierno, mediante real decreto, podrá modificar los plazos establecidos en el apartado anterior y en el último párrafo del artículo 10 conjuntamente o para patologías oncológicas específicas, en función de la evolución de la evidencia científica.

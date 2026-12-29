@@ -1,0 +1,63 @@
+# BOE-A-2003-20976 | Ley 37/2003, de 17 de noviembre, del Ruido.
+# as in force on 2026-12-29; last update of the source: 20251218
+
+## 2 | Artículo 2. Ámbito de aplicación. | from 2003-12-08
+1. Están sujetos a las prescripciones de esta ley todos los emisores acústicos, ya sean de titularidad pública o privada, así como las edificaciones en su calidad de receptores acústicos.
+2. No obstante lo dispuesto en el apartado anterior, quedan excluidos del ámbito de aplicación de esta ley los siguientes emisores acústicos:
+a) Las actividades domésticas o los comportamientos de los vecinos, cuando la contaminación acústica producida por aquéllos se mantenga dentro de límites tolerables de conformidad con las ordenanzas municipales y los usos locales.
+b) Las actividades militares, que se regirán por su legislación específica.
+c) La actividad laboral, respecto de la contaminación acústica producida por ésta en el correspondiente lugar de trabajo, que se regirá por lo dispuesto en la legislación laboral.
+
+## 20 | Artículo 20. Edificaciones. | from 2003-12-08
+1. No podrán concederse nuevas licencias de construcción de edificaciones destinadas a viviendas, usos hospitalarios, educativos o culturales si los índices de inmisión medidos o calculados incumplen los objetivos de calidad acústica que sean de aplicación a las correspondientes áreas acústicas, excepto en las zonas de protección acústica especial y en las zonas de situación acústica especial, en las que únicamente se exigirá el cumplimiento de los objetivos de calidad acústica en el espacio interior que les sean aplicables.
+2. Los ayuntamientos, por razones excepcionales de interés público debidamente motivadas, podrán conceder licencias de construcción de las edificaciones aludidas en el apartado anterior aun cuando se incumplan los objetivos de calidad acústica en él mencionados, siempre que se satisfagan los objetivos establecidos para el espacio interior.
+
+## 28 | Artículo 28. Infracciones. | from 2003-12-08
+1. Sin perjuicio de las infracciones que puedan establecer las comunidades autónomas y los ayuntamientos, las infracciones administrativas relacionadas con la contaminación acústica se clasifican en muy graves, graves y leves.
+2. Son infracciones muy graves las siguientes:
+a) La producción de contaminación acústica por encima de los valores límite establecidos en zonas de protección acústica especial y en zonas de situación acústica especial.
+b) La superación de los valores límite que sean aplicables, cuando se haya producido un daño o deterioro grave para el medio ambiente o se haya puesto en peligro grave la seguridad o la salud de las personas.
+c) El incumplimiento de las condiciones establecidas, en materia de contaminación acústica, en la autorización ambiental integrada, en la autorización o aprobación del proyecto sometido a evaluación de impacto ambiental, en la licencia de actividades clasificadas o en otras figuras de intervención administrativa, cuando se haya producido un daño o deterioro grave para el medio ambiente o se haya puesto en peligro grave la seguridad o la salud de las personas.
+d) El incumplimiento de las normas que establezcan requisitos relativos a la protección de las edificaciones contra el ruido, cuando se haya puesto en peligro grave la seguridad o la salud de las personas.
+e) El incumplimiento de las obligaciones derivadas de la adopción de medidas provisionales conforme al artículo 31.
+3. Son infracciones graves las siguientes:
+a) La superación de los valores límite que sean aplicables, cuando no se haya producido un daño o deterioro grave para el medio ambiente ni se haya puesto en peligro grave la seguridad o la salud de las personas.
+b) El incumplimiento de las condiciones establecidas en materia de contaminación acústica, en la autorización ambiental integrada, en la autorización o aprobación del proyecto sometido a evaluación de impacto ambiental, en la licencia de actividades clasificadas o en otras figuras de intervención administrativa, cuando no se haya producido un daño o deterioro grave para el medio ambiente ni se haya puesto en peligro grave la seguridad o la salud de las personas.
+c) La ocultación o alteración maliciosas de datos relativos a la contaminación acústica aportados a los expedientes administrativos encaminados a la obtención de autorizaciones o licencias relacionadas con el ejercicio de las actividades reguladas en esta ley.
+d) El impedimento, el retraso o la obstrucción a la actividad inspectora o de control de las Administraciones públicas.
+e) La no adopción de las medidas correctoras requeridas por la Administración competente en caso de incumplimiento de los objetivos de calidad acústica.
+4. Son infracciones leves las siguientes:
+a) La no comunicación a la Administración competente de los datos requeridos por ésta dentro de los plazos establecidos al efecto.
+b) La instalación o comercialización de emisores acústicos sin acompañar la información sobre sus índices de emisión, cuando tal información sea exigible conforme a la normativa aplicable.
+c) El incumplimiento de las prescripciones establecidas en esta ley, cuando no esté tipificado como infracción muy grave o grave.
+5. Las ordenanzas locales podrán tipificar infracciones en relación con:
+a) El ruido procedente de usuarios de la vía pública en determinadas circunstancias.
+b) El ruido producido por las actividades domésticas o los vecinos, cuando exceda de los límites tolerables de conformidad con los usos locales.
+
+## 29 | Artículo 29. Sanciones. | from 2003-12-08
+1. Las infracciones a las que se refieren los apartados 2 a 4 del artículo anterior podrán dar lugar a la imposición de todas o algunas de las siguientes sanciones:
+a) En el caso de infracciones muy graves:
+1.º Multas desde 12.001 euros hasta 300.000 euros.
+2.º Revocación de la autorización ambiental integrada, la autorización o aprobación del proyecto sometido a evaluación de impacto ambiental, la licencia de actividades clasificadas u otras figuras de intervención administrativa en las que se hayan establecido condiciones relativas a la contaminación acústica, o la suspensión de la vigencia de su vigencia por un período de tiempo comprendido entre un año y un día y cinco años.
+3.º Clausura definitiva, total o parcial, de las instalaciones.
+4.º Clausura temporal, total o parcial, de las instalaciones por un período no inferior a dos años ni superior a cinco.
+5.º Publicación, a través de los medios que se consideren oportunos, de las sanciones impuestas, una vez que éstas hayan adquirido firmeza en vía administrativa o, en su caso, jurisdiccional, así como los nombres, apellidos o denominación o razón social de las personas físicas o jurídicas responsables y la índole y naturaleza de las infracciones.
+6.º El precintado temporal o definitivo de equipos y máquinas.
+7.º La prohibición temporal o definitiva del desarrollo de actividades.
+b) En el caso de infracciones graves:
+1.º Multas desde 601 euros hasta 12.000 euros.
+2.º Suspensión de la vigencia de la autorización ambiental integrada, la autorización o aprobación del proyecto sometido a evaluación de impacto ambiental, la licencia de actividades clasificadas u otras figuras de intervención administrativa en las que se hayan establecido condiciones relativas a la contaminación acústica, por un período de tiempo comprendido entre un mes y un día y un año.
+3.º Clausura temporal, total o parcial, de las instalaciones por un período máximo de dos años.
+c) En el caso de infracciones leves, multas de hasta 600 euros.
+2. Las ordenanzas locales podrán establecer como sanciones por la comisión de infracciones previstas por aquéllas las siguientes:
+a) Multas.
+b) Suspensión de la vigencia de las autorizaciones o licencias municipales en las que se hayan establecido condiciones relativas a la contaminación acústica, por un período de tiempo inferior a un mes.
+3. Las sanciones se impondrán atendiendo a:
+a) Las circunstancias del responsable.
+b) La importancia del daño o deterioro causado.
+c) El grado del daño o molestia causado a las personas, a los bienes o al medio ambiente.
+d) La intencionalidad o negligencia.
+e) La reincidencia y la participación.
+
+## da-5 | Disposición adicional quinta. Saneamiento por vicios o defectos ocultos. | from 2003-12-08
+A efectos de lo dispuesto por los artículos 1484 y siguientes del Código Civil, se considerará concurrente un supuesto de vicios o defectos ocultos en los inmuebles vendidos determinante de la obligación de saneamiento del vendedor en el caso de que no se cumplan en aquéllos los objetivos de calidad en el espacio interior fijados conforme al artículo 8.3 de esta ley.

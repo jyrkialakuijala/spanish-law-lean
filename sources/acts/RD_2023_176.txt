@@ -1,0 +1,45 @@
+# BOE-A-2023-6735 | Real Decreto 176/2023, de 14 de marzo, por el que se desarrollan entornos más seguros de juego.
+# as in force on 2026-12-29; last update of the source: 20260625
+
+## 3 | Artículo 3. Definiciones. | from 2023-09-15
+A los efectos del presente real decreto, se entenderá por:
+a) Actividad de juego: Las incluidas en el ámbito de aplicación de la Ley 13/2011, de 27 de mayo, de acuerdo con el artículo 2 de la misma.
+b) Autoexclusión: Facultad de una persona de solicitar que temporalmente se le restrinja el acceso a su cuenta de juego sin que se proceda a su cancelación o cierre.
+c) Autoprohibición: Facultad de una persona de solicitar que le sea prohibida la participación en las actividades de juego, mediante su inscripción en el Registro General de Interdicciones de Acceso al Juego.
+d) Autoridad encargada de la regulación del juego de ámbito estatal: La Dirección General de Ordenación del Juego, en virtud de lo dispuesto en la disposición adicional décima de la Ley 3/2013, de 4 de junio, de creación de la Comisión Nacional de los Mercados y la Competencia, u órgano que, en su caso, asuma legalmente sus competencias.
+e) Clientela privilegiada: Aquellas personas que, atendiendo a su relevante nivel de gasto, son objeto por el operador de una atención especializada que les permite acceder a los productos o servicios ofrecidos por este en condiciones mejoradas o más ventajosas que al resto de la clientela o a actividades promocionales singularizadas.
+f) Juego seguro o juego responsable: Conjunto de elementos configuradores de la oferta y del consumo de juegos de azar que conducen a reducir el riesgo de comportamientos de juego de riesgo, problemático, compulsivo o patológico o a minimizar los efectos negativos que estos puedan causar.
+g) Operador u operador de juego: Persona física o jurídica que se encuentre habilitada, legalmente o mediante licencia o autorización, para el ejercicio de actividades de juego de ámbito estatal incluidas en el ámbito de aplicación de la Ley 13/2011, de 27 de mayo.
+h) Participantes con un comportamiento de juego intensivo: Aquellos jugadores o jugadoras que hayan incurrido en pérdidas netas semanales iguales o superiores a 600 euros, durante tres semanas seguidas. En aquellos casos en que sean participantes jóvenes, las pérdidas netas semanales deberán ser iguales o superiores a 200 euros semanales, durante tres semanas seguidas.
+La pérdida neta semanal de la persona jugadora se calculará por el importe del saldo inicial en la cuenta de juego más los depósitos realizados deducidas las retiradas y el saldo final. Solo se tendrán en cuenta las transacciones y los saldos en dinero real. A estos efectos la semana es la comprendida entre las 00:00 horas del lunes y las 24:00 horas del domingo.
+Estos participantes perderán la condición de jugadores con un comportamiento de juego intensivo cuando hayan transcurrido seis semanas sin que, en ninguna de ellas, se hayan vuelto a sobrepasar los niveles de pérdidas semanales señalados.
+i) Participantes vulnerables o grupos en riesgo: Aquellos participantes con un comportamiento de juego intensivo, a los que le serán de aplicación las medidas previstas en los artículos 19 a 21; participantes jóvenes, a los que le serán de aplicación las medidas previstas en los artículos 22 y 23; participantes incursos en comportamientos de juego de riesgo, a los que le serán de aplicación las medidas previstas en los artículos 24 a 30; y, por último, participantes que hayan ejercido las facultades de autoprohibición o autoexclusión, a los que le serán de aplicación las medidas previstas en los artículos 31 a 35.
+j) Participantes jóvenes: Personas jugadoras con una edad igual o inferior a los veinticinco años.
+k) Sesión de juego bajo la licencia general de «Otros juegos»: Conjunto de partidas, manos o tiradas jugadas por un participante en cualquiera de los juegos ofertados por un operador bajo la licencia general de «Otros juegos», durante un periodo de tiempo delimitado.
+l) Sesión de juego de lotería instantánea o presorteada: Conjunto de billetes, boletos o cualquier otra forma de participación adquirida por un jugador en esta modalidad de juego durante un periodo de tiempo delimitado.
+
+## 11 | Artículo 11. Medidas dirigidas a la clientela privilegiada. | from 2023-09-15
+1. La persona responsable del juego seguro deberá garantizar que el diseño y puesta en práctica de medidas dirigidas a su clientela privilegiada resultan compatibles con la política de juego seguro del operador.
+2. En todo caso, previo a la inclusión de una persona usuaria en el servicio de atención especializada que se otorga a su clientela privilegiada, el operador deberá realizar una evaluación individualizada dirigida a determinar la presencia de indicios de comportamientos de riesgo, en cuyo caso no podrá recibir tal atención.
+3. Queda prohibido que los participantes jóvenes reciban los servicios de atención especializada dirigida a la clientela privilegiada de un operador.
+
+## 14 | Artículo 14. Límites a los importes destinados a la realización de apuestas en directo. | from 2024-03-15
+1. La cantidad de dinero que una misma persona puede dedicar a su participación en apuestas en directo no podrá exceder del importe del saldo que esa persona tenga en su cuenta de juego en el momento en que se inicie el evento en el que se realizarán las apuestas.
+Si durante el transcurso del evento en que se estén realizando apuestas, esa persona ingresa en su cuenta de juego alguna cantidad adicional, proveniente exclusivamente de los premios ganados como consecuencia de las apuestas realizadas en directo sobre ese evento, este importe ingresado podrá dedicarse también a la realización de nuevas apuestas en directo en ese mismo evento.
+2. En el caso de que una persona realice apuestas en directo combinadas sobre dos o más eventos que se celebren simultáneamente, el límite de las cantidades que esta persona puede dedicar a las apuestas será el importe del saldo que ésta tenga en su cuenta de juego en el momento en que se inicia el primero de los eventos sobre los que se apuesta.
+Si durante el transcurso de los eventos en que se estén realizando apuestas combinadas, la persona ingresa en su cuenta de juego alguna cantidad adicional, proveniente exclusivamente de los premios ganados como consecuencia de las apuestas combinadas realizadas en directo sobre esos eventos, este importe podrá dedicarse también a la realización de nuevas apuestas en directo en esos mismos eventos.
+3. En los casos en los que, una vez iniciado el evento sobre el que realizar apuestas, el participante se registre como usuario en un operador, se entenderá que el importe del saldo de libre disposición de la cuenta de juego es cero.
+
+## 21 | Artículo 21. Limitación a los medios de pago de participantes con comportamientos de juego intensivo. | from 2024-03-15
+Las personas participantes con comportamientos de juego intensivo no podrán depositar fondos utilizando tarjetas de crédito. Esta medida se activará dentro de las primeras 72 horas correspondientes a la semana siguiente a aquella en la que estos participantes hayan adquirido la condición de participantes con comportamientos de juego intensivo.
+
+## 23 | Artículo 23. Actividades promocionales dirigidas a participantes jóvenes. | from 2024-03-15
+Los participantes jóvenes no podrán recibir ningún tipo de actividad promocional cuyo objeto sea ajeno a la actividad de juego desarrollada en la plataforma del operador.
+
+## 27 | Artículo 27. Prohibición de obtención de promociones. | from 2023-09-15
+Las personas que hayan sido catalogadas como participantes con comportamientos de juego de riesgo no podrán recibir ninguna clase de actividad promocional.
+
+## 30 | Artículo 30. Limitaciones a los medios de pago de los participantes incursos en comportamientos de riesgo. | from 2024-03-15
+1. Las personas incursas en comportamientos de juego de riesgo solo podrán utilizar medios de pago nominativos y de su titularidad.
+En caso de que no pueda acreditarse la titularidad de los medios de pago empleados en el plazo previsto en el artículo 25, el operador deberá dirigirse a la persona jugadora para que sea ésta la que acredite tal titularidad en un plazo máximo de setenta y dos horas desde la finalización del previsto en el anterior precepto. La falta de acreditación supondrá la prohibición de uso de dicho medio de pago, hasta que esta acreditación se produzca.
+2. Las personas participantes incursas en comportamientos de juego de riesgo no podrán depositar fondos utilizando tarjetas de crédito.

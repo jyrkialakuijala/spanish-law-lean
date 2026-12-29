@@ -1,0 +1,202 @@
+# BOE-A-2015-7391 | Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
+# as in force on 2026-12-29; last update of the source: 20260305
+
+## 1 | Artículo 1. Objeto y ámbito de aplicación. | from 2015-07-23
+1. La presente Ley tiene por objeto la regulación de los expedientes de jurisdicción voluntaria que se tramitan ante los órganos jurisdiccionales.
+2. Se consideran expedientes de jurisdicción voluntaria a los efectos de esta Ley todos aquellos que requieran la intervención de un órgano jurisdiccional para la tutela de derechos e intereses en materia de Derecho civil y mercantil, sin que exista controversia que deba sustanciarse en un proceso contencioso.
+
+## 2 | Artículo 2. Competencia en materia de jurisdicción voluntaria. | from 2021-09-03
+1. Los Juzgados de Primera Instancia o de lo Mercantil, según el caso, tendrán competencia objetiva para conocer y resolver los expedientes de jurisdicción voluntaria.
+2. En los expedientes de jurisdicción voluntaria la competencia territorial vendrá fijada por el precepto correspondiente en cada caso, sin que quepa modificarla por sumisión expresa o tácita.
+3. El impulso y la dirección de los expedientes corresponderá a los Secretarios judiciales, atribuyéndose al Juez o al Secretario judicial, según el caso, la decisión de fondo que recaiga sobre aquellos y las demás resoluciones que expresamente se indiquen por esta Ley.
+Cuando no venga atribuida la competencia expresamente a ninguno de ellos, el Juez decidirá los expedientes que afecten al interés público, al estado civil de las personas, los que precisen la tutela de normas sustantivas o puedan deparar actos de disposición, reconocimiento, creación o extinción de derechos subjetivos, así como cuando afecten a los derechos de menores o personas con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica. El resto de expedientes serán resueltos por el Secretario judicial.
+
+## 3 | Artículo 3. Legitimación y postulación. | from 2015-07-23
+1. Podrán promover expedientes de jurisdicción voluntaria e intervenir en ellos quienes sean titulares de derechos o intereses legítimos o cuya legitimación les venga conferida legalmente sobre la materia que constituya su objeto, sin perjuicio de los casos en que el expediente pueda iniciarse de oficio o a instancia del Ministerio Fiscal.
+2. Tanto los solicitantes como los interesados deberán actuar defendidos por Letrado y representados por Procurador en aquellos expedientes en que así lo prevea la presente Ley. No obstante, aun cuando no sea requerido por la ley, las partes que lo deseen podrán actuar asistidas o representadas por Abogado y Procurador, respectivamente.
+En todo caso, será necesaria la actuación de Abogado y Procurador para la presentación de los recursos de revisión y apelación que en su caso se interpongan contra la resolución definitiva que se dicte en el expediente, así como a partir del momento en que se formulase oposición.
+
+## 4 | Artículo 4. Intervención del Ministerio Fiscal. | from 2021-09-03
+El Ministerio Fiscal intervendrá en los expedientes de jurisdicción voluntaria cuando afecten al estado civil o condición de la persona o esté comprometido el interés de un menor o una persona con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica, y en aquellos otros casos en que la ley expresamente así lo declare.
+
+## 6 | Artículo 6. Tramitación simultánea o posterior de expedientes o procesos. | from 2015-07-23
+1. Cuando se tramiten simultáneamente dos o más expedientes con idéntico objeto, proseguirá la tramitación del que primero se hubiera iniciado y se acordará el archivo de los expedientes posteriormente incoados.
+El régimen jurídico contemplado en el presente apartado para los expedientes de jurisdicción voluntaria será aplicable también a los expedientes tramitados por Notarios y Registradores en aquellas materias en las que la competencia les venga atribuida concurrentemente con la del Secretario judicial.
+2. No se podrá iniciar o continuar con la tramitación de un expediente de jurisdicción voluntaria que verse sobre un objeto que esté siendo sustanciado en un proceso jurisdiccional. Una vez acreditada la presentación de la correspondiente demanda, se procederá al archivo del expediente, remitiéndose las actuaciones realizadas al tribunal que esté conociendo del proceso jurisdiccional para que lo incorpore a los autos.
+3. Se acordará la suspensión del expediente cuando se acredite la existencia de un proceso jurisdiccional contencioso cuya resolución pudiese afectarle, debiendo tramitarse el incidente de acuerdo con lo dispuesto en el artículo 43 de la Ley de Enjuiciamiento Civil.
+
+## 7 | Artículo 7. Gastos. | from 2015-07-23
+Los gastos ocasionados en los expedientes de jurisdicción voluntaria serán a cargo del solicitante, salvo que la ley disponga otra cosa.
+Los gastos ocasionados por testigos y peritos serán a cargo de quien los proponga.
+
+## 8 | Artículo 8. Carácter supletorio de la Ley de Enjuiciamiento Civil. | from 2015-07-23
+Las disposiciones de la Ley de Enjuiciamiento Civil serán de aplicación supletoria a los expedientes de jurisdicción voluntaria en todo lo no regulado por la presente Ley.
+
+## 12 | Artículo 12. Efectos en España de los expedientes y actos de jurisdicción voluntaria acordados por autoridades extranjeras. | from 2015-07-23
+1. Los actos de jurisdicción voluntaria acordados por las autoridades extranjeras que sean firmes surtirán efectos en España y accederán a los registros públicos españoles previa superación de su reconocimiento conforme a lo dispuesto en la legislación vigente.
+2. El órgano judicial español o el Encargado del registro público competente lo será también para otorgar, de modo incidental, el reconocimiento en España de los actos de jurisdicción voluntaria acordados por las autoridades extranjeras. No será necesario recurrir a ningún procedimiento específico previo.
+3. El reconocimiento en España de los actos de jurisdicción voluntaria acordados por las autoridades extranjeras sólo se denegará en estos casos:
+a) Si el acto hubiera sido acordado por autoridad extranjera manifiestamente incompetente. Se considerará que la autoridad extranjera es competente si el supuesto presenta vínculos fundados con el Estado extranjero cuyas autoridades han otorgado dicho acto. Se considerará, en todo caso, que las autoridades extranjeras son manifiestamente incompetentes cuando el supuesto afecte a una materia cuya competencia exclusiva corresponda a los órganos judiciales o autoridades españolas.
+b) Si el acto hubiera sido acordado con manifiesta infracción de los derechos de defensa de cualquiera de los implicados.
+c) Si el reconocimiento del acto produjera efectos manifiestamente contrarios al orden público español.
+d) Si el reconocimiento del acto implicara la violación de un derecho fundamental o libertad pública de nuestro ordenamiento jurídico.
+
+## 17 | Artículo 17. Admisión de la solicitud y citación de los interesados. | from 2015-07-23
+1. El Secretario judicial resolverá sobre la solicitud y, si entendiera que ésta no resulta admisible, dictará decreto archivando el expediente o dará cuenta al Juez, cuando éste sea el competente para que acuerde lo que proceda.
+2. Admitida la solicitud, el Secretario judicial citará a una comparecencia a quienes hayan de intervenir en el expediente siempre que concurra alguna de las circunstancias siguientes:
+a) Que, conforme a la ley, debieran ser oídos en el expediente interesados distintos del solicitante.
+b) Que hubieran de practicarse pruebas ante el Juez o el Secretario judicial.
+c) Que el Juez o el Secretario judicial consideren necesaria la celebración de la comparecencia para la mejor resolución del expediente.
+Si sólo hubiera que oír al Ministerio Fiscal y no fuera necesaria la realización de prueba, éste emitirá su informe por escrito en el plazo de diez días.
+3. Los interesados serán citados a la comparecencia con al menos quince días de antelación a su celebración, avisándoles de que deberán acudir a aquélla con los medios de prueba de que intenten valerse. La citación se practicará en la forma prevenida en la Ley de Enjuiciamiento Civil, con entrega de la copia de la resolución, de la solicitud y de los documentos que la acompañen.
+Si alguno de los interesados fuera a formular oposición, deberá hacerlo en los 5 días siguientes a su citación, y no se hará contencioso el expediente, ni impedirá que continúe su tramitación hasta que sea resuelto, salvo que la ley expresamente lo prevea. Del escrito de oposición se dará traslado a la parte solicitante inmediatamente.
+
+## 18 | Artículo 18. Celebración de la comparecencia. | from 2021-06-25
+1. La comparecencia se celebrará ante el Juez o el propio Secretario judicial, según quien tenga competencia para conocer del expediente, dentro de los treinta días siguientes a la admisión de la solicitud.
+2. La comparecencia se sustanciará por los trámites previstos en la Ley de Enjuiciamiento Civil para la vista del juicio verbal con las siguientes especialidades:
+1.ª Si el solicitante no asistiere a la comparecencia, el Juez o el Secretario judicial, dependiendo de a quién corresponda la resolución del expediente, acordará el archivo del expediente, teniéndole por desistido del mismo. Si no asistiese alguno de los demás citados, se celebrará el acto y continuará el expediente, sin más citaciones ni notificaciones que las que la ley disponga.
+2.ª El Juez o el Secretario judicial, según quien presida la comparecencia, oirá al solicitante, a los demás citados y a las personas que la ley disponga, y podrá acordar, de oficio o a instancia del solicitante o del Ministerio Fiscal en su caso, la audiencia de aquéllos cuyos derechos o intereses pudieran verse afectados por la resolución del expediente. Se garantizará, a través de los medios y apoyos necesarios, la intervención de las personas con discapacidad en términos que les sean accesibles y comprensibles.
+3.ª Si se plantearan cuestiones procesales, incluidas las relativas a la competencia, que puedan impedir la válida prosecución del expediente, el Juez o el Secretario judicial, oídos los comparecientes, las resolverá oralmente en el propio acto.
+4.ª Cuando el expediente afecte a los intereses de una persona menor de edad o persona con discapacidad, se practicarán también en el mismo acto o, si no fuere posible, en los diez días siguientes, las diligencias relativas a dichos intereses que se acuerden de oficio o a instancia del Ministerio Fiscal.
+La autoridad judicial o el Letrado de la Administración de Justicia podrán acordar que la audiencia de la persona menor de edad o persona con discapacidad se practique en acto separado, sin interferencias de otras personas, debiendo asistir el Ministerio Fiscal. En todo caso, se garantizará que puedan ser oídas en condiciones idóneas, en términos que les sean accesibles, comprensibles y adaptados a su edad, madurez y circunstancias, recabando el auxilio de especialistas cuando ello fuera necesario.
+Del resultado de la exploración se levantará en todo caso, acta por el Letrado de la Administración de Justicia, expresando los datos objetivos del desarrollo de la audiencia, en la que reflejará las manifestaciones del niño, niña o adolescente imprescindibles por significativas, y por ello estrictamente relevantes, para la decisión del expediente, cuidando de preservar su intimidad. Si ello tuviera lugar después de la comparecencia, se dará traslado del acta correspondiente a las personas interesadas para que puedan efectuar alegaciones en el plazo de cinco días.
+Tanto el Ministerio Fiscal en su informe como la autoridad judicial en la resolución que ponga fin al procedimiento deberán valorar motivadamente la exploración practicada.
+En lo no previsto en este precepto, se aplicará lo dispuesto en la Ley Orgánica 1/1996, de 15 de enero, de Protección Jurídica del Menor, de modificación parcial del Código Civil y de la Ley de Enjuiciamiento Civil.
+5.ª En la celebración de la comparecencia, una vez practicadas las pruebas, se permitirá a los interesados formular oralmente sus conclusiones.
+6.ª El desarrollo de la comparecencia se registrará en soporte apto para la grabación y reproducción del sonido y de la imagen, de conformidad con lo dispuesto en la Ley de Enjuiciamiento Civil.
+
+## 19 | Artículo 19. Decisión del expediente. | from 2021-09-03
+1. El expediente se resolverá por medio de auto o decreto, según corresponda la competencia al Juez o al Secretario judicial, en el plazo de cinco días a contar desde la terminación de la comparecencia o, si esta no se hubiera celebrado, desde la última diligencia practicada.
+2. Cuando el expediente afecte a los intereses de un menor o persona con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica, la decisión se podrá fundar en cualesquiera hechos de los que se hubiese tenido conocimiento como consecuencia de las alegaciones de los interesados, las pruebas o la celebración de la comparecencia, aunque no hubieran sido invocados por el solicitante ni por otros interesados.
+3. Resuelto un expediente de jurisdicción voluntaria y una vez firme la resolución, no podrá iniciarse otro sobre idéntico objeto, salvo que cambien las circunstancias que dieron lugar a aquél. Lo allí decidido vinculará a cualquier otra actuación o expediente posterior que resulten conexos a aquél.
+Esto será de aplicación también respecto a los expedientes tramitados por Notarios y Registradores en aquellas materias cuyo conocimiento sea concurrente con el de los Secretarios judiciales.
+4. La resolución de un expediente de jurisdicción voluntaria no impedirá la incoación de un proceso jurisdiccional posterior con el mismo objeto que aquél, debiendo pronunciarse la resolución que se dicte sobre la confirmación, modificación o revocación de lo acordado en el expediente de jurisdicción voluntaria.
+
+## 20 | Artículo 20. Recursos. | from 2015-07-23
+1. Contra las resoluciones interlocutorias dictadas en los expedientes de jurisdicción voluntaria cabrá recurso de reposición, en los términos previstos en la Ley de Enjuiciamiento Civil. Si la resolución impugnada se hubiera acordado durante la celebración de la comparecencia, el recurso se tramitará y resolverá oralmente en ese mismo momento.
+2. Las resoluciones definitivas dictadas por el Juez en los expedientes de jurisdicción voluntaria podrán ser recurridas en apelación por cualquier interesado que se considere perjudicado por ella, conforme a lo dispuesto en la Ley de Enjuiciamiento Civil. Si la decisión proviene del Secretario judicial, deberá interponerse recurso de revisión ante el Juez competente, en los términos previstos en la Ley de Enjuiciamiento Civil.
+El recurso de apelación no tendrá efectos suspensivos, salvo que la ley expresamente disponga lo contrario.
+
+## 21 | Artículo 21. Caducidad del expediente. | from 2015-07-23
+1. Se tendrá por abandonado el expediente si, pese al impulso de oficio de las actuaciones, no se produce actividad promovida por los interesados en el plazo de seis meses desde la última notificación practicada.
+2. Corresponderá declarar la caducidad del expediente al Secretario judicial.
+3. Contra el decreto que declare la caducidad sólo cabrá recurso de revisión.
+
+## 29 | Artículo 29. Efectos de la solicitud. | from 2021-09-03
+Desde que se solicite la habilitación y hasta que acepte su cargo el defensor judicial o se archive el expediente por resolución firme, quedará suspendido el transcurso de los plazos de prescripción o de caducidad que afecten a la acción de cuyo ejercicio se trate.
+En el caso de que el menor o persona con discapacidad haya de comparecer como demandado o haya quedado sin representación procesal durante el procedimiento, el Ministerio Fiscal asumirá su representación y defensa hasta que se produzca el nombramiento de defensor judicial.
+
+## 37 | Artículo 37. Asentimiento y audiencia. | from 2015-07-23
+1. También deberán ser citados, para prestar el asentimiento a la adopción ante el Juez, las personas indicadas en el apartado 2 del artículo 177 del Código Civil.
+No serán citados aquellos que, siendo necesario su asentimiento, lo hubieran prestado con anterioridad a la iniciación del expediente ante la correspondiente Entidad Pública o en documento público, salvo que hubieran transcurrido más de seis meses desde que lo hicieron.
+2. Si los progenitores pretendieran que se les reconozca la necesidad de prestar su asentimiento a la adopción, deberán ponerlo de manifiesto en el expediente. El Secretario judicial acordará la suspensión del expediente y otorgará el plazo de 15 días para la presentación de la demanda, de la que conocerá el mismo Tribunal.
+Presentada la demanda dentro de plazo, el Secretario judicial dictará decreto declarando contencioso el expediente de adopción y acordará seguir su tramitación conforme a lo dispuesto en el artículo 781 de la Ley de Enjuiciamiento Civil.
+Si no se presentara la demanda en el plazo fijado, el Secretario judicial dictará decreto dando por finalizado el trámite y alzando la suspensión del expediente de adopción. El decreto será recurrible directamente en revisión ante el Tribunal. Firme dicha resolución, no se admitirá ninguna reclamación posterior de los mismos sujetos sobre necesidad de asentimiento para la adopción de que se trate.
+3. Asimismo deberán ser citados para ser oídos por el Juez en el expediente, las personas señaladas en el apartado 3 del artículo 177 del Código Civil.
+
+## 42-bis-b | Artículo 42 bis b). Procedimiento. | from 2021-09-03
+1. A la solicitud se acompañarán los documentos que acrediten la necesidad de la adopción de medidas de apoyo, así como un dictamen pericial de los profesionales especializados de los ámbitos social y sanitario, que aconsejen las medidas de apoyo que resulten idóneas en cada caso. Asimismo, se propondrán aquellas pruebas que se considere necesario practicar en la comparecencia.
+2. Admitida a trámite la solicitud por el letrado de la Administración de Justicia, este convocará a la comparecencia al Ministerio Fiscal, a la persona con discapacidad y, en su caso, a su cónyuge no separado de hecho o legalmente o quien se encuentre en una situación de hecho asimilable y a sus descendientes, ascendientes o hermanos. Los interesados podrán proponer en el plazo de cinco días desde la recepción de la citación aquellas diligencias de prueba que consideren necesario practicar en la comparecencia. También se recabará certificación del Registro Civil y, en su caso, de otros Registros públicos que se consideren pertinentes, sobre las medidas de apoyo inscritas.
+La autoridad judicial antes de la comparecencia podrá recabar informe de la entidad pública que, en el respectivo territorio, tenga encomendada la función de promoción de la autonomía y asistencia a las personas con discapacidad, o de una entidad del tercer sector de acción social debidamente habilitada como colaboradora de la Administración de Justicia. La entidad informará sobre las eventuales alternativas de apoyo y sobre las posibilidades de prestarlo sin requerir la adopción de medida alguna por la autoridad judicial.
+Asimismo, la autoridad judicial podrá ordenar antes de la comparecencia un dictamen pericial, cuando así lo considere necesario atendiendo a las circunstancias del caso.
+3. En la comparecencia se procederá a celebrar una entrevista entre la autoridad judicial y la persona con discapacidad, a quien, a la vista de su situación, podrá informar acerca de las alternativas existentes para obtener el apoyo que precisa, bien sea mediante su entorno social o comunitario, o bien a través del otorgamiento de medidas de apoyo de naturaleza voluntaria.
+Asimismo, se practicarán aquellas pruebas que hubieren sido propuestas y resulten admitidas y, en todo caso, se oirá a las personas que hayan comparecido y manifiesten su voluntad de ser oídas.
+4. Si, tras la información ofrecida por la autoridad judicial, la persona con discapacidad opta por una medida alternativa de apoyo, se pondrá fin al expediente.
+5. La oposición de la persona con discapacidad a cualquier tipo de apoyo, la oposición del Ministerio Fiscal o la oposición de cualquiera de los interesados en la adopción de las medidas de apoyo solicitadas pondrá fin al expediente, sin perjuicio de que la autoridad judicial pueda adoptar provisionalmente las medidas de apoyo de aquella o de su patrimonio que considere convenientes. Dichas medidas podrán mantenerse por un plazo máximo de treinta días, siempre que con anterioridad no se haya presentado la correspondiente demanda de adopción de medidas de apoyo en juicio contencioso.
+No se considerará oposición a los efectos señalados en el párrafo anterior la relativa únicamente a la designación como curador de una persona concreta.
+
+## 53 | Artículo 53. Competencia, legitimación y postulación. | from 2015-07-23
+1. El Juez de Primera Instancia del domicilio del menor será competente para conocer de la solicitud de emancipación que inste el mayor de 16 años sujeto a patria potestad, por encontrarse en alguno de los supuestos previstos en el artículo 320 del Código Civil; en concreto:
+a) Cuando quien ejerciere la patria potestad contrajere nupcias o conviviere maritalmente con persona distinta del otro progenitor.
+b) Cuando los progenitores vivieren separados.
+c) Cuando concurra cualquier causa que entorpeciera gravemente el ejercicio de la patria potestad.
+2. El Juez de Primera Instancia del domicilio del menor será competente para conocer de la solicitud de beneficio de mayoría de edad que inste el mayor de 16 años sujeto a tutela, de acuerdo con lo previsto en el artículo 321 del Código Civil.
+3. En la práctica de estas actuaciones, no será preceptiva la intervención de Abogado ni Procurador, salvo que se formule oposición, en cuyo caso sí será preceptiva la asistencia de letrado a partir de ese momento.
+
+## 59 | Artículo 59. Ámbito de aplicación, competencia, legitimación y postulación. | from 2021-09-03
+1. Se aplicarán las disposiciones de este Capítulo para la obtención de autorización judicial del consentimiento a las intromisiones legítimas en el ámbito de protección delimitado por el artículo 3 de la Ley Orgánica 1/1982, de 5 de mayo, de protección civil del derecho al honor, a la intimidad personal y familiar y a la propia imagen, cuando el Ministerio Fiscal se hubiera opuesto al consentimiento otorgado por el representante legal de un menor o persona con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica.
+2. Será competente para el conocimiento de este expediente el Juzgado de Primera Instancia del domicilio o, en su defecto, de la residencia del menor o persona con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica.
+3. Para promover este expediente está legitimado el representante legal del menor o persona con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica, sin que sea preceptiva la intervención de Abogado ni Procurador.
+
+## 61 | Artículo 61. Ámbito de aplicación. | from 2021-09-03
+Se aplicarán las disposiciones de este Capítulo en todos los casos en que el representante legal del menor o la persona que preste apoyo a la persona con discapacidad o el administrador de un patrimonio protegido necesite autorización o aprobación judicial para la validez de actos de disposición, gravamen u otros que se refieran a sus bienes o derechos o al patrimonio protegido, salvo que hubiera establecida una tramitación específica.
+
+## 62 | Artículo 62. Competencia, legitimación y postulación. | from 2021-09-03
+1. Será competente para el conocimiento de este expediente el Juzgado de Primera Instancia de la residencia del menor o persona con discapacidad. Si antes de la celebración de la comparecencia se produjera un cambio de la residencia habitual de la persona a que se refiera el expediente, se remitirán las actuaciones al Juzgado correspondiente en el estado en que se hallen.
+2. Podrán promover este expediente quienes ostenten la representación legal del menor o ejerzan el apoyo a la persona con discapacidad a los fines de realizar el acto jurídico de que se trate, así como la propia persona con discapacidad de conformidad con las medidas de apoyo establecidas.
+Cuando se trate de la administración de bienes o derechos determinados, con facultades concretas sobre los mismos, conferida por su transmitente a título gratuito a favor de quien no ostente la representación legal, o cuando se ejerzan separadamente la tutela o curatela de la persona y la de los bienes deberá solicitar la autorización, si fuere precisa, el administrador designado por el transmitente o el tutor de los bienes.
+Si el acto fuera respecto a los bienes del patrimonio protegido, el legitimado será su administrador.
+3. No será preceptiva la intervención de abogado ni procurador siempre que el valor del acto para el que se inste el expediente no supere los 6.000 euros. Cuando lo supere, la solicitud inicial podrá realizarse sin necesidad de ambos profesionales, sin perjuicio de que el Juez pueda ordenar la actuación de todos los interesados por medio de abogado cuando la complejidad de la operación así lo requiera o comparezcan sujetos con intereses enfrentados.
+
+## 63 | Artículo 63. Solicitud. | from 2015-07-23
+1. En la solicitud deberá expresarse el motivo del acto o negocio de que se trate, y se razonará la necesidad, utilidad o conveniencia del mismo; se identificará con precisión el bien o derecho a que se refiera; y se expondrá, en su caso, la finalidad a que deba aplicarse la suma que se obtenga.
+Con la petición que se deduzca se presentarán los documentos y antecedentes necesarios para poder formular juicio exacto sobre el negocio de que se trate y, en su caso, las operaciones particionales de la herencia o de la división de la cosa común realizada.
+2. En el caso de autorización solicitada para transigir, se acompañará, además, el documento en que se hubieren formulado las bases de la transacción.
+3. Si la solicitud fuera para la realización de un acto de disposición podrá también incluirse en la solicitud la petición de que la autorización se extienda a la celebración de venta directa, sin necesidad de subasta ni intervención de persona o entidad especializada. En este caso, deberá acompañarse de dictamen pericial de valoración del precio de mercado del bien o derecho de que se trate y especificarse las demás condiciones del acto de disposición que se pretenda realizar.
+
+## 64 | Artículo 64. Tramitación. | from 2021-09-03
+1. Admitida a trámite la solicitud por el letrado de la Administración de Justicia, este citará a comparecencia al Ministerio Fiscal, así como a todas las personas que, según los distintos casos, exijan las leyes y, en todo caso, a la persona con discapacidad y al menor que tenga suficiente madurez y, en todo caso, cuando sea mayor de doce años.
+2. Cuando proceda dictamen pericial, se acordará de oficio o a instancia de parte, y se emitirá antes de celebrarse la comparecencia, debiendo citarse a ella al perito o peritos que lo hubiesen emitido, si así se acordara, para responder a las cuestiones que le planteen tanto los intervinientes como el Juez.
+
+## 65 | Artículo 65. Resolución. | from 2021-09-03
+1. El Juez, teniendo en cuenta la justificación ofrecida y valorando su conveniencia a los intereses del menor o persona con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica, resolverá concediendo o denegando la autorización o aprobación solicitada.
+2. ⟦(Suprimido).⟧
+3. En el caso de autorización solicitada para transigir, si fuera concedida por el Juez, determinará la expedición de testimonio que se entregará al solicitante para el uso que corresponda.
+4. Si se autorizare la realización de algún acto de gravamen sobre bienes o derechos que pertenezcan al menor o persona con discapacidad o la extinción de derechos reales a ellos pertenecientes, se ordenará seguir las mismas formalidades establecidas para la venta, con exclusión de la subasta.
+5. La resolución será recurrible en apelación con efectos suspensivos.
+
+## 66 | Artículo 66. Destino de la cantidad obtenida. | from 2015-07-23
+El Juez podrá adoptar las medidas necesarias para asegurar que la cantidad obtenida por el acto de enajenación o gravamen, así como por la realización del negocio o contrato autorizado se aplique a la finalidad en atención a la que se hubiere concedido la autorización.
+
+## 91 | Artículo 91. Ámbito de aplicación, competencia, postulación y tramitación. | from 2015-07-23
+1. En los casos en los que con arreglo a la legislación civil resulte necesario, será de aplicación lo previsto en este capítulo:
+1.º Para los casos de renuncia del albacea a su cargo o de prórroga del plazo del albaceazgo.
+2.º Para la remoción de su cargo.
+3.º Para la rendición de cuentas del albacea.
+4.º Para la obtención de autorización para que el albacea pueda efectuar actos de disposición sobre bienes de la herencia.
+2. Para la actuación en estos expedientes no será preceptiva la intervención de Abogado ni Procurador cuando la cuantía del haber hereditario sea inferior a 6.000 euros.
+3. Será competente para conocer de estos expedientes, cuya tramitación se ajustará a las normas comunes de esta Ley, el Juzgado de Primera Instancia del último domicilio o residencia habitual del causante, o de donde estuviere la mayor parte de su patrimonio, con independencia de su naturaleza de conformidad con la ley aplicable, o el del lugar en que hubiera fallecido, siempre que estuvieran en España, a elección del solicitante. En defecto de todos ellos, será competente el Juzgado de Primera Instancia del lugar del domicilio del solicitante.
+4. La decisión de estos expedientes corresponderá al Juez, salvo la resolución de los supuestos previstos en el número 1.º del apartado 1 de este artículo, que corresponderá al Secretario judicial.
+
+## 93 | Artículo 93. Ámbito de aplicación. | from 2021-09-03
+1. Se aplicarán las disposiciones de este Capítulo en todos los casos en que, conforme a la ley, la validez de la aceptación o repudiación de la herencia necesite autorización o aprobación judicial.
+2. En todo caso, precisarán autorización judicial:
+a) Los progenitores que ejerzan la patria potestad para repudiar la herencia o legados en nombre de sus hijos menores de 16 años, o si aun siendo mayores de esa edad, sin llegar a la mayoría, no prestaren su consentimiento.
+b) Los tutores, los curadores representativos y, en su caso, los defensores judiciales, para aceptar sin beneficio de inventario cualquier herencia o legado o para repudiar los mismos.
+c) Los acreedores del heredero que hubiere repudiado la herencia a la que hubiere sido llamado en perjuicio de aquellos, para aceptar la herencia en su nombre.
+3. Asimismo, será necesaria la aprobación judicial para la eficacia de la repudiación de la herencia realizada por los legítimos representantes de las asociaciones, corporaciones y fundaciones capaces de adquirir.
+
+## 95 | Artículo 95. Resolución. | from 2015-07-23
+1. El Juez, teniendo en cuenta la justificación ofrecida y valorando su conveniencia a los intereses de los llamados a la herencia, resolverá concediendo o denegando la autorización o aprobación solicitada.
+2. En el caso de haberse solicitado autorización o aprobación para aceptar sin beneficio de inventario o repudiar la herencia, si no fuera concedida por el Juez, sólo podrá ser aceptada a beneficio de inventario.
+3. La resolución será recurrible en apelación con efectos suspensivos.
+
+## 99 | Artículo 99. Tramitación. | from 2015-07-23
+1. El que promueva la consignación judicial expresará en su solicitud los datos y circunstancias de identificación de los interesados en la obligación a que se refiera la consignación, el domicilio o los domicilios en que puedan ser citados, así como las razones de esta, todo lo relativo al objeto de la consignación, su puesta a disposición del órgano judicial y, en su caso, lo que se solicite en cuanto a su depósito.
+Asimismo, deberá acreditar haber efectuado el ofrecimiento de pago, si procediera, y en todo caso el anuncio de la consignación al acreedor y demás interesados en la obligación.
+Con la solicitud se habrá de efectuar la puesta a disposición de la cosa debida, sin perjuicio de que posteriormente pueda designarse como depositario al propio promotor.
+2. Si la solicitud no reuniera los requisitos necesarios, el Secretario judicial dictará decreto que así lo declare y mandará devolver al promotor lo consignado.
+En caso contrario, admitida la solicitud por el Secretario judicial, éste notificará a los interesados la existencia de la consignación, a los efectos de que en el plazo de diez días retiren la cosa debida o realicen las alegaciones que consideren oportunas. Igualmente adoptará las medidas oportunas en cuanto al depósito de la cosa debida.
+3. Cuando los interesados comparecidos retirasen la cosa debida aceptando expresamente la consignación, el Secretario judicial dictará decreto teniéndola por aceptada, con los efectos legales procedentes, mandando cancelar la obligación y, en su caso, la garantía, si así lo solicitara el promotor.
+4. Si transcurrido el plazo no procedieran a retirar la cosa debida, no realizaran ninguna alegación o rechazaran la consignación, se dará traslado al promotor para que inste, en el plazo de cinco días, la devolución de lo consignado o el mantenimiento de la consignación.
+En el caso de que el promotor solicitara la devolución de lo consignado, se dará traslado de la petición al acreedor por cinco días, y si le autorizara a retirarlo, el Secretario judicial dictará decreto acordando el archivo del expediente y el acreedor perderá toda preferencia que tuviere sobre la cosa y los copromotores y fiadores quedarán libres. Si la cosa fuera retirada por la exclusiva voluntad del promotor, el archivo del expediente dejará subsistente la obligación.
+Cuando el promotor instara el mantenimiento de la consignación, el Secretario judicial citará al promotor, al acreedor y a aquellos que pudieran estar interesados a una comparecencia a celebrar ante el Juez, en la que serán oídos y se practicarán aquellas pruebas que hubieren sido propuestas y acordadas.
+5. El Juez, teniendo en cuenta la justificación ofrecida, la obligación y la concurrencia en la consignación de los requisitos que correspondan, resolverá declarando o no estar bien hecha la misma.
+Si la resolución tuviere por bien hecha la consignación, ésta producirá los efectos legales procedentes, se entregará al acreedor la cosa consignada y se mandará cancelar la obligación si el promotor lo solicitare. En caso contrario, la obligación subsistirá y se devolverá al promotor lo consignado.
+6. Los gastos ocasionados por la consignación serán de cuenta del acreedor si fuera aceptada o se declarase estar bien hecha. Esos gastos serán de cuenta del promotor si fuera declarada improcedente o retirase la cosa consignada.
+
+## 130 | Artículo 130. Competencia, legitimación y postulación. | from 2015-07-23
+1. Será competente el Juzgado de lo Mercantil del domicilio social de la entidad emisora de las obligaciones.
+2. Podrá solicitar la convocatoria quien resulte legitimado para ello de acuerdo con el ordenamiento jurídico.
+3. Para la actuación en este expediente será preceptiva la intervención de Abogado y Procurador.
+
+## 131 | Artículo 131. Tramitación. | from 2015-07-23
+1. El expediente se iniciará mediante escrito solicitando la convocatoria de la asamblea, en donde se hará constar la concurrencia de los requisitos exigidos legalmente en cada caso, acompañando los estatutos sociales y, en su caso, el reglamento del sindicato, los documentos que justifiquen la legitimación y el cumplimiento de dichos requisitos.
+Admitida la solicitud, el Secretario judicial señalará día y hora para la comparecencia, a la que citará al comisario designado en la escritura de emisión y a los promotores de la asamblea.
+2. Celebrada la comparecencia, dictará decreto en el que, si procede, convocará la asamblea general de obligacionistas para la constitución del Sindicato de Obligacionistas, pudiendo designar un nuevo comisario en sustitución del que no hubiera cumplido con su obligación de convocar la asamblea.
+Contra el decreto por el que se acuerde la convocatoria de la asamblea general no cabrá recurso alguno.
+3. El Secretario judicial convocará la asamblea en el plazo de un mes desde que hubiera sido formulada la solicitud, indicando lugar, día y hora para la celebración, así como el orden del día, de conformidad con el reglamento del sindicato y el contenido de la solicitud.
+
+## 143 | Artículo 143. Efectos de la admisión. | from 2015-07-23
+La presentación con ulterior admisión de la solicitud de conciliación interrumpirá la prescripción, tanto adquisitiva como extintiva, en los términos y con los efectos establecidos en la ley, desde el momento de su presentación.
+El plazo para la prescripción volverá a computarse desde que recaiga decreto del Secretario judicial o auto del Juez de Paz poniendo término al expediente.

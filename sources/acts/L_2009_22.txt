@@ -1,0 +1,51 @@
+# BOE-A-2009-20375 | Ley 22/2009, de 18 de diciembre, por la que se regula el sistema de financiación de las Comunidades Autónomas de régimen común y Ciudades con Estatuto de Autonomía y se modifican determinadas normas tributarias.
+# as in force on 2026-12-29; last update of the source: 20261118
+
+## 28 | Artículo 28. Residencia habitual de las personas físicas. | from 2009-12-20
+1. A efectos de lo dispuesto en este Título, se considerará que las personas físicas residentes en territorio español lo son en el territorio de una Comunidad Autónoma:
+1.º Cuando permanezcan en su territorio un mayor número de días:
+a) Del período impositivo, en el Impuesto sobre la Renta de las Personas Físicas.
+b) Del período de los cinco años inmediatos anteriores, contados de fecha a fecha, que finalice el día anterior al de devengo, en el Impuesto sobre Sucesiones y Donaciones.
+c) Del año inmediato anterior, contado de fecha a fecha, que finalice el día anterior al de devengo, en el Impuesto sobre Transmisiones Patrimoniales y Actos Jurídicos Documentados y en el Impuesto Especial sobre Determinados Medios de Transporte.
+Para determinar el período de permanencia se computarán las ausencias temporales.
+Salvo prueba en contrario, se considerará que una persona física permanece en el territorio de una Comunidad Autónoma cuando en dicho territorio radique su vivienda habitual, definiéndose ésta conforme a lo dispuesto en la normativa reguladora del Impuesto sobre la Renta de las Personas Físicas.
+2.º Cuando no fuese posible determinar la permanencia a que se refiere el punto 1.º anterior, se considerarán residentes en el territorio de la Comunidad Autónoma donde tengan su principal centro de intereses, considerándose como tal el territorio donde obtengan la mayor parte de la base imponible del Impuesto sobre la Renta de las Personas Físicas, determinada por los siguientes componentes de renta:
+a) Rendimientos de trabajo, que se entenderán obtenidos donde radique el centro de trabajo respectivo, si existe.
+b) Rendimientos del capital inmobiliario y ganancias patrimoniales derivados de bienes inmuebles, que se entenderán obtenidos en el lugar en que radiquen éstos.
+c) Rendimientos derivados de actividades económicas, ya sean empresariales o profesionales, que se entenderán obtenidos donde radique el centro de gestión de cada una de ellas.
+3.º Cuando no pueda determinarse la residencia conforme a los criterios establecidos en los puntos 1.º y 2.º anteriores, se considerarán residentes en el lugar de su última residencia declarada a efectos del Impuesto sobre la Renta de las Personas Físicas.
+2. En el Impuesto sobre el Patrimonio, la residencia de las personas físicas será la misma que corresponda para el Impuesto sobre la Renta de las Personas Físicas a la fecha de devengarse aquél.
+3. Las personas físicas residentes en el territorio de una Comunidad Autónoma que pasasen a tener su residencia habitual en el de otra, cumplirán sus obligaciones tributarias de acuerdo con la nueva residencia, cuando ésta actúe como punto de conexión.
+Además, cuando en virtud de lo previsto en el apartado 4 siguiente deba considerarse que no ha existido cambio de residencia, las personas físicas deberán presentar las autoliquidaciones complementarias que correspondan, con inclusión de los intereses de demora.
+El plazo de presentación de las autoliquidaciones complementarias finalizará el mismo día que concluya el plazo de presentación de las declaraciones por el Impuesto sobre la Renta de las Personas Físicas correspondientes al año en que concurran las circunstancias que, según lo previsto en el apartado 4 siguiente, determinen que deba considerarse que no ha existido cambio de residencia.
+4. No producirán efecto los cambios de residencia que tengan por objeto principal lograr una menor tributación efectiva en los tributos total o parcialmente cedidos.
+Se presumirá, salvo que la nueva residencia se prolongue de manera continuada durante, al menos, tres años, que no ha existido cambio, en relación con el rendimiento cedido de los Impuestos sobre la Renta de las Personas Físicas y sobre el Patrimonio, cuando concurran las siguientes circunstancias:
+a) Que en el año en el cual se produce el cambio de residencia o en el siguiente, su base imponible del Impuesto sobre la Renta de las Personas Físicas sea superior en, al menos, un 50 por ciento, a la del año anterior al cambio.
+En caso de tributación conjunta se determinará de acuerdo con las normas de individualización.
+b) Que en el año en el cual se produce la situación a que se refiere la letra anterior, su tributación efectiva por el Impuesto sobre la Renta de las Personas Físicas sea inferior a la que hubiese correspondido de acuerdo con la normativa aplicable en la Comunidad Autónoma en la que residía con anterioridad al cambio.
+c) Que en el año siguiente a aquel en el cual se produce la situación a que se refiere la letra a) anterior, o en el siguiente, vuelva a tener su residencia habitual en el territorio de la Comunidad Autónoma en la que residió con anterioridad al cambio.
+5. Las personas físicas residentes en territorio español, que no permanezcan en dicho territorio más de ciento ochenta y tres días durante el año natural, se considerarán residentes en el territorio de la Comunidad Autónoma en que radique el núcleo principal o la base de sus actividades o de sus intereses económicos.
+6. Las personas físicas residentes en territorio español por aplicación de la presunción prevista en el último párrafo del apartado 1 del artículo 9 de la Ley 35/2006, de 28 de noviembre, del Impuesto sobre la Renta de las Personas Físicas, se considerarán residentes en el territorio de la Comunidad Autónoma en que residan habitualmente el cónyuge no separado legalmente y los hijos menores de edad que dependan de ellas.
+
+## 31 | Artículo 31. Alcance de la cesión y puntos de conexión en el Impuesto sobre el Patrimonio. | from 2009-12-20
+1. Se cede a la Comunidad Autónoma el rendimiento del Impuesto sobre el Patrimonio producido en su territorio.
+2. Se considera producido en el territorio de una Comunidad Autónoma el rendimiento del Impuesto sobre el Patrimonio que corresponda a aquellos sujetos pasivos que tengan su residencia habitual en dicho territorio.
+
+## 32 | Artículo 32. Alcance de la cesión y puntos de conexión en el Impuesto sobre Sucesiones y Donaciones. | from 2009-12-20
+1. Se cede a la Comunidad Autónoma el rendimiento del Impuesto sobre Sucesiones y Donaciones producido en su territorio.
+2. Se considera producido en el territorio de una Comunidad Autónoma el rendimiento del Impuesto sobre Sucesiones y Donaciones de los sujetos pasivos residentes en España, según los siguientes puntos de conexión:
+a) En el caso del impuesto que grava las adquisiciones ``mortis causa´´ y las cantidades percibidas por los beneficiarios de seguros sobre la vida que se acumulen al resto de bienes y derechos que integran la porción hereditaria del beneficiario, en el territorio donde el causante tenga su residencia habitual a la fecha del devengo.
+b) En el caso del impuesto que grava las donaciones de bienes inmuebles, cuando éstos radiquen en el territorio de esa Comunidad Autónoma.
+A efectos de lo previsto en esta letra, tendrán la consideración de donaciones de bienes inmuebles las transmisiones a título gratuito de los valores a que se refiere el artículo 108 de la Ley 24/1988, de 28 de julio, del Mercado de Valores.
+c) En el caso del impuesto que grava las donaciones de los demás bienes y derechos, en el territorio donde el donatario tenga su residencia habitual a la fecha del devengo.
+3. Cuando en un solo documento se donasen por un mismo donante a favor de un mismo donatario distintos bienes o derechos y por aplicación de los puntos de conexión el rendimiento deba entenderse producido en distintas Comunidades Autónomas, corresponderá a cada una de ellas el que resulte de aplicar, al valor de los donados cuyo rendimiento se le atribuye, el tipo medio que, según sus normas, correspondería al valor de la totalidad de los transmitidos.
+4. Cuando proceda acumular donaciones, corresponderá a la Comunidad Autónoma el rendimiento que resulte de aplicar, al valor de los bienes y derechos actualmente transmitidos, el tipo medio que, según sus normas, correspondería al valor de la totalidad de los acumulados.
+A estos efectos se entenderá por totalidad de los bienes y derechos acumulados, los procedentes de donaciones anteriores y los que son objeto de la transmisión actual.
+5. En los supuestos previstos en las letras a) y c) del apartado 2 anterior, se aplicará la normativa de la Comunidad Autónoma en la que el causante o donatario hubiere tenido su residencia habitual conforme a lo previsto en el artículo 28.1.1º.b) de esta Ley.
+
+## 47 | Artículo 47. Alcance de las competencias normativas en el Impuesto sobre el Patrimonio. | from 2009-12-20
+1. En el Impuesto sobre el Patrimonio, las Comunidades Autónomas podrán asumir competencias normativas sobre:
+a) Mínimo exento.
+b) Tipo de gravamen.
+c) Deducciones y bonificaciones de la cuota.
+2. Las deducciones y bonificaciones aprobadas por las Comunidades Autónomas resultarán, en todo caso, compatibles con las deducciones y bonificaciones establecidas en la normativa estatal reguladora del impuesto y no podrán suponer una modificación de las mismas. Estas deducciones y bonificaciones autonómicas se aplicarán con posterioridad a las reguladas por la normativa del Estado.

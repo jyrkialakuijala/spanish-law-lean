@@ -1,0 +1,61 @@
+# BOE-A-1999-9655 | Real Decreto 607/1999, de 16 de abril, por el que se aprueba el Reglamento del seguro de responsabilidad civil de suscripción obligatoria para embarcaciones de recreo o deportivas.
+# as in force on 2026-12-29; last update of the source: 20251218
+
+## 1 | Artículo 1. Objeto del seguro. | from 1999-07-01
+1. El seguro de responsabilidad civil de suscripción obligatoria tiene por objeto la cobertura, en el ámbito y dentro de los límites fijados en el presente Reglamento, de la responsabilidad civil extracontractual en que puedan incurrir los navieros o propietarios de embarcaciones de recreo o deportivas, las personas que debidamente autorizadas por el propietario patroneen las mismas, así como aquellas otras que les secunden en su gobierno y los esquiadores que pueda arrastrar la embarcación, por los daños materiales y personales y por los perjuicios que sean consecuencia de ellos que, mediando culpa o negligencia, causen a terceros, a puertos o instalaciones marítimas, como consecuencia de colisión, abordaje y, con carácter general, por los demás hechos derivados del uso de las embarcaciones en las aguas marítimas españolas, así como por los esquiadores y objetos que éstas remolquen en el mar.
+2. Además de lo previsto en el apartado anterior, la póliza en que se formalice el contrato de seguro de responsabilidad civil de suscripción obligatoria contratada entre el tomador y la entidad aseguradora podrá incluir otras coberturas que libremente se pacten entre las partes, así como ampliar el ámbito y los límites de cobertura, rigiéndose en ambos casos por lo establecido en la Ley 50/1980, de 8 de octubre, de Contrato de Seguro.
+
+## 2 | Artículo 2. Embarcaciones de recreo o deportivas. | from 1999-07-01
+Tienen la consideración de embarcaciones de recreo o deportivas, a los efectos de este Reglamento, los objetos flotantes destinados a la navegación de recreo y deportiva propulsados a motor, incluidas las motos náuticas, así como aquellos que carezcan de motor y tengan una eslora superior a seis metros.
+
+## 3 | Artículo 3. Seguro de embarcaciones españolas. | from 1999-07-01
+1. Todo naviero o propietario de embarcaciones de recreo o deportivas deberá tener asegurada la responsabilidad civil en que pueda incurrir con motivo de la navegación de sus embarcaciones o, estando las mismas atracadas, durante los períodos en que aquéllas estén expuestas a las situaciones de riesgo previstas en este Reglamento.
+2. Para los riesgos derivados de participación en regatas, pruebas, competiciones de todo tipo y sus entrenamientos, incluidos apuestas y desafíos, deberá suscribirse un seguro especial destinado a cubrir la responsabilidad civil de los intervinientes, como mínimo por los importes y con el alcance de la cobertura obligatoria establecida en este Reglamento.
+
+## 4 | Artículo 4. Seguro de embarcaciones extranjeras. | from 1999-07-01
+1. Los navieros o propietarios de embarcaciones extranjeras de recreo o deportivas que naveguen por el mar territorial español y por sus aguas marítimas interiores, siempre que tengan entrada o salida en un puerto español, deberán asegurar la responsabilidad civil en que puedan incurrir con motivo de la navegación o acreditar, en su caso, la existencia de un seguro, con el alcance y condiciones que para los navieros o propietarios de embarcaciones españolas se prescriben en este Reglamento.
+2. En caso de suscripción del seguro a la entrada de la embarcación en el ámbito territorial de aplicación de la presente cobertura obligatoria, el documento acreditativo de la misma deberá contener, como mínimo, las siguientes indicaciones:
+a) La indicación de que la garantía se concede dentro de los límites y condiciones previstos como obligatorios en este Reglamento.
+b) La indicación de que, en caso de siniestro, se aplicarán los límites y condiciones previstos como obligatorios en la legislación española y, en concreto, en el presente Reglamento.
+c) Las indicaciones establecidas en el artículo 12 de este Reglamento.
+
+## 5 | Artículo 5. Navegación sin seguro. | from 1999-07-01
+La navegación de las embarcaciones a que alude el artículo 1 de este Reglamento que no estén aseguradas en la forma establecida, será considerada infracción grave de acuerdo con lo dispuesto en el capítulo III del Título IV de la Ley 27/1992, de 24 de noviembre, de Puertos del Estado y de la Marina Mercante.
+
+## 6 | Artículo 6. Ámbito material. | from 1999-07-01
+1. El seguro obligatorio cubrirá los siguientes riesgos:
+a) Muerte o lesiones corporales de terceras personas.
+b) Daños materiales a terceros.
+c) Pérdidas económicas sufridas por terceros que sean consecuencia directa de los daños relacionados en los párrafos a) y b) anteriores.
+d) Daños a buques por colisión o sin contacto.
+2. Salvo pacto en contrario, será de cuenta del asegurador el pago de las costas judiciales y extrajudiciales inherentes a la defensa del asegurado y a la gestión del siniestro.
+
+## 7 | Artículo 7. Exclusiones. | from 1999-07-01
+La cobertura del seguro de responsabilidad civil de suscripción obligatoria no comprenderá:
+a) Los daños producidos al tomador del seguro, al naviero o al propietario de la embarcación identificada en la póliza o al asegurado usuario de la misma.
+b) La muerte o lesiones sufridas por personas transportadas que efectúen pagos para el crucero o viaje.
+c) La muerte o lesiones sufridas por las personas que intervengan profesionalmente en el mantenimiento, conservación y reparación de la embarcación asegurada.
+d) La muerte o lesiones sufridas por el patrón o piloto de la embarcación.
+e) Los daños sufridos por la embarcación asegurada.
+f) Los daños causados por la embarcación durante su reparación, su permanencia en tierra, o cuando sea remolcada o transportada por vía terrestre, ya sea sobre vehículo o de cualquier otra forma.
+g) Los daños sufridos por los bienes que por cualquier motivo (propiedad, depósito, uso, manipulación, transporte u otros) se hallen en poder del asegurado o de las personas que de él dependan o de los ocupantes de la embarcación.
+h) Los daños personales o materiales sufridos por las personas con ocasión de ocupar voluntariamente una embarcación, pilotada o patroneada por persona que careciera del adecuado título, si el asegurador probase que aquéllos conocían tal circunstancia.
+i) Los daños producidos a embarcaciones y objetos remolcados, con el fin de salvarlos, y a sus ocupantes.
+j) Los daños personales y materiales producidos por embarcaciones aseguradas que hubieran sido robadas o hurtadas.
+k) El pago de sanciones y multas, así como las consecuencias del impago de las mismas.
+l) Los daños producidos por la participación de las embarcaciones en regatas, pruebas, competiciones de todo tipo y sus entrenamientos, incluidos apuestas y desafíos, sin perjuicio de lo establecido en el apartado 2 del artículo 3 precedente.
+
+## 8 | Artículo 8. Límites cuantitativos. | from 1999-07-01
+El seguro de responsabilidad civil de suscripción obligatoria cubre frente a terceros la reparación de los daños a personas hasta un límite de 20.000.000 de pesetas por víctima con un límite máximo de 40.000.000 de pesetas por siniestro, y los daños materiales y las pérdidas económicas a que se refiere el artículo 6.1 de este Reglamento hasta el límite de 16.000.000 de pesetas por siniestro.
+
+## 9 | Artículo 9. Tomador del seguro. | from 1999-07-01
+1. El seguro deberá ser concertado por el naviero o propietario de la embarcación, considerándose como tal la persona natural o jurídica a cuyo nombre figure la embarcación en el correspondiente registro administrativo.
+2. No obstante, podrá también concertar el seguro cualquier otra persona o usuario que tenga interés en el aseguramiento de la embarcación, quien deberá expresar el concepto en el que contrata.
+
+## 12 | Artículo 12. Documentación acreditativa de la vigencia del seguro. | from 1999-07-01
+1. Hará prueba de la vigencia del seguro, el justificante del pago de la prima del período de seguro en curso, siempre que contenga, al menos, las siguientes especificaciones:
+a) La entidad aseguradora que suscribe la cobertura.
+b) La identificación suficiente de la embarcación asegurada.
+c) El período de cobertura, con indicación de la fecha y hora en que comienzan y terminan sus efectos.
+d) La indicación de que se trata de la cobertura del seguro obligatorio.
+2. Esta documentación acreditativa deberá obrar a bordo de la embarcación. En caso de ser requerida por las autoridades competentes y no encontrarse dicha documentación a bordo, el tomador dispondrá del plazo de cinco días hábiles para justificar ante las mismas la vigencia del seguro.

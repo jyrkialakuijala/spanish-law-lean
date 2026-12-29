@@ -1,0 +1,255 @@
+# BOE-A-1996-3307 | Real Decreto 190/1996, de 9 de febrero, por el que se aprueba el Reglamento Penitenciario.
+# as in force on 2026-12-29; last update of the source: 20251218
+
+## dd-unica | Disposición derogatoria única. Derogación normativa. | from 1996-05-25
+1. Quedan derogadas todas las normas de igual o inferior rango en lo que contradigan o se opongan a lo dispuesto en el presente Real Decreto y en el Reglamento Penitenciario que se aprueba por el mismo.
+2. Quedan derogadas expresamente las siguientes disposiciones:
+a) Todos los preceptos del Reglamento de los Servicios de Prisiones, aprobado por Decreto de 2 de febrero de 1956, declarados vigentes por el Real Decreto 1201/1981, de 8 de mayo, por el que se aprueba el Reglamento Penitenciario, sin perjuicio de lo establecido en la disposición transitoria primera.
+b) El Real Decreto 1201/1981, de 8 de mayo, por el que se aprueba el Reglamento Penitenciario, así como el Real Decreto 787/1984, de 28 de marzo, que modificó el anterior, salvo los preceptos que se indican en el apartado siguiente.
+c) El Real Decreto 2715/1986, de 12 de diciembre, sobre dotación de medios económicos a los municipios para mantenimiento del Servicio de Depósito de Detenidos a Disposición Judicial
+d) El Real Decreto 319/1988, de 30 de marzo, sobre asistencia hospitalaria extrapenitenciaria a internos.
+3. No obstante lo dispuesto en el párrafo b) del apartado anterior, se mantiene la vigencia de los artículos 108, 109, 110 y 111 y del primer párrafo del artículo 124 del Reglamento Penitenciario aprobado por Real Decreto 1201/1981, de 8 de mayo, en la redacción dada por el Real Decreto 787/1984, de 26 de marzo, relativos a las faltas o infracciones de los internos, a las sanciones disciplinarias y a los actos de indisciplina grave cuya sanción puede ser inmediatamente ejecutada.
+
+## 42 | Artículo 42. Comunicaciones orales. | from 1996-05-25
+Las comunicaciones orales de los internos se ajustarán a las siguientes normas:
+1.ª El Consejo de Dirección fijará, preferentemente durante los fines de semana, los días en que puedan comunicar los internos, de manera que tengan, como mínimo, dos comunicaciones a la semana, y cuantas permita el horario de trabajo los penados clasificados en tercer grado.
+2.ª El horario destinado a este servicio será suficiente para permitir una comunicación de veinte minutos de duración como mínimo, no pudiendo comunicar más de cuatro personas simultáneamente con el mismo interno.
+3.ª Si las circunstancias del establecimiento lo permitieran, se podrá autorizar a los internos a que acumulen en una sola visita semanal el tiempo que hubiera correspondido normalmente a dos de dichas visitas.
+4.ª Las dificultades en los desplazamientos de los familiares se tendrán en cuenta en la organización de las visitas.
+5.ª Los familiares deberán acreditar el parentesco con los internos y los visitantes que no sean familiares habrán de obtener autorización del Director del establecimiento para poder comunicar.
+
+## 43 | Artículo 43. Restricciones e intervenciones. | from 1996-05-25
+1. Cuando, a tenor de lo establecido en el artículo 51 de la Ley Orgánica General Penitenciaria, las comunicaciones orales deban ser restringidas en cuanto a las personas, intervenidas o denegadas, el Director del establecimiento, con informe previo de la Junta de Tratamiento si la restricción, intervención o denegación se fundamenta en el tratamiento, lo acordará así en resolución motivada, que se notificará al interno, dando cuenta al Juez de Vigilancia en el caso de penados o a la autoridad judicial de la que dependa si se trata de detenidos o presos.
+2. En los casos de intervención, los comunicantes que no vayan a expresarse en castellano o en la lengua cooficial de la respectiva Comunidad Autónoma, advertirán de ello con anterioridad al Director del centro, que adoptará las medidas oportunas para que la comunicación pueda intervenirse adecuadamente.
+
+## 45 | Artículo 45. Comunicaciones íntimas, familiares y de convivencia. | from 1996-05-25
+1. Todos los establecimientos penitenciarios dispondrán de locales especialmente adecuados para las visitas familiares o de allegados de aquellos internos que no disfruten de permisos ordinarios de salida.
+2. Los Consejos de Dirección establecerán los horarios de celebración de estas visitas.
+3. Los familiares o allegados que acudan a visitar a los internos en las comunicaciones previstas en este artículo no podrán ser portadores de bolsos o paquetes, ni llevar consigo a menores cuando se trate de comunicaciones íntimas.
+4. Previa solicitud del interno, se concederá una comunicación íntima al mes como mínimo, cuya duración no será superior a tres horas ni inferior a una, salvo que razones de orden o de seguridad del establecimiento lo impidan.
+5. Previa solicitud del interesado, se concederá, una vez al mes como mínimo, una comunicación con sus familiares y allegados, que se celebrará en locales adecuados y cuya duración no será superior a tres horas ni inferior a una.
+6. Se concederán, previa solicitud del interesado, visitas de convivencia a los internos con su cónyuge o persona ligada por semejante relación de afectividad e hijos que no superen los diez años de edad. Estas comunicaciones, que serán compatibles con las previstas en el artículo 42 y en los apartados 4 y 5 de este artículo, se celebrarán en locales o recintos adecuados y su duración máxima será de seis horas.
+7. En las comunicaciones previstas en los apartados anteriores se respetará al máximo la intimidad de los comunicantes. Los cacheos con desnudo integral de los visitantes únicamente podrán llevarse a cabo por las razones y en la forma establecidas en el artículo 68 debidamente motivadas. En caso de que el visitante se niegue a realizar el cacheo, la comunicación no se llevará a cabo, sin perjuicio de las medidas que pudieran adoptarse por si los hechos pudieran ser constitutivos de delito.
+
+## 46 | Artículo 46. Comunicaciones escritas. | from 1996-05-25
+La correspondencia de los internos se ajustará a las siguientes normas:
+1.ª No se establecerán limitaciones en cuanto al número de cartas o telegramas que puedan recibir y remitir los internos, salvo cuando hayan de ser intervenidas por las mismas razones que las comunicaciones orales. En este caso, el número de las que puedan escribir semanalmente será el indicado en la norma 1.ª del artículo 42.
+2.ª Toda la correspondencia que los internos expidan, salvo en los supuestos de intervención, se depositará en sobre cerrado donde conste siempre el nombre y apellidos del remitente y se registrará en el libro correspondiente.
+3.ª Las cartas que expidan los internos cuyo peso o volumen excedan de lo normal y que induzcan a sospecha podrán ser devueltas al remitente por el funcionario encargado del registro para que en su presencia sean introducidas en otro sobre, que será facilitado por la Administración. En la misma forma se procederá cuando existan dudas respecto a la identidad del remitente.
+4.ª La correspondencia que reciban los internos, después de ser registrada en el libro correspondiente, será entregada a los destinatarios por el funcionario encargado de este servicio o por el de la dependencia donde se encuentre el interno, previa apertura por el funcionario en presencia del destinatario a fin de comprobar que no contiene objetos prohibidos.
+5.ª En los casos en que, por razones de seguridad, del buen orden del establecimiento o del interés del tratamiento, el Director acuerde la intervención de las comunicaciones escritas, esta decisión se comunicará a los internos afectados y también a la autoridad judicial de que dependa si se trata de detenidos o presos, o al Juez de Vigilancia si se trata de penados. Cuando el idioma utilizado no pueda ser traducido en el establecimiento, se remitirá el escrito al centro directivo para su traducción y curso posterior.
+6.ª Las comunicaciones escritas entre los internos y su Abogado defensor o Procurador sólo podrán ser intervenidas por orden de la autoridad judicial.
+No obstante, cuando los internos tengan intervenidas las comunicaciones ordinarias y se dirijan por escrito a alguna persona manifestando que es su Abogado defensor o Procurador, dicha correspondencia se podrá intervenir, salvo cuando haya constancia expresa en el expediente del interno de que dicha persona es su Abogado o Procurador, así como de la dirección del mismo.
+7.ª La correspondencia entre los internos de distintos centros penitenciarios podrá ser intervenida mediante resolución motivada del Director y se cursará a través de la Dirección del establecimiento de origen. Efectuada dicha intervención se notificará al interno y se pondrá en conocimiento del Juez de Vigilancia. Estas intervenciones se limitarán exclusivamente a la correspondencia entre internos sin que afecte al resto de las comunicaciones escritas.
+
+## 47 | Artículo 47. Comunicaciones telefónicas. | from 2022-05-03
+1. Podrá autorizarse la comunicación telefónica de los internos en los siguientes casos:
+a) Cuando los familiares residan en localidades alejadas o no puedan desplazarse para visitar al interno.
+b) Cuando el interno haya de comunicar algún asunto importante a sus familiares, al Abogado defensor o a otras personas.
+2. El interno que, concurriendo los requisitos del apartado anterior, desee comunicar telefónicamente con otra persona, lo solicitará al Director del establecimiento.
+3. El Director, previa comprobación de los mencionados requisitos, autorizará, en su caso, la comunicación y señalará la hora en que deba celebrarse.
+4. Las comunicaciones telefónicas se efectuarán, en función de las circunstancias de cada establecimiento, garantizando una frecuencia mínima de cinco llamadas por semana; su duración vendrá determinada en las normas de régimen interior del centro penitenciario, no siendo inferior a cinco minutos. El importe de la llamada será satisfecho por el interno, salvo cuando se trate de la comunicación prevista en el artículo 41.3 de este reglamento.
+5. Salvo casos excepcionales, libremente apreciados por el Director del establecimiento, no se permitirán llamadas desde el exterior a los internos.
+6. Las comunicaciones telefónicas entre internos de distintos establecimientos podrán ser intervenidas mediante resolución motivada del Director en la forma y con los efectos previstos en la norma 7.ª del artículo 46.
+
+## 48 | Artículo 48. Comunicaciones con Abogados y Procuradores. | from 1996-05-25
+1. Las comunicaciones de los internos con sus Abogados defensores y con los Procuradores que los representen se celebrarán de acuerdo con las siguientes reglas:
+1.ª Se identificará al comunicante mediante la presentación del documento oficial que le acredite como Abogado o Procurador en ejercicio.
+2.ª El comunicante habrá de presentar además un volante de su respectivo Colegio, en el que conste expresamente su condición de defensor o de representante del interno en las causas que se siguieran contra el mismo o como consecuencia de las cuales estuviera cumpliendo condena. En los supuestos de terrorismo o de internos pertenecientes a bandas o grupos armados, el volante deberá ser expedido por la autoridad judicial que conozca de las correspondientes causas, sin perjuicio de lo dispuesto en el artículo 520 de la Ley de Enjuiciamiento Criminal.
+3.ª Estas comunicaciones se registrarán por orden cronológico en el libro correspondiente, consignándose el nombre y apellidos de los comunicantes del interno, el número de la causa y el tiempo de duración de la visita y se celebrarán en locutorios especiales, en los que quede asegurado que el control del funcionario encargado del servicio sea solamente visual.
+2. En las mismas condiciones señaladas en el apartado anterior, se autorizará la comunicación de los Abogados y Procuradores cuando, antes de personarse en la causa como defensores o representantes, hayan sido llamados expresamente por los internos a través de la Dirección del establecimiento o por los familiares de aquéllos, debiendo acreditarse dicho extremo mediante la presentación del volante del Colegio en el que conste tal circunstancia.
+3. Las comunicaciones de los internos con el Abogado defensor o con el Abogado expresamente llamado en relación con asuntos penales, así como con los Procuradores que los representen, no podrán ser suspendidas o intervenidas, en ningún caso, por decisión administrativa. La suspensión o la intervención de estas comunicaciones sólo podrá realizarse previa orden expresa de la autoridad judicial.
+4. Las comunicaciones con otros Letrados que no sean los mencionados en los apartados anteriores, cuya visita haya sido requerida por el interno, se celebrarán en los mismos locutorios especiales y se ajustarán a las normas generales del artículo 41. En el caso de que dichos letrados presenten autorización de la autoridad judicial correspondiente si el interno fuera un preventivo o del Juez de Vigilancia si se tratase de un penado, la comunicación se concederá en las condiciones prescritas en los anteriores apartados de este artículo.
+
+## 49 | Artículo 49. Comunicaciones con autoridades o profesionales. | from 1996-05-25
+1. La comunicación de las autoridades judiciales o de los miembros del Ministerio Fiscal con los internos se verificará a la hora que aquéllos estimen pertinente y en locales adecuados. Para la notificación de las resoluciones judiciales se autorizará la comunicación con cualesquiera funcionarios de la Administración de Justicia, que deberán acreditar su condición de tales y que son enviados por la autoridad judicial de la que dependen.
+2. Las comunicaciones orales y escritas de los internos con el Defensor del Pueblo o sus Adjuntos o delegados o con instituciones análogas de las Comunidades Autónomas, Autoridades judiciales y miembros del Ministerio Fiscal no podrán ser suspendidas, ni ser objeto de intervención o restricción administrativa de ningún tipo.
+3. Los internos extranjeros podrán comunicar, en locales apropiados, con los representantes diplomáticos o consulares de su país, o con las personas que las respectivas Embajadas o Consulados indiquen, previa autorización del Director del Establecimiento, y con aplicación en todo caso de las normas generales establecidas sobre número de comunicaciones y requisitos de las mismas en el artículo 41.
+4. A los súbditos de países que no tengan representante diplomático o consular, así como a los refugiados y a los apátridas, les serán concedidas comunicaciones en las mismas condiciones con el representante del Estado que se haya hecho cargo de sus intereses o con la Autoridad nacional o internacional que tenga por misión protegerlos, o con las personas en quienes aquéllos deleguen.
+5. Los Notarios, Médicos, Ministros de Culto y otros profesionales acreditados, cuya presencia haya sido solicitada por algún interno por conducto de la Dirección del Establecimiento para la realización de las funciones propias de su respectiva profesión, podrán ser autorizados para comunicar con aquél en local apropiado.
+
+## 50 | Artículo 50. Paquetes y encargos. | from 1996-05-25
+1. En todos los Establecimientos existirá una dependencia para la recogida, control y registro de los paquetes destinados a los internos o que éstos envíen al exterior. El Consejo de Dirección acordará los días y horas de recepción y recogida de paquetes, tanto de entrada como de salida.
+2. Todos los paquetes deberán ser entregados personalmente en la dependencia habilitada al efecto.
+3. La recepción de paquetes dirigidos a los internos se llevará a cabo previa comprobación por el funcionario del documento de identidad de quien lo deposita, a quien se pedirá relación detallada del contenido, registrando en el Libro correspondiente tanto el nombre del interno destinatario como el nombre, domicilio y número del documento de identidad de quien lo entrega. Una vez practicada la anotación, se procederá a un minucioso registro de todos los elementos integrantes de su contenido, así como a controlar las condiciones higiénicas de los objetos que reciba el interno y demás elementos. De la misma forma se controlará el contenido de los paquetes de salida antes de entregarlos al destinatario en el exterior. En ambos casos, se procederá, respecto de los objetos no autorizados, en la forma prescrita en el artículo siguiente.
+4. Una vez distribuidos en las diferentes dependencias, el funcionario encargado de este servicio procederá a hacer entrega de los paquetes o envíos a los internos, que firmarán el recibí correspondiente.
+5. El número de paquetes que pueden recibir los internos es de dos al mes, salvo en los Establecimientos o departamentos de régimen cerrado, que será de uno al mes. El peso de cada paquete no excederá de cinco kilogramos, no computándose dentro de dicho peso máximo los libros y publicaciones, ni tampoco la ropa.
+
+## 95 | Artículo 95. Traslado de penados a departamentos de régimen cerrado. | from 1996-05-25
+1. El traslado de un penado desde un Establecimiento de régimen ordinario o abierto a un Establecimiento de régimen cerrado o a uno de los departamentos especiales contemplados en este Capítulo, competerá al Centro Directivo mediante resolución motivada, previa propuesta razonada de la Junta de Tratamiento contenida en el ejemplar de clasificación o, en su caso, en el de regresión de grado. De este acuerdo se dará conocimiento al Juez de Vigilancia Penitenciaria dentro de las setenta y dos horas siguientes a su adopción.
+2. En el mismo plazo, se notificará al penado dicha resolución, mediante entrega de copia de la misma, con expresión del recurso que puede interponer ante el Juez de Vigilancia, conforme a lo dispuesto en el artículo 76.2, f) de la Ley Orgánica General Penitenciaria.
+3. Mediando motín, agresión física con arma u objeto peligroso, toma de rehenes o intento violento de evasión, el traslado del penado a un Establecimiento de régimen cerrado podrá acordarse por el Centro Directivo, aunque no se haya producido resolución clasificatoria en primer grado, que, en todo caso, deberá efectuarse dentro de los catorce días siguientes, dando cuenta inmediatamente del traslado al Juez de Vigilancia.
+
+## 97 | Artículo 97. Preventivos en régimen cerrado. | from 1996-05-25
+1. El acuerdo de la Junta de Tratamiento a que se refiere el apartado 2 del artículo anterior, requerirá, al menos, los informes razonados del Jefe de Servicios y del Equipo Técnico y será siempre motivado.
+2. El acuerdo se notificará al interno, mediante entrega de copia del mismo, dentro de las veinticuatro horas siguientes a su adopción, con expresión del derecho de acudir al Juez de Vigilancia, conforme a lo establecido en el artículo 76.2, g) de la Ley Orgánica General Penitenciaria. Igualmente, dentro de las setenta y dos horas siguientes a su adopción, se dará conocimiento al Juez de Vigilancia, mediante remisión del contenido literal del acuerdo y de los preceptivos informes en que se fundamenta. Si el acuerdo implica el traslado a otro Establecimiento penitenciario, se comunicará dicha medida al Juez de Vigilancia y a la Autoridad judicial de la que dependa el interno, sin perjuicio de su ejecución inmediata.
+3. En los supuestos previstos en el artículo 95.3, se procederá al traslado por el Centro Directivo como se indica en dicho precepto, poniéndolo en conocimiento tanto de la Autoridad judicial de que dependa el interno, como del Juez de Vigilancia correspondiente.
+
+## 98 | Artículo 98. Revisión del acuerdo. | from 1996-05-25
+1. La permanencia de los detenidos y presos en el régimen cerrado será por el tiempo necesario, hasta que desaparezcan o disminuyan significativamente las razones o circunstancias que sirvieron de fundamento para su aplicación.
+2. En todo caso, la revisión del acuerdo a que se refiere el artículo anterior, no podrá demorarse más de tres meses, previa emisión de los preceptivos informes.
+
+## 101 | Artículo 101. Grados de clasificación. | from 1996-05-25
+1. La clasificación en segundo grado implica la aplicación de las normas correspondientes al régimen ordinario de los Establecimientos.
+2. El tercer grado determina la aplicación del régimen abierto en cualquiera de sus modalidades.
+3. El primer grado determina la aplicación de las normas del régimen cerrado.
+
+## 103 | Artículo 103. Procedimiento de clasificación inicial. | from 1996-05-25
+1. La propuesta de clasificación inicial penitenciaria se formulará por las Juntas de Tratamiento, previo estudio del interno.
+2. La propuesta se formulará en el impreso normalizado aprobado por el Centro Directivo en el plazo máximo de dos meses desde la recepción en el Establecimiento del testimonio de la sentencia.
+3. El protocolo de clasificación penitenciaria contendrá la propuesta razonada de grado y el programa individualizado de tratamiento, en el que se dará cobertura a las necesidades y carencias detectadas en el interno en los ámbitos señalados en el artículo 20.2 de este Reglamento. En el programa se señalarán expresamente los destinos, actividades, programas educativos, trabajo y actividades ocupacionales o de otro tipo que deba seguir el interno.
+4. La resolución sobre la propuesta de clasificación penitenciaria se dictará, de forma escrita y motivada, por el Centro Directivo en el plazo máximo de dos meses desde su recepción.
+5. La resolución de clasificación inicial se notificará al interno interesado, indicándole en la notificación que, de no estar conforme con la misma, puede acudir en vía de recurso ante el Juez de Vigilancia.
+6. El Centro Directivo podrá ampliar el plazo para dictar la resolución de clasificación inicial hasta un máximo de dos meses más, para la mejor observación de la conducta y la consolidación de los factores positivos del interno.
+7. Cuando se trate de penados con condenas de hasta un año, la propuesta de clasificación inicial formulada por la Junta de Tratamiento, adoptada por acuerdo unánime de sus miembros, tendrá la consideración de resolución de clasificación inicial a todos los efectos, salvo cuando se haya propuesto la clasificación en primer grado de tratamiento, en cuyo caso la resolución corresponderá al Centro Directivo.
+8. En este supuesto, el acuerdo unánime de la Junta de Tratamiento de clasificación inicial en segundo o tercer grado se notificará al interno, que podrá ejercitar la impugnación referida en el apartado 5 de este artículo y se remitirá al Centro Directivo.
+9. Si la propuesta de la Junta de Tratamiento de clasificación en segundo o tercer grado a que se refieren los apartados anteriores no fuese unánime, la misma se remitirá al Centro Directivo para la resolución que proceda conforme a lo establecido en los otros apartados de este artículo.
+
+## 105 | Artículo 105. Revisión de la clasificación inicial. | from 1996-05-25
+1. Cada seis meses como máximo, los internos deberán ser estudiados individualmente para evaluar y reconsiderar, en su caso, todos los aspectos establecidos en el modelo individualizado de tratamiento al formular su propuesta de clasificación inicial.
+2. Cuando la Junta de Tratamiento no considere oportuno proponer al Centro Directivo cambio en el grado asignado, se notificará la decisión motivada al interno, que podrá solicitar la remisión del correspondiente informe al Centro Directivo para que resuelva lo procedente sobre el mantenimiento o el cambio de grado. La resolución del Centro Directivo se notificará al interno con indicación del derecho de acudir en vía de recurso ante el Juez de Vigilancia.
+3. Cuando una misma Junta reitere por segunda vez la clasificación de primer grado, el interno podrá solicitar que su próxima propuesta de clasificación se haga por la Central Penitenciaria de Observación. El mismo derecho le corresponderá cuando, encontrándose en segundo grado y concurriendo la misma circunstancia, haya alcanzado la mitad del cumplimiento de la condena.
+
+## 107 | Artículo 107. Notificación al Ministerio Fiscal. | from 1996-05-25
+Todas las resoluciones de clasificación o progresión a tercer grado adoptadas por el Centro Directivo o por acuerdo unánime de la Junta de Tratamiento según lo previsto en el artículo 103.7, se notificarán, junto con el informe de la Junta de Tratamiento, al Ministerio Fiscal dentro de los tres días hábiles siguientes a la fecha de su adopción.
+
+## 154 | Artículo 154. Permisos ordinarios. | from 1996-05-25
+1. Se podrán conceder, previo informe preceptivo del Equipo Técnico, permisos de salida ordinarios de hasta siete días de duración como preparación para la vida en libertad, hasta un total de treinta y seis o cuarenta y ocho días por año a los condenados clasificados en segundo o tercer grado respectivamente, siempre que hayan extinguido la cuarta parte de la condena o condenas y no observen mala conducta.
+2. Los límites máximos anuales de treinta y seis y cuarenta y ocho días de permisos antes señalados, se distribuirán, como regla general, en los dos semestres naturales de cada año, concediendo en cada uno de ellos hasta dieciocho y veinticuatro días, respectivamente.
+3. Dentro de los indicados límites no se computarán las salidas de fin de semana propias del régimen abierto ni las salidas programadas que se regulan en el artículo 114 de este Reglamento, ni los permisos extraordinarios regulados en el artículo siguiente.
+
+## 155 | Artículo 155. Permisos extraordinarios. | from 1996-05-25
+1. En caso de fallecimiento o enfermedad grave de los padres, cónyuge, hijos, hermanos y otras personas íntimamente vinculadas con los internos o de alumbramiento de la esposa o persona con la que el recluso se halle ligado por similar relación de afectividad, así como por importantes y comprobados motivos de análoga naturaleza, se concederán, con las medidas de seguridad adecuadas en su caso, permisos de salida extraordinarios, salvo que concurran circunstancias excepcionales que lo impidan.
+2. La duración de cada permiso extraordinario vendrá determinada por su finalidad y no podrá exceder del límite fijado en el artículo anterior para los permisos ordinarios.
+3. Cuando se trate de internos clasificados en primer grado será necesaria la autorización expresa del Juez de Vigilancia.
+4. Se podrán conceder, con las medidas de seguridad adecuadas en su caso y previo informe médico, permisos extraordinarios de salida de hasta doce horas de duración para consulta ambulatoria extrapenitenciaria de los penados clasificados en segundo o tercer grado, así como permisos extraordinarios de hasta dos días de duración cuando los mismos deban ingresar en un hospital extrapenitenciario. En este último caso, si el interno tuviera que permanecer ingresado más de dos días, la prolongación del permiso por el tiempo necesario deberá ser autorizada por el Juez de Vigilancia cuando se trate de penados clasificados en segundo grado o por el Centro Directivo para los clasificados en tercer grado.
+5. Los permisos a que se refiere el apartado anterior no estarán sometidos, en general, a control ni custodia del interno cuando se trate de penados clasificados en tercer grado y podrán concederse en régimen de autogobierno para los penados clasificados en segundo grado que disfruten habitualmente de permisos ordinarios de salida.
+
+## 158 | Artículo 158. Compatibilidad de permisos ordinarios y extraordinarios. | from 1996-05-25
+1. La concesión de un permiso extraordinario no excluye la de los ordinarios de los internos clasificados en segundo o tercer grado de tratamiento.
+2. En ningún caso se concederá un permiso extraordinario cuando el supuesto de hecho o las circunstancias concurrentes permitan su tramitación como permiso ordinario.
+
+## 159 | Artículo 159. Permisos de salida de preventivos. | from 1996-05-25
+Los permisos de salida regulados en este Capítulo podrán ser concedidos a internos preventivos, previa aprobación, en cada caso, de la Autoridad judicial correspondiente.
+
+## 161 | Artículo 161. Concesión. | from 1996-05-25
+1. Si la Junta de Tratamiento acuerda conceder el permiso solicitado por el interno, elevará dicho acuerdo, junto con el informe del Equipo Técnico, al Juez de Vigilancia o al Centro Directivo, según se trate de internos clasificados en segundo o tercer grado de tratamiento, respectivamente, para la autorización correspondiente.
+2. Los permisos ordinarios a penados de hasta dos días de duración serán autorizados por el Centro Directivo.
+3. Cuando se trate de internos preventivos será necesaria, en todo caso, la autorización expresa de la Autoridad judicial a cuya disposición se encuentre el interno.
+4. En los supuestos de urgencia, el permiso extraordinario podrá ser autorizado por el Director del Establecimiento, previa consulta al Centro Directivo si hubiere lugar a ello, y sin perjuicio de comunicar a la Junta de Tratamiento la autorización concedida.
+
+## 188 | Artículo 188. Régimen de los Establecimientos o Unidades Psiquiátricas. | from 1996-05-25
+1. La separación en los distintos departamentos de que consten los Establecimientos o Unidades se hará en atención a las necesidades asistenciales de cada paciente.
+2. Las restricciones a la libertad personal del paciente deben limitarse a las que sean necesarias en función del estado de salud de aquél o del éxito del tratamiento.
+3. El empleo de medios coercitivos es una medida excepcional, que sólo podrá ser admitida por indicación del facultativo y durante el tiempo mínimo imprescindible previo al efecto del tratamiento farmacológico que esté indicado, debiéndose respetar, en todo momento, la dignidad de la persona. Incluso en los supuestos de que médicamente se considere que no hay alternativa alguna a la aplicación de los medios expresados, la medida debe ser puntualmente puesta en conocimiento de la Autoridad judicial de la que dependa el paciente, dándose traslado documental de su prescripción médica.
+4. Las disposiciones de régimen disciplinario contenidas en este Reglamento no serán de aplicación a los pacientes internados en estas instituciones.
+
+## 232 | Artículo 232. Principios de la potestad disciplinaria. | from 1996-05-25
+1. La potestad disciplinaria se ejercerá por la Comisión Disciplinaria, sin perjuicio de las atribuciones del Director para la imposición de sanciones por faltas leves, de acuerdo con los principios establecidos en la Constitución y en la Ley Orgánica General Penitenciaria, así como en el Título IX de la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común y en este Reglamento.
+2. En los términos establecidos en este Reglamento, las sanciones impuestas podrán ser reducidas o revocadas y, si se trata de sanciones de aislamiento, podrá suspenderse su efectividad o aplazarse su ejecución.
+3. Queda prohibida la aplicación analógica.
+4. Aquellos hechos que pudiesen ser constitutivos de delito podrán ser también sancionados disciplinariamente cuando el fundamento de la sanción sea la seguridad y el buen orden regimental. En estos casos, de conformidad con lo dispuesto en el artículo 284 de la Ley de Enjuiciamiento Criminal, los hechos serán puestos en conocimiento del Ministerio Fiscal y de la Autoridad judicial competente, previa realización, en su caso, de las diligencias de prevención que se consideren necesarias.
+
+## 233 | Artículo 233. Correlación de infracciones y sanciones. | from 1996-05-25
+1. Por la comisión de las faltas muy graves, tipificadas en el artículo 108 del Reglamento Penitenciario aprobado por Real Decreto 1201/1981, de 8 de mayo, podrán imponerse las siguientes sanciones:
+a) Sanción de aislamiento en celda de seis a catorce días de duración, siempre que se haya manifestado una evidente agresividad o violencia por parte del interno o cuando éste reiterada y gravemente altere la normal convivencia del Centro.
+b) Sanción de aislamiento de hasta siete fines de semana.
+2. Por la comisión de las faltas graves, tipificadas en el artículo 109 del Reglamento Penitenciario aprobado por el Real Decreto 1201/1981, de 8 de mayo, podrán imponerse las siguientes sanciones:
+a) Sanción de aislamiento en celda de lunes a viernes por tiempo igual o inferior a cinco días, siempre que concurran los requisitos de la letra a) del apartado anterior.
+b) Las restantes faltas graves se sancionarán con privación de permisos de salida por tiempo igual o inferior a dos meses, limitación de las comunicaciones orales al mínimo tiempo previsto reglamentariamente durante un mes como máximo o privación de paseos y actos recreativos comunes desde tres días hasta un mes como máximo.
+3. Las faltas leves tipificadas en el artículo 110 del Reglamento Penitenciario aprobado por el Real Decreto 1201/1981, de 8 de mayo, sólo podrán corregirse con privación de paseos y actos recreativos comunes de hasta tres días de duración y con amonestación.
+
+## 235 | Artículo 235. Repetición de la infracción. | from 1996-05-25
+1. Conforme a lo establecido en el artículo 42.3 de la Ley Orgánica General Penitenciaria, en los casos de repetición de la infracción, las sanciones podrán incrementarse en la mitad de su máximo.
+2. A tales efectos, habrá repetición de la infracción cuando al interno responsable de la falta disciplinaria se le hubiese impuesto con anterioridad otra u otras sanciones firmes por infracciones graves o muy graves y las correspondientes anotaciones en su expediente no hubiesen sido canceladas.
+
+## 236 | Artículo 236. Concurso de infracciones. | from 1996-05-25
+1. Al culpable de dos o más faltas enjuiciadas en el mismo expediente, se le impondrán las sanciones correspondientes a todas ellas para su cumplimiento simultáneo si fuera posible y, no siéndolo, se cumplirán por el orden de su respectiva gravedad o duración.
+2. En este último supuesto, el máximo de cumplimiento no podrá exceder nunca del triplo del tiempo correspondiente a la sanción más grave, ni de cuarenta y dos días consecutivos en caso de aislamiento en celda.
+3. Cuando en los supuestos de cumplimiento sucesivo de sanciones de aislamiento en celda, éstas superen, en su conjunto, los catorce días de aislamiento, deberán ser aprobadas todas ellas por el Juez de Vigilancia Penitenciaria, según lo dispuesto en el artículo 76.2, d), de la Ley Orgánica General Penitenciaria.
+4. Cuando un mismo hecho sea constitutivo de dos o más faltas o cuando una de ellas constituya medio necesario para la comisión de otra, se aplicará, en su límite máximo, la sanción correspondiente a la falta más grave, salvo que la suma de las sanciones que procedan castigando independientemente las infracciones cometidas resulte de menor gravedad, en cuyo caso se aplicarán éstas.
+
+## 237 | Artículo 237. Infracción continuada. | from 1996-05-25
+1. Será sancionable como infracción continuada la realización de una pluralidad de acciones u omisiones que infrinjan el mismo o semejante precepto, en ejecución de un plan preconcebido o aprovechando idéntica ocasión.
+2. En estos casos, se impondrá la sanción correspondiente a la infracción más grave en su límite máximo.
+
+## 242 | Artículo 242. Nombramiento de Instructor y pliego de cargos. | from 1996-05-25
+1. El Director nombrará Instructor al funcionario que estime conveniente, excluyendo al que haya practicado la información previa y a los que puedan estar implicados en los hechos.
+2. El Instructor del expediente disciplinario, a la vista de los indicios que se desprendan de los escritos mencionados en el artículo anterior, formulará pliego de cargos dirigido al interno cuya conducta sea presuntamente constitutiva de falta disciplinaria, en el cual se hará constar lo siguiente:
+a) Identificación de la persona imputada.
+b) Forma de iniciación del procedimiento.
+c) Número de identificación del Instructor y puesto de trabajo que ocupa.
+d) Órgano competente para la resolución del expediente y norma que le atribuye tal competencia.
+e) Relación circunstanciada de los hechos imputados.
+f) Calificación jurídica de tales hechos, indicando el apartado concreto del artículo del Reglamento Penitenciario aprobado por Real Decreto 1201/1981, de 8 de mayo, en el que puedan estar comprendidos, así como las sanciones que, en su caso, se podrían imponer con la misma indicación del precepto aplicable de dicho Reglamento.
+g) Medidas cautelares que se hayan acordado, sin perjuicio de las que puedan adoptarse durante el procedimiento de conformidad con lo dispuesto en el artículo 243.
+h) Indicación de que el interno dispone de tres días hábiles desde el momento de su recepción para presentar pliego de descargos por escrito o para comparecer ante el Instructor y alegar verbalmente, sin perjuicio del derecho que le asiste a presentar alegaciones y aportar documentos y otros elementos de juicio en cualquier momento del procedimiento anterior al trámite de audiencia. El interno podrá alegar todo aquello que considere oportuno sobre los cargos formulados, proponiendo las pruebas que estime conveniente para su defensa.
+i) Indicación de que el interno puede asesorarse por letrado, funcionario o por cualquier persona que designe durante la tramitación del expediente y para la redacción del pliego de descargos.
+j) Posibilidad de asistirse de un funcionario o interno como intérprete si se trata de un interno extranjero que desconozca el castellano.
+k) Fecha y firma del Instructor del expediente.
+
+## 246 | Artículo 246. Resolución. | from 1996-05-25
+1. La Comisión Disciplinaria, en la primera sesión ordinaria que celebre o en sesión extraordinaria convocada al efecto, escuchará las alegaciones verbales que, en su caso, pueda formular el interno, y, acto seguido, declarará la no existencia de infracción o responsabilidad o impondrá motivadamente la sanción correspondiente a los hechos declarados probados.
+2. El acuerdo deberá dictarse en el plazo máximo de tres meses desde la iniciación del procedimiento disciplinario. Se entenderá caducado el procedimiento disciplinario y se procederá al archivo de las actuaciones, de oficio o a solicitud del interesado, cuando, una vez vencido el plazo señalado en este apartado para dictar resolución o, en el supuesto del procedimiento abreviado, el señalado en el artículo 251.1, ésta no se adoptase en el plazo de los treinta días siguientes, siempre que la demora no fuera imputable al interesado, así como cuando durante la tramitación se produzca la excarcelación por la libertad definitiva o provisional del presunto infractor.
+3. El Instructor del expediente no podrá participar en las deliberaciones de la Comisión Disciplinaria ni podrá tomar parte en las votaciones sobre los expedientes que haya instruido. También quedan excluidos de éstas aquellos miembros del citado órgano que, en su caso, hubieran tenido participación en los hechos o hubieran practicado actuaciones determinantes para la iniciación del expediente disciplinario.
+4. Antes de dictar la resolución, la Comisión Disciplinaria podrá decidir la realización por el Instructor de las actuaciones y pruebas complementarias indispensables para resolver el procedimiento. En este caso, antes de elevar nuevamente el expediente a la Comisión Disciplinaria, el Instructor pondrá de manifiesto al interno lo actuado y le entregará copia de la nueva propuesta, con indicación del derecho a alegar a que se refiere el artículo 245.
+
+## 248 | Artículo 248. Notificación. | from 1996-05-25
+La notificación del acuerdo sancionador deberá cursarse en el mismo día o al siguiente de ser adoptado, dando lectura íntegra de aquél y entregando copia al interno sancionado en la que se contendrán los siguientes extremos:
+a) Texto íntegro del acuerdo.
+b) Indicación de que contra el mismo puede interponerse recurso ante el Juez de Vigilancia, verbalmente en el mismo acto de la notificación o por escrito dentro de los cinco días hábiles siguientes a la misma, reproduciendo, en su caso, el recurrente la proposición de aquellas pruebas cuya práctica le hubiese sido denegada.
+c) Fecha de la notificación y de su entrega al interno.
+
+## 251 | Artículo 251. Procedimiento abreviado. | from 1996-05-25
+1. Cuando el Director considere que existen elementos de juicio suficientes para calificar la infracción como falta leve, se tramitará el procedimiento abreviado, que deberá resolverse en el plazo máximo de un mes desde que se inició, con arreglo a las siguientes normas:
+a) El parte del funcionario, que operará como pliego de cargos, se comunicará al Jefe de Servicios y, simultáneamente, se notificará al presunto infractor.
+b) En el plazo de diez días, a partir de la comunicación y notificación del pliego de cargos, el Jefe de Servicios y el interno expedientado efectuarán, respectivamente, la aportación de cuantas alegaciones, documentos o informaciones estimen convenientes y, en su caso, la proposición y práctica de la prueba.
+c) Transcurrido dicho plazo, el Director dictará resolución, con el contenido expresado en el artículo 247, imponiendo, en su caso, la sanción que proceda.
+2. Cuando el Jefe de Servicios aprecie que los hechos pueden ser constitutivos de infracción muy grave o grave, acordará que el expediente continúe tramitándose por el procedimiento general, promoviendo el cumplimiento de lo dispuesto en los artículos 242 a 245.
+3. El acuerdo a que se refiere el apartado anterior se notificará a los interesados para que, en el plazo de cinco días hábiles, aleguen y propongan pruebas adicionales si lo estiman conveniente.
+
+## 252 | Artículo 252. Efectos del acuerdo sancionador. | from 1996-05-25
+1. Los acuerdos sancionadores no serán ejecutivos en tanto no haya sido resuelto el recurso interpuesto por el interno ante el Juez de Vigilancia o, en caso de que no se haya interpuesto, hasta que haya transcurrido el plazo para su impugnación.
+2. No obstante, conforme a lo establecido en el artículo 44.3 de la Ley Orgánica General Penitenciaria, cuando se trate de actos de indisciplina grave y la Comisión Disciplinaria estime que el cumplimiento de la sanción no puede demorarse, las sanciones impuestas serán inmediatamente ejecutadas, siempre que correspondan a los actos de indisciplina grave tipificados en las letras a), b), c), d), e) y f) del artículo 108 del Reglamento Penitenciario aprobado por Real Decreto 1201/1981, de 8 de mayo.
+3. Contra el acuerdo de ejecución inmediata de la sanción, el interno podrá acudir en vía de queja ante el Juez de Vigilancia, con independencia de la tramitación del recurso interpuesto. La tramitación de la queja y del recurso tendrá carácter urgente y preferente cuando la sanción de ejecución inmediata impuesta sea la de aislamiento en celda, en cuyo caso se procederá a su notificación inmediata al Juez de Vigilancia.
+
+## 253 | Artículo 253. Ejecución de las sanciones de aislamiento en celda. | from 1996-05-25
+1. Las sanciones de aislamiento en celda de duración superior a catorce días no serán en ningún caso ejecutivas hasta su aprobación por el Juez de Vigilancia.
+2. No obstante, en los supuestos previstos en el artículo 236.3, la Comisión Disciplinaria podrá acordar la ejecución inmediata de las sanciones de aislamiento en celda, cuya duración acumulada no supere los catorce días, siempre que concurran los requisitos establecidos en el apartado 2 del artículo anterior y sin perjuicio de que todas las sanciones impuestas deban ser aprobadas por el Juez de Vigilancia.
+
+## 254 | Artículo 254. Cumplimiento de las sanciones de aislamiento. | from 1996-05-25
+1. Las sanciones de aislamiento se cumplirán con informe previo y reconocimiento del Médico del Establecimiento, quien vigilará diariamente al interno mientras permanezca en esa situación, informando al Director sobre su estado de salud física y mental y, en su caso, sobre la necesidad de suspender o modificar la sanción impuesta.
+2. En los casos de enfermedad del sancionado se aplazará la efectividad de la sanción de aislamiento hasta que el interno sea dado de alta.
+3. No se aplicará esta sanción a las mujeres gestantes y a las mujeres hasta seis meses después de la terminación del embarazo, a las madres lactantes y a las que tuvieran hijos consigo.
+4. El aislamiento se cumplirá en el compartimento que habitualmente ocupe el interno, y, en los supuestos de que lo comparta con otros o por su propia seguridad o por el buen orden del Establecimiento, pasará a uno individual de semejantes medidas y condiciones.
+5. El recluso internado en celda disfrutará de dos horas diarias de paseo en solitario y, durante el cumplimiento de la sanción, no podrá recibir paquetes del exterior ni adquirir productos del Economato, salvo los autorizados expresamente por el Director.
+
+## 255 | Artículo 255. Suspensión de la efectividad de las sanciones de aislamiento. | from 1996-05-25
+1. Al amparo de lo dispuesto en el artículo 43.2 de la Ley Orgánica General Penitenciaria, siempre que las circunstancias lo aconsejen, la Comisión Disciplinaria, de oficio o a propuesta de la Junta de Tratamiento, podrá acordar motivadamente la suspensión de la efectividad de las sanciones de aislamiento impuestas.
+2. Si la Comisión Disciplinaria, en atención a los fines de reeducación y reinserción social o a las circunstancias personales del interno, no hubiese estimado oportuno levantar la suspensión de la efectividad durante el plazo de tres meses, de oficio o a solicitud del interno, aplicará la reducción de la sanción prevista en el apartado 1 del artículo siguiente. El tiempo de suspensión de la efectividad de la sanción de aislamiento se computará a efectos de cancelación de la sanción reducida.
+3. La suspensión de la efectividad de las sanciones de aislamiento que hayan sido confirmadas total o parcialmente, directamente o en vía de recurso, por el Juez de Vigilancia requerirá la autorización de éste.
+
+## 256 | Artículo 256. Reducción y revocación de sanciones. | from 1996-05-25
+1. Conforme a lo dispuesto en el artículo 42.6 de la Ley Orgánica General Penitenciaria, las sanciones impuestas y sus plazos de cancelación podrán reducirse, atendiendo a los fines de reeducación y de reinserción social, por decisión motivada de la Comisión Disciplinaria, de oficio o a propuesta de la Junta de Tratamiento. La reducción consistirá en la minoración de la gravedad de la sanción impuesta.
+2. Cuando se advierta error en la aplicación de una sanción que no haya sido recurrida ante el Juez de Vigilancia, la Comisión Disciplinaria efectuará una nueva calificación de la infracción, siempre que no implique una sanción superior a la impuesta, procediendo a su reducción o sustitución o, en caso de que no proceda sanción alguna, la revocará levantando inmediatamente el castigo y cancelará automáticamente su anotación.
+3. La revocación o reducción de sanciones no podrá efectuarse sin autorización del Juez de Vigilancia cuando éste haya intervenido en su imposición, directamente o en vía de recurso.
+
+## 258 | Artículo 258. Plazos de prescripción de infracciones y sanciones. | from 1996-05-25
+1. Las faltas disciplinarias muy graves prescribirán a los tres años, las graves a los dos años y las leves a los seis meses, desde la fecha en que se hubiese cometido la infracción.
+2. La prescripción de las faltas se interrumpirá desde que se hubiese iniciado, con conocimiento del interesado, el procedimiento sancionador, reanudándose el cómputo de los plazos de prescripción si el expediente disciplinario estuviera paralizado durante más de un mes por causa no imputable al presunto infractor.
+3. Las sanciones impuestas por faltas muy graves y graves prescribirán en los mismos plazos señalados en el apartado 1 y las impuestas por faltas leves en el plazo de un año, que comenzarán a correr desde el día siguiente a aquel en que adquiera firmeza administrativa el acuerdo sancionador o, en su caso, desde que se levante el aplazamiento de la ejecución o la suspensión de la efectividad o desde que se interrumpa el cumplimiento de la sanción si el mismo hubiese ya comenzado.
+
+## 259 | Artículo 259. Extinción automática de sanciones. | from 1996-05-25
+Cuando un interno reingrese en un Centro Penitenciario se declararán extinguidas automáticamente la sanción o sanciones que hubiesen sido impuestas en un ingreso anterior y que hubiesen quedado incumplidas total o parcialmente por la libertad provisional o definitiva del interno, aunque no hayan transcurrido los plazos establecidos para la prescripción.
+
+## 260 | Artículo 260. Cancelación de anotaciones relativas a sanciones. | from 1996-05-25
+1. Serán canceladas, de oficio o a instancia de parte, las anotaciones de las sanciones disciplinarias que obren en el expediente personal de los internos, cuando concurran los siguientes requisitos:
+a) Transcurso de seis meses para las faltas muy graves, tres meses para las graves y un mes para las leves, a contar desde el cumplimiento de la sanción.
+b) Que durante dichos plazos no haya incurrido el interno en nueva falta disciplinaria muy grave o grave.
+2. También se cancelarán, de oficio o a instancia de parte, en el momento en que se produzca la excarcelación por la libertad provisional o definitiva del interno, las anotaciones de sanciones disciplinarias extinguidas automáticamente a que se refiere el artículo anterior.
+3. Cuando fueren dos o más las faltas sancionadas en un mismo acto administrativo o sus plazos de cancelación corrieran simultáneamente, el cómputo se hará de forma conjunta, fijándose como fecha para su inicio la del cumplimiento de la sanción más reciente y tomándose como duración del plazo el que corresponda a la más grave de las infracciones a cancelar, transcurrido el cual se cancelarán todas las anotaciones pendientes en un solo acto.
+4. En los casos de no cumplimiento de la sanción por razones médicas o de otro orden no imputables al interno, los plazos de cancelación comenzarán a contarse desde la fecha en que aquélla pudo haberse cumplido. Asimismo, en los casos del artículo 257, el plazo de cancelación comenzará a computarse desde la fecha en que la sanción quedó cumplida, por el abono de sanciones rectificadas en vía de recurso o reducidas o revocadas conforme a lo establecido en este Reglamento.
+5. Dichos plazos no se interrumpirán por la interposición de recurso contra una nueva sanción disciplinaria, cancelándose las anteriores si transcurren sus plazos de cancelación antes de que la recurrida adquiera firmeza.
+
+## 261 | Artículo 261. Reducción de los plazos de cancelación. | from 1996-05-25
+Los plazos de cancelación podrán ser acortados hasta la mitad de su duración si, con posterioridad a la sanción y antes de completarse dichos plazos, el interno obtuviere alguna recompensa de las previstas en el artículo 263 de este Reglamento.

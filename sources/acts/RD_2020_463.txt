@@ -1,0 +1,8 @@
+# BOE-A-2020-3692 | Real Decreto 463/2020, de 14 de marzo, por el que se declara el estado de alarma para la gestión de la situación de crisis sanitaria ocasionada por el COVID-19.
+# as in force on 2026-12-29; last update of the source: 20251220; NOT IN FORCE: vigencia_agotada
+
+## da-4 | Disposición adicional cuarta. Suspensión de plazos de prescripción y caducidad. | from 2020-05-23
+Los plazos de prescripción y caducidad de cualesquiera acciones y derechos quedarán suspendidos durante el plazo de vigencia del estado de alarma y, en su caso, de las prórrogas que se adoptaren.
+
+## df-3 | Disposición final tercera. Entrada en vigor. | from 2020-03-14
+El presente real decreto entrará en vigor en el momento de su publicación en el «Boletín Oficial del Estado».

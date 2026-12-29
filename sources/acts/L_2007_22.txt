@@ -1,0 +1,100 @@
+# BOE-A-2007-13411 | Ley 22/2007, de 11 de julio, sobre comercialización a distancia de servicios financieros destinados a los consumidores.
+# as in force on 2026-12-29; last update of the source: 20261125
+
+## 2 | Artículo 2. Ámbito subjetivo de aplicación. | from 2007-10-12
+1. Esta Ley se aplicará a los contratos de servicios financieros prestados a distancia por las entidades de crédito, las empresas de servicios de inversión, las entidades aseguradoras, las sociedades gestoras de instituciones de inversión colectiva, las entidades gestoras de fondos de pensiones, los mediadores de seguros, las sociedades gestoras de entidades de capital riesgo y cualesquiera otras que presten servicios financieros, así como las sucursales en España de entidades extranjeras de la misma naturaleza, que figuren inscritas en alguno de los registros administrativos de entidades a cargo del Banco de España, la Comisión Nacional del Mercado de Valores y la Dirección General de Seguros y Fondos de Pensiones, o, en su caso, de las Comunidades Autónomas, cuando se trate de determinadas empresas aseguradoras.
+2. En el caso de servicios financieros prestados por sujetos distintos de los mencionados en el apartado precedente, esta Ley se aplicará a los proveedores de los mismos establecidos en España y a los que se ofrezcan a través de un establecimiento permanente situado en España.
+A los efectos de esta Ley, se entenderá que un proveedor de servicios está establecido en España u opera mediante un establecimiento permanente situado en territorio español cuando se den las circunstancias y presunciones previstas en el artículo 2 de la Ley 34/2002, de 11 de julio, de servicios de la sociedad de la información y de comercio electrónico.
+3. Las disposiciones de esta Ley se aplicarán igualmente cuando la contratación a distancia se lleve a cabo con la participación de uno o varios intermediarios.
+4. Esta Ley, teniendo en consideración lo dispuesto en el artículo 3 de la Ley 34/2002, también se aplicará a los proveedores de servicios establecidos en otro Estado miembro de la Unión Europea o del Espacio Económico Europeo cuando el destinatario de los servicios radique en España y resulten afectadas las siguientes materias:
+a) Emisión de publicidad por instituciones de inversión colectiva.
+b) Actividad de seguro directo realizada en régimen de derecho de establecimiento o en régimen de libre prestación de servicios.
+c) Obligaciones nacidas de los contratos celebrados por personas que tengan la condición de consumidores.
+d) Régimen de elección por las partes contratantes de la legislación aplicable a su contrato.
+e) Licitud de las comunicaciones comerciales por correo electrónico u otro medio de comunicación electrónica equivalente no solicitada.
+Estos proveedores de servicios quedarán igualmente sometidos a las normas del ordenamiento jurídico español que regulen dichas materias.
+En todo caso, la constitución, transmisión, modificación y extinción de derechos reales sobre bienes inmuebles sitos en España se sujetará a los requisitos formales de validez y eficacia establecidos en el ordenamiento jurídico español.
+No será aplicable lo dispuesto en las letras a) a e) a los supuestos en que, de conformidad con las normas reguladoras de las materias enumeradas anteriormente, no fuera de aplicación la ley del país en que resida o esté establecido el destinatario del servicio.
+5. Sin perjuicio de que a los proveedores establecidos en países que no sean miembros de la Unión Europea o del Espacio Económico Europeo les sea de aplicación lo dispuesto en los artículos 7.2, relativo al principio de libre prestación de servicios, y 8, relativo a las restricciones a la prestación de servicios, de la Ley 34/2002, las obligaciones previstas en esta Ley se aplicarán a esos proveedores cuando dirijan sus servicios específicamente al territorio español, siempre que ello no contravenga lo establecido en tratados o convenios internacionales que sean aplicables.
+
+## 3 | Artículo 3. Carácter imperativo. | from 2007-10-12
+Los consumidores de los servicios financieros prestados a distancia no podrán renunciar a los derechos que se les reconocen en esta Ley.
+La renuncia a los derechos reconocidos por esta Ley a los consumidores es nula, siendo asimismo nulos los actos realizados en fraude de esta Ley, conforme a lo previsto en el artículo 6 del Código Civil.
+Las normas de protección a los consumidores contenidas en esta Ley serán de aplicación cuando la ley elegida por las partes para regir el contrato sea la de un Estado no comunitario, siempre que el contrato tenga un vínculo estrecho con el territorio de un Estado miembro del Espacio Económico Europeo.
+Se entenderá, en particular, que existe un vínculo estrecho cuando el proveedor ejerciere sus actividades en uno o varios Estados miembros del Espacio Económico Europeo o por cualquier medio de publicidad o comunicación dirigiere tales actividades a uno o varios Estados miembros y el contrato estuviere comprendido en el marco de esas actividades. En los contratos relativos a inmuebles se entenderá, asimismo, que existe un vínculo estrecho cuando se encuentren situados en el territorio de un Estado miembro.
+
+## 4 | Artículo 4. Ámbito material. | from 2007-10-12
+1. Se comprenden en el ámbito de la Ley los contratos celebrados entre un proveedor y un consumidor y las ofertas relativas a los mismos siempre que generen obligaciones para el consumidor, cuyo objeto es la prestación de todo tipo de servicios financieros a los consumidores, en el marco de un sistema de venta o prestación de servicios a distancia organizado por el proveedor, cuando utilice exclusivamente técnicas de comunicación a distancia, incluida la propia celebración del contrato.
+En el caso de contratos relativos a servicios financieros que comprendan un acuerdo inicial de servicio seguido por operaciones sucesivas o una serie de distintas operaciones del mismo tipo escalonadas en el tiempo, las disposiciones de la presente Ley solamente se aplicarán al acuerdo inicial.
+En caso de que no exista un acuerdo inicial de servicio pero que las operaciones sucesivas o distintas del mismo tipo escalonadas en el tiempo se realicen entre las mismas partes, los artículos 7 y 8 de la presente Ley se aplicarán cuando se realice la primera operación. No obstante, cuando no se realice operación alguna de la misma naturaleza durante más de un año, la realización de la operación siguiente se entenderá como la primera de una nueva serie de operaciones, siendo en consecuencia de aplicación lo dispuesto en los artículos 7 y 8 de la Ley.
+2. A los efectos de la presente Ley, se entenderán por servicios financieros los servicios bancarios, de crédito o de pago, los servicios de inversión, las operaciones de seguros privados, los planes de pensiones y la actividad de mediación de seguros. En particular, se entenderá por:
+a) servicios bancarios, de crédito o de pago: las actividades relacionadas en el artículo 52 de la Ley 26/1988, de 29 de julio, sobre Disciplina e Intervención de las Entidades de Crédito.
+b) servicios de inversión: los definidos como tales en la Ley 24/1988, de 28 de julio, del Mercado de Valores.
+c) operaciones de seguros privados: las definidas en el artículo 3 del Texto Refundido de la Ley de ordenación y supervisión de los seguros privados, aprobado por Real Decreto Legislativo 6/2004, de 29 de octubre.
+d) planes de pensiones: los definidos en el artículo 1 del Texto Refundido de la Ley de Regulación de los Planes y Fondos de Pensiones, aprobado por Real Decreto Legislativo 1/2002, de 29 de noviembre.
+e) actividad de mediación en seguros: la definida en el artículo 2 de la Ley 26/2006, de 17 de julio, de mediación de seguros y reaseguros privados.
+3. Se entiende que el contrato se celebra a distancia cuando para su negociación y celebración se utiliza exclusivamente una técnica de comunicación a distancia, sin presencia física y simultánea del proveedor y el consumidor, consistente en la utilización de medios telemáticos, electrónicos, telefónicos, fax u otros similares.
+
+## 5 | Artículo 5. Las partes. | from 2007-10-12
+Las partes del contrato a distancia son el proveedor y el consumidor.
+Se considera como proveedor toda persona física o jurídica, privada o pública, que, en el marco de sus actividades comerciales o profesionales, presta un servicio financiero a distancia. A los efectos de esta Ley, se considera como proveedores a quienes intervengan por cuenta propia como intermediarios en cualquier fase de la comercialización.
+A los efectos de esta Ley, se consideran como consumidores las personas físicas que, en los contratos a distancia, actúan con un propósito ajeno a su actividad empresarial o profesional.
+
+## 9 | Artículo 9. Comunicación de las condiciones contractuales y de la información previa. | from 2007-10-12
+1. El proveedor comunicará al consumidor todas las condiciones contractuales, así como la información contemplada en los anteriores artículos 7 y 8, en soporte de papel u otro soporte duradero accesible al consumidor, con suficiente antelación a la posible celebración del contrato a distancia o a la aceptación de una oferta y, en todo caso, antes de que el consumidor asuma las obligaciones mediante cualquier contrato a distancia u oferta.
+2. Sin perjuicio del cumplimiento de los requisitos de incorporación de las condiciones generales de contratación, el proveedor habrá de cumplir las obligaciones previstas en el apartado 1, inmediatamente después de la formalización del contrato cuando éste se hubiera celebrado a petición del consumidor utilizando una técnica de comunicación a distancia que no permita transmitir las condiciones contractuales y la información exigida con arreglo a lo previsto en dicho apartado 1.
+3. En cualquier momento de la relación contractual, el consumidor tendrá derecho, si así lo solicita, a obtener las condiciones contractuales en soporte de papel. Además, el consumidor tendrá el derecho de cambiar la técnica o técnicas de comunicación a distancia utilizadas, salvo que sea incompatible con el contrato celebrado o con la naturaleza del servicio financiero prestado.
+4. El incumplimiento de los requisitos relativos a la información previa que se deriven de los contratos, así como los relativos a la comunicación de dicha información previa, que se establecen en el Capítulo II, en los artículos 7, 8 y 9 de la presente Ley, podrá dar lugar a la nulidad de los contratos, de acuerdo con lo previsto en la legislación española.
+
+## 10 | Artículo 10. Derecho de desistimiento. | from 2011-04-13
+1. El consumidor dispondrá de un plazo de catorce días naturales para desistir del contrato a distancia, sin indicación de los motivos y sin penalización alguna.
+El mencionado plazo será de treinta días naturales en el caso de contratos relacionados con seguros de vida.
+El plazo para ejercer el derecho de desistimiento empezará a correr desde el día de la celebración del contrato, salvo en relación con los seguros de vida, en cuyo caso el plazo comenzará cuando se informe al consumidor de que el contrato ha sido celebrado. No obstante, si el consumidor no hubiera recibido las condiciones contractuales y la información contractual indicada en el artículo 7.1, el plazo para ejercer el derecho de desistimiento comenzará a contar el día en que reciba la citada información.
+2. El derecho de desistimiento no se aplicará a los contratos relativos a:
+a) servicios financieros cuyo precio dependa de fluctuaciones de los mercados financieros que el proveedor no pueda controlar, que pudieran producirse durante el plazo en el transcurso del cual pueda ejercerse el derecho de desistimiento, entre ellos, las transacciones sobre:
+1.º operaciones de cambio de divisas,
+2.º instrumentos del mercado monetario,
+3.º valores negociables,
+4.º participaciones en instituciones de inversión colectiva,
+5.º contratos financieros de futuros, incluidos los instrumentos equivalentes que impliquen una liquidación en efectivo,
+6.º contratos de futuros sobre tipos de interés,
+7.º contratos de permuta sobre tipos de interés, sobre divisas o los ligados a acciones o a un índice sobre acciones, opciones destinadas a la compra o venta de cualquiera de los instrumentos relacionados en los anteriores guiones, incluidos los instrumentos equivalentes que impliquen una liquidación en efectivo. Concretamente, se incluyen en esta categoría las opciones sobre divisas y sobre tipos de interés,
+8.º contratos referenciados a índices, precios o tipos de interés de mercado,
+9.º contratos vinculados, en los que, al menos, uno de los negocios jurídicos suponga una transacción de las mencionadas en los guiones anteriores. A los efectos de esta Ley, se considerarán contratos vinculados aquellos negocios jurídicos complejos resultado de la yuxtaposición de dos o más negocios jurídicos independientes, en los que, como resultado de esa yuxtaposición, la ejecución de uno dependa de la de todos los demás, ya sea simultánea o sucesivamente;
+b) los contratos de seguros siguientes:
+1.º contratos de seguro en los que el tomador asuma el riesgo de la inversión, así como los contratos en los que la rentabilidad garantizada esté en función de inversiones asignadas a los mismos,
+2.º los de viaje, equipaje o seguros similares de una duración inferior a un mes,
+3.º aquellos cuyos efectos terminen antes del plazo al que se refiere el apartado 1,
+4.º los que den cumplimiento a una obligación de aseguramiento del tomador,
+5.º los planes de previsión asegurados;
+c) contratos que se hayan ejecutado en su totalidad por ambas partes a petición expresa del consumidor antes de que éste ejerza su derecho de desistimiento, como las órdenes de transferencia y las operaciones de gestión de cobro;
+d) créditos destinados principalmente a la adquisición o conservación de derechos de propiedad en terrenos o en inmuebles existentes o por construir, o destinados a renovar o mejorar inmuebles;
+e) créditos garantizados ya sea por una hipoteca sobre un bien inmueble o por un derecho sobre un inmueble;
+f) las declaraciones de consumidores hechas con la intervención de Notario, siempre y cuando éste dé fe de que se han garantizado los derechos del consumidor contemplados en el artículo 7;
+g) los planes de pensiones.
+3. El consumidor que ejerza el derecho de desistimiento lo habrá de comunicar al proveedor en los términos previstos por el contrato, antes de que finalice el plazo correspondiente, por un procedimiento que permita dejar constancia de la notificación de cualquier modo admitido en Derecho. Se considerará que la notificación ha sido hecha dentro de plazo si se hace en un soporte de papel o sobre otro soporte duradero, disponible y accesible al destinatario, y se envía antes de expirar el plazo.
+4. En el caso de que al contrato a distancia sobre el que se haya ejercido el derecho de desistimiento, se le haya vinculado otro contrato a distancia de servicios financieros prestados por el mismo proveedor o por un tercero, previo acuerdo con el proveedor, dicho contrato adicional también quedará resuelto, sin penalización alguna.
+5. Las previsiones contenidas en la presente Ley en relación con el derecho de desistimiento no serán de aplicación a los contratos resueltos como consecuencia del ejercicio del derecho de desistimiento reconocido en otra norma.
+
+## 11 | Artículo 11. Pago del servicio prestado antes del desistimiento. | from 2007-10-12
+1. El consumidor que ejerza el derecho de desistimiento solamente estará obligado a pagar, a la mayor brevedad, el servicio financiero realmente prestado por el proveedor de conformidad con el contrato, hasta el momento del desistimiento.
+El importe que el consumidor deba pagar no rebasará el importe proporcional de la parte ya prestada del servicio comparada con la cobertura total del contrato, ni será en ningún caso de tal magnitud que equivalga a una penalización.
+2. El proveedor no podrá exigir pago alguno al consumidor en cualquiera de las siguientes situaciones:
+a) Si no demuestra que le ha facilitado la información exigida en el artículo 7.1.3), a).
+b) Si inicia la ejecución del contrato, sin haberlo solicitado el consumidor, antes de que expire el periodo de desistimiento.
+3. El proveedor reembolsará al consumidor a la mayor brevedad, y dentro de un plazo máximo de treinta días naturales, cualquier cantidad que haya percibido de éste con arreglo a lo establecido en el contrato a distancia, salvo el importe mencionado en el apartado 1. Dicho plazo se iniciará el día en que el proveedor reciba la notificación del desistimiento.
+4. El consumidor devolverá al proveedor cualquier cantidad que haya recibido de éste, a la mayor brevedad, y, en todo caso, en el plazo máximo de treinta días naturales, a contar desde la notificación del desistimiento.
+
+## 13 | Artículo 13. Servicios no solicitados. | from 2007-10-12
+1. No se podrán prestar servicios financieros a un consumidor, incluso en el supuesto de renovación tácita de un contrato a distancia, sin la solicitud previa de aquél, cuando esta prestación implique una exigencia de pago inmediato o aplazado.
+No se considerará que existe renovación tácita de un contrato a distancia, en el caso de las diferentes prestaciones derivadas de un contrato sucesivo o cuando la renovación al vencimiento del contrato esté expresamente prevista en el contrato inicialmente suscrito a falta de denuncia por una de las partes y siempre que no se modifiquen las condiciones contractuales inicialmente pactadas.
+2. En el caso de prestación no solicitada, el consumidor quedará eximido de toda obligación, sin que la falta de respuesta pueda considerase como consentimiento. No obstante, si el consumidor hiciera uso efectivo del servicio financiero no solicitado deberá satisfacer el importe de la parte realmente utilizada o disfrutada, sin que tal deber suponga la prestación del consentimiento para obligarse mediante un nuevo contrato no solicitado ni la obligación de satisfacer gastos o comisiones, ni, en general, cantidades no acordadas previamente con la entidad proveedora del servicio.
+
+## 14 | Artículo 14. Comunicaciones no solicitadas. | from 2011-04-13
+1. Será necesario el consentimiento previo del consumidor para que un proveedor pueda utilizar como técnica de comunicación a distancia sistemas automáticos de llamada sin intervención humana o mensajes de fax.
+Las comunicaciones no solicitadas por vía telefónica, por fax o por vía electrónica se regirán por lo dispuesto, respectivamente, en la Ley 32/2003, de 3 de noviembre, General de Telecomunicaciones, y en la Ley 34/2002, de 11 de julio, de servicios de la sociedad de la información y de comercio electrónico, así como, en su caso, por lo previsto en sus respectivas normativas de desarrollo.
+Sólo será posible la utilización por parte del proveedor de otras técnicas de comunicación a distancia que permitan una comunicación individual, distintas de las mencionadas en el párrafo anterior, con el consentimiento previo del consumidor.
+2. El uso de las técnicas descritas en el anterior apartado no supondrán gasto alguno para el consumidor.
+
+## 17 | Artículo 17. Carga de la prueba. | from 2007-10-12
+Corresponderá al proveedor la carga de la prueba del cumplimiento de las obligaciones que le incumban al amparo de esta Ley, en materia de información al consumidor, así como del consentimiento del consumidor para la celebración del contrato y, cuando proceda, para su ejecución.

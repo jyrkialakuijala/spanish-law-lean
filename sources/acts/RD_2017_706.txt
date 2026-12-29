@@ -1,0 +1,39 @@
+# BOE-A-2017-9188 | Real Decreto 706/2017, de 7 de julio, por el que se aprueba la instrucción técnica complementaria MI-IP 04 "Instalaciones para suministro a vehículos" y se regulan determinados aspectos de la reglamentación de instalaciones petrolíferas.
+# as in force on 2026-12-29; last update of the source: 20251219
+
+## da-3 | Disposición adicional tercera. Condiciones generales para la distribución al por menor de carburantes y combustibles a vehículos en instalaciones de venta al público. | from 2017-11-02
+1. Se entiende como venta al público de carburantes y combustibles en instalaciones de suministro a vehículos, la actividad consistente en la entrega de carburantes y combustibles petrolíferos a granel, efectuada por precio a favor de los consumidores en la propia instalación.
+2. En los terrenos sobre los que esté construida una instalación de venta al público podrán existir otros edificios e instalaciones destinados a otras actividades comerciales. Tales edificaciones e instalaciones deberán contar con los permisos y/o autorizaciones necesarios.
+3. Aquellas instalaciones destinadas a la venta al público de gasolinas, gasóleos y lubricantes, que distribuyan tres o más productos diferentes de gasolinas y gasóleos de automoción, deberán disponer de los aparatos necesarios para el suministro de agua y aire, ubicados dentro del recinto de la instalación.
+4. Se prohíbe el almacenamiento de gasolinas y gasóleos envasados en las instalaciones de venta al público.
+5. Se permite el suministro al por menor de gasolina y gasóleo a envases o embalajes, siempre que se cumplan las siguientes condiciones:
+a) El suministro será como máximo de 60 litros para gasolina y 240 litros para gasóleo cumpliendo las normas y recomendaciones recogidas en el Acuerdo Europeo relativo al transporte de mercancías peligrosas por carretera (ADR).
+b) Que el llenado de los envases o embalajes se realice exclusivamente desde el boquerel de un aparato surtidor de la instalación.
+5. En materia de responsabilidades, infracciones y sanciones relativas a la venta al público de carburantes y combustibles petrolíferos se estará a lo dispuesto en el Título VI de la Ley 34/1998, de 7 de octubre, del sector de hidrocarburos.
+
+## dt-2 | Disposición transitoria segunda. Instalaciones enterradas existentes con tanques de simple pared y/o tuberías de impulsión de simple pared. | from 2017-11-02
+Las instalaciones enterradas existentes con tanques de simple pared y/o tuberías de impulsión de simple pared que suministren a vehículos que no sean propiedad del titular de la instalación o se produzca un cambio de depositario del producto con un volumen total de ventas anual superior a 3.000.000 litros deberán disponer de tanques de doble pared y tuberías de impulsión de doble pared, dotados con los sistemas de detección de fugas contemplados en el capítulo VIII de la ITC MI-IP04.
+Estas instalaciones tendrán los siguientes plazos, a partir de la entrada en vigor del presente real decreto, para disponer de tanques y tuberías de impulsión de doble pared:
+a) Instalaciones con más de cuarenta años: Tres años.
+b) Instalaciones con más de treinta años: Cinco años.
+c) Instalaciones con más de veinte años: Siete años.
+d) Para el resto de instalaciones: Nueve años.
+La fecha de antigüedad será la de la autorización de funcionamiento de la instalación o la fecha de registro de la instalación en el Registro de instalaciones de distribución al por menor exigido por el artículo 44 de la Ley 34/1998, de 7 de octubre, del sector de Hidrocarburos, o en el Registro integrado industrial creado por el artículo 21 de la Ley 21/1992, de 16 de julio, de Industria. En el caso que se haya realizado una ampliación o modificación que implique el revestimiento del tanque, la fecha de antigüedad para este será la correspondiente a la fecha de ejecución de esta modificación que figure en el registro.
+El cálculo del volumen total de ventas anual de cada instalación se realizará como media aritmética de los dos años naturales anteriores al que le corresponda adaptarse según lo establecido en las letras a) a d).
+Este mismo cálculo se realizará obligatoriamente cada dos años con el fin de mantener actualizadas las condiciones necesarias para la exención desde la fecha establecida en el epígrafe anterior.
+En el resto de las instalaciones enterradas existentes no será necesaria la sustitución por tuberías de impulsión de doble pared ni por tanque de doble pared o, en su defecto, transformarlo en doble pared, siempre y cuando:
+1. Se certifique por un organismo de control, una prueba de estanqueidad a tanque vacío, limpio y desgasificado, tras examen visual de la superficie interior, medición de espesores y comprobación de que las propiedades de resistencia mecánica se han conservado lo suficiente como para poder continuar en uso de conformidad con el informe UNE 53991 IN.
+2. Se instale uno de los sistemas de detección de fugas indicados a continuación:
+a) Sistema de detección de fugas de clase IV, categoría A o B, de acuerdo con la norma UNE-EN 13160 o el informe UNE 53968 IN, estando en cualquier caso el tanque debidamente calibrado.
+b) Sistema de análisis estadístico de conciliación de inventario.
+Estas actuaciones se efectuarán en los plazos previstos anteriormente y se notificarán conforme al punto 8.9 de la ITC MI-IP04.
+En todo caso esta exención será de aplicación hasta el 1 de enero de 2040, fecha en que las instalaciones dotadas de tanques y tuberías de impulsión de pared simple tendrán que cumplir con carácter general, independientemente de su volumen de ventas anual, lo establecido en el primer párrafo de esta disposición.
+
+## dt-3 | Disposición transitoria tercera. Instalaciones enterradas existentes con tuberías en aspiración. | from 2017-11-02
+Las instalaciones enterradas existentes, a la entrada en vigor del presente real decreto, que tengan las tuberías de extracción de productos del tanque en aspiración y con la válvula de retención antirretorno instalada en la boca de hombre del tanque, y con el fin de que se descargue la tubería en caso de fuga y evitar que se pueda contaminar el terreno, dispondrán, desde la entrada en vigor del presente real decreto, de tres años para la instalación de la válvula de retención antirretorno a la entrada del surtidor, eliminando o anulando la que se encuentre en la boca de hombre del tanque.
+
+## dt-5 | Disposición transitoria quinta. Instalaciones en régimen desatendido. | from 2017-11-02
+Las instalaciones existentes a la entrada en vigor del presente Real Decreto que funcionen en algún momento en régimen desatendido deberán adaptarse, si no satisfacen alguna las prescripciones establecidas en los capítulos X y XIII de la ITC MI-IP 04 «Instalaciones para suministro a vehículos» en un plazo no superior a doce meses, contados a partir de la fecha de entrada en vigor.
+
+## df-4 | Disposición final cuarta. Entrada en vigor. | from 2017-11-02
+El presente real decreto entrará en vigor a los tres meses de su publicación en el «Boletín Oficial del Estado».

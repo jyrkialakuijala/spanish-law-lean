@@ -1,0 +1,22 @@
+# BOE-A-2026-8409 | Resolución de 14 de abril de 2026, de la Secretaría de Estado de Telecomunicaciones e Infraestructuras Digitales, por la que se atribuyen recursos públicos de numeración para la prestación del servicio de llamadas comerciales y se establecen las condiciones para su uso.
+# as in force on 2026-12-29; last update of the source: 20260420
+
+## 1 | Primero. Atribución de recursos públicos de numeración no geográfica a los servicios de llamadas comerciales. | from 2026-04-17
+1. Se atribuye el código 400, coincidente con las tres primeras cifras del número nacional (cifras NXY) del Plan Nacional de Numeración Telefónica, para la realización de llamadas comerciales, de conformidad con las condiciones establecidas en la presente resolución.
+2. Conforme a lo establecido en el artículo 16.3 Ley 10/2025, de 26 de diciembre, por la que se regulan los servicios de atención a la clientela, las empresas comprendidas en el ámbito de aplicación de la citada Ley no podrán utilizar ningún otro rango de numeración distinto del rango NXY = 400 para la realización de llamadas comerciales, salvo en los casos exceptuados por la disposición transitoria única, apartado 4 de dicha Ley.
+
+## 2 | Segundo. Condiciones de uso. | from 2026-04-17
+1. Los números comprendidos en el rango NXY = 400 se destinarán exclusivamente como origen de llamadas comerciales salientes, sin habilitación para la recepción de llamadas entrantes.
+2. Conforme a lo establecido en el artículo 16.3 de la Ley 10/2025, de 26 de diciembre, por la que se regulan los servicios de atención a la clientela, los números comprendidos en el rango NXY = 400 no podrán utilizarse para la prestación de servicios de atención al cliente, ni para otros usos distintos de los previstos en la presente resolución.
+3. La asignación de números del rango NXY = 400 se realizará conforme a los procedimientos generales de gestión de la numeración establecidos en la Ley 11/2022, de 28 de junio, General de Telecomunicaciones y disposiciones de desarrollo.
+
+## 3 | Tercero. Tratamiento de las llamadas comerciales. | from 2026-04-17
+1. Los operadores del servicio telefónico disponible al público estarán obligados a abrir en sus redes el rango de numeración atribuido en la presente resolución. No obstante, queda prohibido el establecimiento de llamadas que tengan como número de destino cualquier número perteneciente al rango NXY = 400, atribuido a servicios de llamadas comerciales.
+2. Los operadores a los que se refiere el párrafo anterior, darán a conocer al público la apertura del rango NXY = 400 para la realización de llamadas comerciales, a través del canal o canales más apropiados para lograr el fin informativo perseguido, durante el periodo comprendido entre los 5 y 8 meses siguientes a la fecha de entrada en vigor de esta resolución.
+3. Las llamadas telefónicas realizadas desde del rango NXY = 400 serán consideradas, a efectos de acceso e interconexión entre operadores, como originadas desde un acceso de red fija.
+4. El destino de las llamadas generadas utilizando como identificador de línea numeración del rango NXY = 400, se limitará a numeración utilizada para identificar usuarios finales, como son la numeración geográfica, numeración móvil y numeración de servicios vocales nómadas.
+5. De acuerdo con lo dispuesto en el artículo 24 del Real Decreto 899/2009, de 22 de mayo, por el que se aprueba la carta de derechos del usuario de los servicios de comunicaciones electrónicas, los operadores del servicio telefónico disponible al público podrán ofrecer a sus clientes, previa solicitud, la posibilidad de desconexión del servicio de llamadas comerciales prestado a través del rango NXY = 400.
+
+## 6 | Sexto. Plazos. | from 2026-04-17
+La Comisión Nacional de los Mercados y la Competencia, los operadores y las empresas que realicen llamadas comerciales efectuarán las actuaciones necesarias, incluyendo la asignación a los operadores de los recursos públicos de numeración correspondientes al rango NXY = 400 y su habilitación en las redes de los operadores, para que dicho rango de numeración esté plenamente operativo en el plazo de 6 meses desde la entrada en vigor de la presente resolución.
+Una vez cumplido dicho plazo, las llamadas comerciales sólo podrán efectuarse a través del rango NXY = 400 no pudiendo utilizarse desde entonces ningún otro rango de numeración para la realización de llamadas comerciales.

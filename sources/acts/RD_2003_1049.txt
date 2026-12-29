@@ -1,0 +1,5 @@
+# BOE-A-2003-15598 | Real Decreto 1049/2003, de 1 de agosto, por el que se aprueba la Norma de calidad relativa a la miel.
+# as in force on 2026-12-29; last update of the source: 20260615
+
+## da-2 | Disposición adicional segunda. Cláusula del mercado único. | from 2020-12-22
+Las mercancías comercializadas legalmente en otro Estado miembro de la Unión Europea o en Turquía, u originarias en un Estado de la Asociación Europea de Libre Comercio signatario del Acuerdo sobre el Espacio Económico Europeo y legalmente comercializadas, se consideran conformes con el presente real decreto. La aplicación de este real decreto está sujeta al Reglamento (UE) 2019/515 del Parlamento Europeo y del Consejo, de 19 de marzo de 2019, relativo al reconocimiento mutuo de mercancías comercializadas legalmente en otro Estado miembro y por el que se deroga el Reglamento (CE) n.º 764/2008.

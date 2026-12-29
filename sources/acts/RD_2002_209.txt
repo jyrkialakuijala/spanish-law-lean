@@ -1,0 +1,52 @@
+# BOE-A-2002-5016 | Real Decreto 209/2002, de 22 de febrero, por el que se establecen normas de ordenación de las explotaciones apícolas.
+# as in force on 2026-12-29; last update of the source: 20251218
+
+## 2 | Artículo 2. Definiciones. | from 2005-05-08
+A efectos del presente Real Decreto serán aplicables las siguientes definiciones:
+a) Enjambre: es la colonia de abejas productoras de miel («Apis mellifera»).
+b) Colmena: es el conjunto formado por un enjambre, el recipiente que lo contiene y los elementos propios necesarios para su supervivencia. Puede ser de los siguientes tipos:
+1.º Fijista: es aquella que tiene sus panales fijos e inseparables del recipiente.
+2.º Movilista: la que posee panales móviles pudiendo separarlos para recolección de miel, limpieza, etc.
+De acuerdo con la forma de crecimiento de la colonia y el consiguiente desarrollo de la colmena, se dividen en verticales y horizontales.
+c) Asentamiento apícola: lugar donde se instala un colmenar para aprovechamiento de la flora o para pasar la invernada.
+d) Colmenar: conjunto de colmenas, pertenecientes a uno o varios titulares y que se encuentren en un mismo asentamiento.
+e) Colmenar abandonado: colmenar con más del 50 por 100 de las colmenas muertas.
+f) Colmena muerta: colmena en la que se evidencia la falta de actividad biológica de sus elementos vivos (insectos adultos y crías).
+g) Explotación apícola: cualquier instalación, construcción o lugar en los que se tengan, críen, manejen o se expongan al público abejas productoras de miel (''Apis mellifera'') cuyas colmenas se encuentren repartidas en uno o varios colmenares. Puede ser:
+1.º Explotación apícola trashumante: aquella explotación apícola cuyas colmenas son desplazadas a otro u otros asentamientos a lo largo del año.
+2.º Explotación apícola estante: aquella explotación apícola cuyas colmenas permanezcan todo el año en el mismo asentamiento.
+A su vez, la explotación apícola, atendiendo al número de colmenas que la integra, podrá ser:
+1. Profesional: la que tiene 150 colmenas o más.
+2. No profesional: la que tiene menos de 150 colmenas.
+3. De autoconsumo: la utilizada para la obtención de productos de las colmenas con destino exclusivo al consumo familiar. El número máximo de colmenas para estas explotaciones no podrá superar las 15.
+h) Titular de explotación apícola: persona física o jurídica que ejerce la actividad apícola y asume la responsabilidad y riesgos inherentes a la gestión de la misma.
+i) Autoridad competente: los órganos competentes de las Comunidades Autónomas.
+
+## 8 | Artículo 8. Condiciones mínimas de las explotaciones apícolas. | from 2005-05-08
+1. La disposición y naturaleza de las construcciones e instalaciones, utillaje y equipo posibilitarán en todo momento la realización de una eficaz limpieza, desinfección y desparasitación en caso necesario.
+2. Los asentamientos apícolas deberán respetar las distancias mínimas siguientes respecto a:
+1.º Establecimientos colectivos de carácter público y centros urbanos, núcleos de población: 400 metros.
+2.º Viviendas rurales habitadas e instalaciones pecuarias: 100 metros.
+3.º Carreteras nacionales: 200 metros.
+4.º Carreteras comarcales: 50 metros.
+5.º Caminos vecinales: 25 metros.
+6.º Pistas forestales: las colmenas se instalarán en los bordes sin que obstruyan el paso.
+No obstante, para las explotaciones de autoconsumo, otras distancias mínimas podrán ser establecidas por cada comunidad autónoma de acuerdo con las específicas características de la producción apícola en su ámbito territorial.
+3. Para el establecimiento de distancias mínimas entre asentamientos apícolas, no se considerarán los asentamientos de menos de 26 colmenas como referencia para determinar distancias mínimas entre asentamientos.
+4. La distancia establecida para carreteras y caminos en el apartado 2 podrá reducirse en un 50 por 100 si el colmenar está en pendiente y a una altura o desnivel superior de dos metros con la horizontal de estas carreteras y caminos.
+5. Las distancias establecidas en el apartado 2 podrán reducirse, hasta un máximo del 75 por 100, siempre que los colmenares cuenten con una cerca de, al menos, dos metros de altura, en el frente que esté situado hacia la carretera, camino o establecimiento de referencia para determinar la distancia. Esta cerca podrá ser de cualquier material que obligue a las abejas a iniciar el vuelo por encima de los dos metros de altura.
+Esta excepción no será de aplicación a lo dispuesto para distancias entre asentamientos apícolas.
+
+## 11 | Artículo 11. Trashumancia. | from 2005-05-08
+1. Podrán practicar la trashumancia en todo el territorio nacional, con las condiciones previstas en los apartados 2 a 5, aquellos apicultores cuya explotación haya sido inscrita como trashumante y que cumplan los requisitos sanitarios y de documentación regulados en este real decreto.
+2. Los apicultores que realicen trashumancia fuera del ámbito de su comunidad autónoma podrán realizarla comunicando a la autoridad competente de la comunidad autónoma donde radique el registro de su explotación, con una antelación mínima de una semana sobre la fecha de comienzo del primer movimiento de colmenas, el programa de traslados previsto para los tres meses siguientes, indicando municipio o comarca, provincia y fecha prevista en que aquéllos van a producirse.
+3. Esta comunicación, una vez visada por la autoridad competente, deberá adjuntarse al libro de registro de explotación apícola y acompañar a las colmenas en sus desplazamientos. Contendrá, al menos, los siguientes datos:
+a) Fecha prevista de inicio de los traslados.
+b) Número de colmenas trasladadas.
+c) Lugar de origen de las colmenas.
+d) Lugar de destino de las colmenas.
+e) Conformidad con firma del veterinario oficial y sello de la unidad veterinaria.
+4. Cualquier alteración posterior a la comunicación del programa de traslados previsto, que suponga un cambio en la comunidad autónoma de destino, será comunicada por el apicultor, asimismo, a la autoridad competente de origen, inmediatamente o, como máximo, 48 horas después de que aquél se haya producido.
+5. Las autoridades competentes del lugar de origen transmitirán, en el plazo más breve posible, a la autoridad competente del lugar de destino los programas de traslados que les afecten, así como las incidencias o alteraciones al programa que se hayan producido.
+6. El transporte de colmenas se realizará de acuerdo a lo establecido en el artículo 47 de la Ley 8/2003, de 24 de abril. Además, durante el transporte las colmenas deberán ir con la piquera cerrada, y si van con la piquera abierta, cubiertas con una malla o cualquier otro sistema que impida la salida de las abejas.
+7. No obstante lo dispuesto en los apartados 1 a 5, si un apicultor titular de una explotación estante tuviera la necesidad de desplazar colmenas o enjambres, deberá para ello solicitar a la autoridad competente, con carácter previo, la emisión del correspondiente certificado sanitario que ampare el des- plazamiento de las colmenas o enjambres con arreglo a lo establecido en el artículo 50 de la Ley 8/2003, de 24 de abril, de sanidad animal.

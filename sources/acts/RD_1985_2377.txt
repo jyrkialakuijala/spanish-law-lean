@@ -1,0 +1,22 @@
+# BOE-A-1985-26788 | Real Decreto 2377/1985, de 18 de diciembre, por el que se aprueba el Reglamento de Normas Básicas sobre Conciertos Educativos.
+# as in force on 2026-12-29; last update of the source: 20261019
+
+## 14 | Artículo 14. | from 1985-12-28
+1. El concierto educativo obliga al titular del centro privado a impartir gratuitamente las enseñanzas del concierto de acuerdo con los correspondientes programas y planes de estudio y con sujeción a las normas de ordenación académica en vigor.
+2. Por la impartición de las enseñanzas del nivel educativo objeto del concierto no se podrá percibir concepto alguno que, directa o indirectamente, suponga una contrapartida económica por tal actividad.
+3. Por el concierto educativo el titular del centro se obliga al cumplimiento de las normas establecidas en el título IV de la ley orgánica 8/1985, de 3 de julio, y en los correspondientes reglamentos de aplicación de la misma.
+
+## 15 | Artículo 15. | from 1985-12-28
+1. Las actividades escolares complementarias y de servicios de los centros concertados serán voluntarias, no tendrán carácter discriminatorio para los alumnos, no podrán formar parte del horario lectivo y carecerán de carácter lucrativo.
+2. La percepción de cantidades determinadas en concepto de retribución de las referidas actividades deberá ser autorizada por la Administración educativa competente. En el supuesto de actividades complementarias, la autorización se realizará previa propuesta del consejo escolar del centro.
+
+## 47 | Artículo 47. | from 1985-12-28
+Son causas de extinción del concierto educativo:
+a) El vencimiento de plazo de duración del concierto.
+b) El mutuo acuerdo de las partes.
+c) Incumplimiento grave de las obligaciones derivadas del concierto por parte de la Administración o del titular del centro.
+d) La muerte de la persona física titular del centro o la extinción de la persona jurídica a la que corresponde la titularidad.
+e) La declaración de quiebra o de suspensión de pagos del titular del centro.
+f) La revocación de la autorización administrativa del centro.
+g) El cese voluntario, debidamente autorizado, de la actividad del centro.
+h) Aquellas otras causas que se establezcan en el concierto.

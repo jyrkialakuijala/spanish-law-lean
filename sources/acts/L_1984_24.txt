@@ -1,0 +1,9 @@
+# BOE-A-1984-14938 | Ley 24/1984, de 29 de junio, sobre modificación del tipo de interés legal del dinero.
+# as in force on 2026-12-29; last update of the source: 20251216
+
+## 1 | Artículo primero. | from 1998-01-20
+El interés legal del dinero se determinará en la Ley de Presupuestos Generales del Estado.
+El Gobierno, atendiendo a la evolución de los tipos de interés de la Deuda Pública, podrá revisar el tipo de interés fijado en el ejercicio por la Ley de Presupuestos Generales del Estado.
+
+## 2 | Artículo segundo. | from 1984-07-04
+Cualquiera que sea la naturaleza del acto o contrato de que se derive la obligación, el interés que, salvo estipulación en contrario, deberá pagarse por el deudor constituido legítimamente en mora y en los demás casos en que aquél sea exigible con arreglo a las Leyes, será el determinado conforme a lo previsto en el artículo anterior.

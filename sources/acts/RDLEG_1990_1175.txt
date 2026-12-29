@@ -1,0 +1,865 @@
+# BOE-A-1990-23930 | Real Decreto Legislativo 1175/1990, de 28 de septiembre, por el que se aprueban las tarifas y la instrucción del Impuesto sobre Actividades Económicas.
+# as in force on 2026-12-29; last update of the source: 20260604
+
+## agrupacion-64 |  | from 1996-01-01
+Agrupación 64. Comercio al por menor de productos alimenticios, bebidas y tabacos, realizado en establecimientos permanentes.
+Grupo 641. Comercio al por menor de frutas, verduras, hortalizas y tubérculos.
+Cuota mínima municipal de:
+– En poblaciones de más de 500.000 habitantes: 23.391 pesetas. (140,58 euros)
+– En poblaciones de más de 100.000 a 500.000 habitantes: 18.630 pesetas. (111,97 euros)
+– En poblaciones de más de 40.000 a 100.000 habitantes: 14.076 pesetas. (84,60 euros)
+– En poblaciones de más de 10.000 a 40.000 habitantes: 10.971 pesetas. (65,94 euros)
+– En las poblaciones restantes: 9.315 pesetas. (55,98 euros)
+Grupo 642. Comercio al por menor de carnes y despojos; de productos y derivados cárnicos elaborados; de huevos, aves, conejos de granja, caza y de productos derivados de los mismos.
+Epígrafe 642.1 Comercio al por menor de carnes y despojos; de productos y derivados cárnicos elaborados; de huevos, aves, conejos de granja, caza y de productos derivados de los mismos.
+Cuota mínima municipal de:
+– En poblaciones de más de 500.000 habitantes: 68.310 pesetas. (410,55 euros)
+– En poblaciones de más de 100.000 a 500.000 habitantes: 54.855 pesetas. (329,69 euros)
+– En poblaciones de más de 40.000 a 100.000 habitantes: 41.400 pesetas. (248,82 euros)
+– En poblaciones de más de 10.000 a 40.000 habitantes: 28.980 pesetas. (174,17 euros)
+– En las poblaciones restantes: 16.560 pesetas. (99,53 euros)
+Nota: Este epígrafe faculta para:
+– Realizar todas las actividades recogidas en el grupo 642.
+– Vender al por menor quesos, mantecas y salsas.
+– Sacrificar reses en mataderos autorizados.
+– Elaborar, en el propio establecimiento, productos y derivados cárnicos, que sólo podrán comercializarse en las propias dependencias de venta.
+Epígrafe 642.2 Comercio al por menor, en dependencias de venta de carnicerías-charcuterías, de carnes frescas y congeladas, despojos y toda clase de productos y derivados cárnicos; de huevos, aves, conejos de granja, caza y de productos derivados de los mismos.
+Cuota mínima municipal de:
+– En poblaciones de más de 500.000 habitantes: 61.065 pesetas. (367,01 euros)
+– En poblaciones de más de 100.000 a 500.000 habitantes: 48.645 pesetas. (292,36 euros)
+– En poblaciones de más de 40.000 a 100.000 habitantes: 36.225 pesetas. (217,72 euros)
+– En poblaciones de más de 10.000 a 40.000 habitantes: 22.770 pesetas. (136,85 euros)
+– En las poblaciones restantes: 12.420 pesetas. (74,65 euros)
+Nota: Este epígrafe faculta para:
+– Vender al por menor quesos, mantecas y salsas.
+– Sacrificar reses en mataderos autorizados.
+– Elaborar, en el propio establecimiento, productos y derivados cárnicos, que sólo podrán comercializarse en las propias dependencias de venta.
+Epígrafe 642.3 Comercio al por menor, en dependencias de venta de carnicerías-salchicherías, de carnes frescas y congeladas, despojos, productos procedentes de industrias cárnicas y productos cárnicos frescos, crudos, adobados, tocino salado, embutidos de sangre (morcillas) y aquellos otros tradicionales de estas características para los que estén autorizados; así como de huevos, aves, conejos de granja, caza y de productos derivados de los mismos.
+Cuota mínima municipal de:
+– En poblaciones de más de 500.000 habitantes: 48.645 pesetas. (292,36 euros)
+– En poblaciones de más de 100.000 a 500.000 habitantes: 39.330 pesetas. (236,38 euros)
+– En poblaciones de más de 40.000 a 100.000 habitantes: 28.980 pesetas. (174,17 euros)
+– En poblaciones de más de 10.000 a 40.000 habitantes: 20.700 pesetas. (124,41 euros)
+– En las poblaciones restantes: 11.385 pesetas. (68,43 euros)
+Nota: Este epígrafe faculta para:
+– Vender al por menor quesos, mantecas y salsas.
+– Sacrificar reses en mataderos autorizados.
+– Elaborar, en el propio establecimiento, productos y derivados cárnicos frescos, que sólo podrán comercializarse en las propias dependencias de venta.
+Epígrafe 642.4 Comercio al por menor, en carnicerías, de carnes frescas y congeladas, despojos y productos y derivados cárnicos elaborados; así como de huevos, aves, conejos de granja, caza y de productos derivados de los mismos.
+Cuota mínima municipal de:
+– En poblaciones de más de 500.000 habitantes: 39.330 pesetas. (236,38 euros)
+– En poblaciones de más de 100.000 a 500.000 habitantes: 31.050 pesetas. (186,61 euros)
+– En poblaciones de más de 40.000 a 100.000 habitantes: 22.770 pesetas. (136,85 euros)
+– En poblaciones de más de 10.000 a 40.000 habitantes: 17.595 pesetas. (105,75 euros)
+– En las poblaciones restantes: 10.350 pesetas. (62,20 euros)
+Nota: Este epígrafe faculta para:
+– Vender al por menor quesos, mantecas y salsas.
+– Sacrificar reses en mataderos autorizados.
+Epígrafe 642.5 Comercio al por menor de huevos, aves, conejos de granja, caza y de productos derivados de los mismos.
+Cuota mínima municipal de:
+– En poblaciones de más de 500.000 habitantes: 23.805 pesetas. (143,07 euros)
+– En poblaciones de más de 100.000 a 500.000 habitantes: 18.630 pesetas. (111,97 euros)
+– En poblaciones de más de 40.000 a 100.000 habitantes: 13.455 pesetas. (80,87 euros)
+– En poblaciones de más de 10.000 a 40.000 habitantes: 11.385 pesetas. (68,43 euros)
+– En las poblaciones restantes: 8.280 pesetas. (49,76 euros)
+Epígrafe 642.6 Comercio al por menor, en casquerías, de vísceras y despojos procedentes de animales de abasto, frescos y congelados.
+Cuota mínima municipal de:
+– En poblaciones de más de 500.000 habitantes: 28.980 pesetas. (174,17 euros)
+– En poblaciones de más de 100.000 a 500.000 habitantes: 22.770 pesetas. (136,85 euros)
+– En poblaciones de más de 40.000 a 100.000 habitantes: 17.595 pesetas. (105,75 euros)
+– En poblaciones de más de 10.000 a 40.000 habitantes: 13.455 pesetas. (80,87 euros)
+– En las poblaciones restantes: 10.350 pesetas. (62,20 euros)
+Grupo 643. Comercio al por menor de pescados y otros productos de la pesca y de la acuicultura y de caracoles.
+Epígrafe 643.1 Comercio al por menor de pescados y otros productos de la pesca y de la acuicultura y de caracoles.
+Cuota mínima municipal de:
+– En poblaciones de más de 500.000 habitantes: 33.120 pesetas. (199,06 euros)
+– En poblaciones de más de 100.000 a 500.000 habitantes: 25.875 pesetas. (155,51 euros)
+– En poblaciones de más de 40.000 a 100.000 habitantes: 19.665 pesetas. (118,19 euros)
+– En poblaciones de más de 10.000 a 40.000 habitantes: 15.525 pesetas. (93,31 euros)
+– En las poblaciones restantes: 11.385 pesetas. (68,43 euros)
+Nota: Este epígrafe faculta para la venta al por menor de bacalao y otros pescados en salazón.
+Epígrafe 643.2 Comercio al por menor de bacalao y otros pescados en salazón.
+Cuota mínima municipal de:
+– En poblaciones de más de 500.000 habitantes: 28.980 pesetas. (174,17 euros)
+– En poblaciones de más de 100.000 a 500.000 habitantes: 22.770 pesetas. (136,85 euros)
+– En poblaciones de más de 40.000 a 100.000 habitantes: 17.595 pesetas. (105,75 euros)
+– En poblaciones de más de 10.000 a 40.000 habitantes: 13.455 pesetas. (80,87 euros)
+– En las poblaciones restantes: 10.350 pesetas. (62,20 euros)
+Grupo 644. Comercio al por menor de pan, pastelería, confitería y similares y de leche y productos lácteos.
+Epígrafe 644.1 Comercio al por menor de pan, pastelería, confitería y similares y de leche y productos lácteos.
+Cuota mínima municipal de:
+– En poblaciones de más de 500.000 habitantes: 36.225 pesetas. (217,72 euros)
+– En poblaciones de más de 100.000 a 500.000 habitantes: 30.015 pesetas. (180,39 euros)
+– En poblaciones de más de 40.000 a 100.000 habitantes: 22.770 pesetas. (136,85 euros)
+– En poblaciones de más de 10.000 a 40.000 habitantes: 17.595 pesetas. (105,75 euros)
+– En las poblaciones restantes: 13.455 pesetas. (80,87 euros)
+Nota: Este epígrafe faculta para:
+El comercio al por menor de todo tipo de pan y panes especiales; de productos de pastelería, confitería, bollería y repostería; de obleas y barquillos, caramelos, dulces, turrones, hojaldres, pastas, conservas en dulce, galletas, cacao y chocolate y sus derivados y sucedáneos; de leche, productos lácteos y miel; helados, fiambres, conservas de todas clases; salsas de carnes o pescados, frutas en almíbar, en mermelada o en pasta; infusiones, café y solubles; bebidas embotelladas y con marca; quesos, embutidos y emparedados.
+La fabricación de pan de todas clases y productos de pastelería, bollería, confitería y helados, en el propio establecimiento, siempre que su comercialización se realice en las propias dependencias de venta.
+Degustar los productos en el propio establecimiento acompañados de bebidas refrescantes y solubles.
+Comercializar los artículos en envases de bisutería fina, porcelana o fantasía, así como en otro tipo de envases tales como muñecos de plástico o trapo.
+Epígrafe 644.2 Despachos de pan, panes especiales y bollería.
+Cuota mínima municipal de:
+– En poblaciones de más de 500.000 habitantes: 31.050 pesetas. (186,61 euros)
+– En poblaciones de más de 100.000 a 500.000 habitantes: 24.840 pesetas. (149,29 euros)
+– En poblaciones de más de 40.000 a 100.000 habitantes: 18.630 pesetas. (111,97 euros)
+– En poblaciones de más de 10.000 a 40.000 habitantes: 14.490 pesetas. (87,09 euros)
+– En las poblaciones restantes: 10.350 pesetas. (62,20 euros)
+Nota: Este epígrafe faculta para:
+– El comercio al por menor de pan, panes especiales y bollería, incluyendo la bollería industrial, así como para la venta al por menor de leche y demás productos lácteos.
+– La fabricación de pan de todas clases y productos de bollería en el propio establecimiento, siempre que su comercialización se realice en las propias dependencias de venta.
+Epígrafe 644.3 Comercio al por menor de productos de pastelería, bollería y confitería.
+Cuota mínima municipal de:
+– En poblaciones de más de 500.000 habitantes: 31.050 pesetas. (186,61 euros)
+– En poblaciones de más de 100.000 a 500.000 habitantes: 24.840 pesetas. (149,29 euros)
+– En poblaciones de más de 40.000 a 100.000 habitantes: 18.630 pesetas. (111,97 euros)
+– En poblaciones de más de 10.000 a 40.000 habitantes: 14.490 pesetas. (87,09 euros)
+– En las poblaciones restantes: 10.350 pesetas. (62,20 euros)
+Nota: Este epígrafe faculta para:
+– El comercio al por menor de pan y panes especiales; de productos de pastelería, confitería, bollería y repostería; de obleas y barquillos, caramelos, dulces, turrones, hojaldres, pastas, conservas en dulce, galletas, cacao y chocolate y sus derivados y sucedáneos; de leche, productos lácteos y miel; helados y conservas de todas clases; frutas en almíbar, en mermelada o en pasta; infusiones, café y solubles; bebidas embotelladas y con marca.
+– La fabricación de productos de pastelería, bollería y confitería en el propio establecimiento, siempre que su comercialización se realice en las propias dependencias de venta.
+– Comercializar los artículos en envases de bisutería fina, porcelana o fantasía, así como en otro tipo de envases, tales como muñecos de plástico o trapo.
+Epígrafe 644.4 Comercio al por menor de helados.
+Cuota mínima municipal de:
+– En poblaciones de más de 500.000 habitantes: 25.875 pesetas. (155,51 euros)
+– En poblaciones de más de 100.000 a 500.000 habitantes: 20.700 pesetas. (124,41 euros)
+– En poblaciones de más de 40.000 a 100.000 habitantes: 16.560 pesetas.(99,53 euros)
+– En poblaciones de más de 10.000 a 40.000 habitantes: 12.420 pesetas. (74,65 euros)
+– En las poblaciones restantes: 8.280 pesetas. (49,76 euros)
+Nota: Este epígrafe faculta para:
+– El comercio al por menor de toda clase de helados, incluso tartas heladas y bebidas frías, tales como horchatas, granizados, etc.
+– La fabricación de helados y tartas heladas en el propio establecimiento, siempre que su comercialización se realice en las propias dependencias de venta.
+Epígrafe 644.5 Comercio al por menor de bombones y caramelos.
+Cuota mínima municipal de:
+– En poblaciones de más de 500.000 habitantes: 32.085 pesetas. (192,83 euros)
+– En poblaciones de más de 100.000 a 500.000 habitantes: 25.875 pesetas. (155,51 euros)
+– En poblaciones de más de 40.000 a 100.000 habitantes: 20.700 pesetas. (124,41 euros)
+– En poblaciones de más de 10.000 a 40.000 habitantes: 16.560 pesetas. (74,65 euros)
+– En las poblaciones restantes: 12.420 pesetas. (74,65 euros)
+Nota: Este epígrafe faculta para:
+– La fabricación de bombones y caramelos en el propio establecimiento, siempre que su comercialización se realice en las propias dependencias de venta.
+– Comercializar los artículos en envases de bisutería fina, porcelana o fantasía, así como en otro tipo de envases, tales como muñecos de plástico o trapo.
+Epígrafe 644.6 Comercio al por menor de masas fritas, con o sin coberturas o rellenos, patatas fritas, productos de aperitivo, frutos secos, golosinas, preparados de chocolate y bebidas refrescantes.
+Cuota mínima municipal de:
+– En poblaciones de más de 500.000 habitantes: 25.875 pesetas. (155,51 euros)
+– En poblaciones de más de 100.000 a 500.000 habitantes: 18.630 pesetas. (111,97 euros)
+– En poblaciones de más de 40.000 a 100.000 habitantes: 13.455 pesetas. (80,87 euros)
+– En poblaciones de más de 10.000 a 40.000 habitantes: 9.315 pesetas. (55,98 euros)
+– En las poblaciones restantes: 6.210 pesetas. (37,32 euros)
+Nota: Este epígrafe faculta para la elaboración de los productos de churrería; así como patatas fritas, en el propio establecimiento, siempre que su comercialización se realice en las propias dependencias de venta.
+Grupo 645. Comercio al por menor de vinos y bebidas de todas clases.
+Cuota mínima municipal de:
+– En poblaciones de más de 500.000 habitantes: 31.050 pesetas. (186,61 euros)
+– En poblaciones de más de 100.000 a 500.000 habitantes: 24.840 pesetas. (149,29 euros)
+– En poblaciones de más de 40.000 a 100.000 habitantes: 18.630 pesetas. (111,97 euros)
+– En poblaciones de más de 10.000 a 40.000 habitantes: 14.490 pesetas. (87,09 euros)
+– En las poblaciones restantes: 10.350 pesetas. (62,20 euros)
+Grupo 646. Comercio al por menor de labores de tabaco y de artículos de fumador.
+Epígrafe 646.1 Comercio al por menor de labores de tabaco de todas clases y formas en expendedurías generales, especiales e interiores.
+Cuota mínima municipal de:
+– En poblaciones de más de 500.000 habitantes: 28.980 pesetas. (174,17 euros)
+– En poblaciones de más de 100.000 a 500.000 habitantes: 24.840 pesetas. (149,29 euros)
+– En poblaciones de más de 40.000 a 100.000 habitantes: 18.630 pesetas. (111,97 euros)
+– En poblaciones de más de 10.000 a 40.000 habitantes: 13.455 pesetas. (80,87 euros)
+– En las poblaciones restantes: 8.280 pesetas. (49,76 euros)
+Nota: Este epígrafe comprende el comercio al por menor de los artículos recogidos en el epígrafe 646.8, papel de fumar y otros objetos de pequeño valor y alto índice de rotación cuya comercialización sea autorizada por el órgano gestor del monopolio con carácter accesorio de la actividad principal, así como para la venta de todo tipo de impresos o documentos cuya distribución sea asignada a las expendedurías.
+Epígrafe 646.2 Comercio al por menor de labores de tabaco de todas clases y formas en extensiones transitorias de expendedurías generales.
+– Hasta treinta días: Cuota de 3.944 pesetas. (23,70 euros)
+– Más de treinta hasta sesenta días: Cuota de 7.898 pesetas. (47,47 euros)
+– Más de sesenta hasta noventa días: Cuota de 11.841 pesetas. (71,17 euros)
+– Más de noventa hasta ciento veinte días: Cuota de 15.795 pesetas. (94,93 euros)
+– Más de ciento veinte hasta ciento cincuenta días: Cuota de 19.738 pesetas. (118,63 euros)
+Epígrafe 646.3 Comercio al por menor de labores de tabaco de todas clases y formas en expendedurías de carácter complementario.
+Cuota de: 10.868 pesetas. (65,32 euros)
+Epígrafe 646.4 Comercio al por menor de labores de tabaco, realizado por establecimientos mercantiles, en régimen de autorizaciones de venta con recargo.
+Cuota de: 4.513 pesetas. (27,12 euros)
+Epígrafe 646.5 Comercio al por menor de labores de tabaco, realizado a través de máquinas automáticas, en régimen de autorizaciones de venta con recargo.
+Cuota mínima municipal: 2.070 pesetas (12,440951 euros) por máquina. Esta cuota la satisfará, exclusivamente, el titular del estable­cimiento o local en el cual la máquina esté instalada.
+Cuota nacional: 2.070 pesetas (12,440951 euros) por máquina. Esta cuota la satisfará, exclusivamente, el propietario de las máquinas.
+Epígrafe 646.6 Comercio al por menor de tabacos de todas clases y formas, en localidades donde no esté estancada la venta.
+Cuota mínima municipal de:
+– En poblaciones de más de 500.000 habitantes: 33.120 pesetas. (199,06 euros)
+– En poblaciones de más de 100.000 a 500.000 habitantes: 26.496 pesetas. (159,24 euros)
+– En poblaciones de más de 40.000 a 100.000 habitantes: 19.872 pesetas. (119,43 euros)
+– En poblaciones de más de 10.000 a 40.000 habitantes: 15.111 pesetas. (90,82 euros)
+– En las poblaciones restantes: 11.385 pesetas. (68,43 euros)
+Epígrafe 646.7 Comercio al por menor de labores de tabaco realizado por minusválidos físicos titulares de autorizaciones especiales.
+Nota: Los sujetos pasivos de este epígrafe tributarán por cuota cero.
+Epígrafe 646.8 Comercio al por menor de artículos para fumadores.
+Cuota mínima municipal de:
+– En poblaciones de más de 500.000 habitantes: 39.330 pesetas. (236,38 euros)
+– En poblaciones de más de 100.000 a 500.000 habitantes: 31.257 pesetas. (187,86 euros)
+– En poblaciones de más de 40.000 a 100.000 habitantes: 23.391 pesetas. (140,58 euros)
+– En poblaciones de más de 10.000 a 40.000 habitantes: 18.113 pesetas. (108,86 euros)
+– En las poblaciones restantes: 12.420 pesetas. (74,65 euros)
+Nota: Este epígrafe autoriza para realizar el comercio al menudeo, en pequeñas proporciones, de material de escribir, como carpetas, sobres y pliegos sueltos, plumas, lapiceros, bolígrafos, gomas, lacres, frascos de tinta, libretas, blocs, naipes, estampas y postales, siempre que los artículos mencionados no contengan metales preciosos.
+Notas comunes al grupo 646:
+1.ª Los sujetos pasivos matriculados en este Grupo podrán expender, sin pago de cuota adicional alguna, sellos de correos y efectos timbrados.
+2.ª Quienes no estando matriculados en este Grupo expendan sellos de correos y efectos timbrados, tributarán por esta actividad en régimen de cuota cero.
+Grupo 647. Comercio al por menor de productos alimenticios y bebidas en general.
+Epígrafe 647.1 Comercio al por menor de cualquier clase de productos alimenticios y de bebidas en estable­cimientos con vendedor.
+Cuota mínima municipal de:
+– En poblaciones de más de 500.000 habitantes: 37.260 pesetas. (223,94 euros)
+– En poblaciones de más de 100.000 a 500.000 habitantes: 31.050 pesetas. (186,61 euros)
+– En poblaciones de más de 40.000 a 100.000 habitantes: 24.840 pesetas. (149,29 euros)
+– En poblaciones de más de 10.000 a 40.000 habitantes: 18.630 pesetas. (111,97 euros)
+– En las poblaciones restantes: 15.525 pesetas. (93,31 euros)
+Notas:
+1.ª No están comprendidas en este epígrafe las actividades de comercio al por menor de carne y pescado frescos, ni la venta de tabacos.
+2.ª Este epígrafe faculta para el comercio al por menor de jabones y artículos para la limpieza del hogar.
+Epígrafe 647.2 Comercio al por menor de cualquier clase de productos alimenticios y de bebidas, en régimen de autoservicio o mixto en establecimientos cuya sala de ventas tenga una superficie inferior a 120 metros cuadrados.
+Cuota de: 44.505 pesetas. (267,48 euros)
+Epígrafe 647.3 Comercio al por menor de cualquier clase de productos alimenticios y de bebidas, en régimen de autoservicio o mixto en superservicios, denominados así cuando la superficie de su sala de ventas se halle comprendida entre 120 y 399 metros cuadrados.
+Cuota de: 109.710 pesetas. (659,37 euros)
+Epígrafe 647.4 Comercio al por menor de cualquier clase de productos alimenticios y bebidas, en régimen de autoservicio o mixto en supermercados, denominados así cuando la superficie de su sala de ventas sea igual o superior a 400 metros cuadrados.
+Cuota de: 183.195 pesetas. (1.101,02 euros)
+Nota: Este epígrafe faculta para la venta al por menor de los ar­tículos clasificados en los epígrafes 653.3 y 659.4.
+Notas comunes a los epígrafes 647.2, 647.3 y 647.4:
+1.ª No está comprendida en estos epígrafes la venta de tabaco.
+2.ª Estos epígrafes facultan para la venta al por menor y por el mismo sistema de artículos de droguería y perfumería.
+Epígrafe 647.5 Suministro de productos alimenticios y bebidas, excluido el tabaco, a través de máquinas expendedoras.
+Cuota mínima municipal: 1.160 pesetas (6,971740 euros) por máquina. Esta cuota la satisfará, exclusivamente, el titular del estable­cimiento o local en el cual la máquina esté instalada, siempre que perciba contraprestación por esta actividad.
+Cuota nacional: 1.160 pesetas (6,971740 euros) por máquina. Esta cuota la satisfará, exclusivamente, el propietario de las máquinas.
+
+## agrupacion-65 |  | from 1999-01-20
+Agrupación 65. Comercio al por menor de productos industriales no alimenticios realizado en establecimientos permanentes.
+Grupo 651. Comercio al por menor de productos textiles, confección, calzado, pieles y artículos de cuero.
+Epígrafe 651.1 Comercio al por menor de productos textiles, confecciones para el hogar, alfombras y similares y artículos de tapicería.
+Cuota mínima municipal de:
+– En poblaciones de más de 500.000 habitantes: 36.225 pesetas. (217,72 euros)
+– En poblaciones de más de 100.000 a 500.000 habitantes: 28.980 pesetas. (174,17 euros)
+– En poblaciones de más de 40.000 a 100.000 habitantes: 22.149 pesetas. (133,12 euros)
+– En poblaciones de más de 10.000 a 40.000 habitantes: 16.560 pesetas. (99,53 euros)
+– En las poblaciones restantes: 11.385 pesetas. (68,43 euros)
+Nota: Este epígrafe faculta para la venta al por menor, como complemento, de artículos de mercería y paquetería clasificados en el epígrafe 651.4 y no alcanza a las facultades de éste.
+Epígrafe 651.2 Comercio al por menor de toda clase de prendas para el vestido y tocado.
+Cuota mínima municipal de:
+– En poblaciones de más de 500.000 habitantes: 57.960 pesetas. (348,35 euros)
+– En poblaciones de más de 100.000 a 500.000 habitantes: 46.575 pesetas. (279,92 euros)
+– En poblaciones de más de 40.000 a 100.000 habitantes: 35.190 pesetas. (211,50 euros)
+– En poblaciones de más de 10.000 a 40.000 habitantes: 25.875 pesetas. (155,51 euros)
+– En las poblaciones restantes: 15.525 pesetas. (93,31 euros)
+Notas:
+1.ª Este epígrafe faculta para la venta de accesorios de vestido, tales como: abanicos, sombrillas, paraguas, bastones, etc.
+2.ª Asimismo, este epígrafe faculta para la venta al por menor, como complemento, de calzado, artículos de piel y demás clasificados en el epígrafe 651.6.
+3.ª Los sujetos pasivos matriculados en este epígrafe podrán realizar la venta al por menor de bisutería, exclusivamente.
+Epígrafe 651.3 Comercio al por menor de lencería y corsetería.
+Cuota mínima municipal de:
+– En poblaciones de más de 500.000 habitantes: 36.225 pesetas. (217,72 euros)
+– En poblaciones de más de 100.000 a 500.000 habitantes: 28.980 pesetas. (174,17 euros)
+– En poblaciones de más de 40.000 a 100.000 habitantes: 22.149 pesetas. (133,12 euros)
+– En poblaciones de más de 10.000 a 40.000 habitantes: 16.560 pesetas. (99,53 euros)
+– En las poblaciones restantes: 11.385 pesetas. (68,43 euros)
+Nota: Este epígrafe faculta para la venta al por menor, como complemento, de los artículos de mercería y paquetería clasificados en el epígrafe 651.4 y no alcanza a las facultades de éste.
+Epígrafe 651.4 Comercio al por menor de artículos de mercería y paquetería.
+Cuota mínima municipal de:
+– En poblaciones de más de 500.000 habitantes: 28.980 pesetas. (174,17 euros)
+– En poblaciones de más de 100.000 a 500.000 habitantes: 22.770 pesetas. (136,85 euros)
+– En poblaciones de más de 40.000 a 100.000 habitantes: 17.595 pesetas. (105,75 euros)
+– En poblaciones de más de 10.000 a 40.000 habitantes: 13.455 pesetas. (80,87 euros)
+– En las poblaciones restantes: 10.350 pesetas. (62,20 euros)
+Notas:
+1.ª Este epígrafe faculta para la venta al por menor, de prendas de vestir clasificadas en el epígrafe 651.2 satisfaciendo el 25 por ciento de la cuota de dicho epígrafe y no alcanza a las facultades de éste.
+2.ª Asimismo, este epígrafe faculta para la venta al por menor de bisutería, exclusivamente, clasificada en el epígrafe 659.5.
+3.ª Los sujetos pasivos matriculados en este epígrafe podrán realizar la venta de productos de higiene y aseo per­sonal.
+Epígrafe 651.5 Comercio al por menor de prendas especiales.
+Cuota mínima municipal de:
+– En poblaciones de más de 500.000 habitantes: 28.980 pesetas. (174,17 euros)
+– En poblaciones de más de 100.000 a 500.000 habitantes: 22.770 pesetas. (136,85 euros)
+– En poblaciones de más de 40.000 a 100.000 habitantes: 17.595 pesetas. (105,75 euros)
+– En poblaciones de más de 10.000 a 40.000 habitantes: 13.455 pesetas. (80,87 euros)
+– En las poblaciones restantes: 10.350 pesetas. (62,20 euros)
+Nota: Este epígrafe comprende el comercio al por menor de prendas de trabajo, uniformes, prendas de cuero y similares, prendas especiales para lluvia cosidas o de plástico soldado, prendas militares y deportivas, sacerdotales y religiosas, de teatro, etc.
+Epígrafe 651.6 Comercio al por menor de calzado, ar­tículos de piel e imitación o productos sustitutivos, cinturones, carteras, bolsos, maletas y artículos de viaje en general.
+Cuota mínima municipal de:
+– En poblaciones de más de 500.000 habitantes: 36.225 pesetas. (217,72 euros)
+– En poblaciones de más de 100.000 a 500.000 habitantes: 28.980 pesetas. (174,17 euros)
+– En poblaciones de más de 40.000 a 100.000 habitantes: 22.149 pesetas. (133,12 euros)
+– En poblaciones de más de 10.000 a 40.000 habitantes: 16.560 pesetas. (99,53 euros)
+– En las poblaciones restantes: 11.385 pesetas. (68,43 euros)
+Nota: Este epígrafe faculta para la venta al por menor, como complemento, de prendas de vestir de cuero, ante y napa, clasificadas en el epígrafe 651.2 y no alcanza a las facultades de éste.
+Epígrafe 651.7 Comercio al por menor de confecciones de peletería.
+Cuota mínima municipal de:
+– En poblaciones de más de 500.000 habitantes: 62.100 pesetas. (373,23 euros)
+– En poblaciones de más de 100.000 a 500.000 habitantes: 50.715 pesetas. (304,80 euros)
+– En poblaciones de más de 40.000 a 100.000 habitantes: 38.295 pesetas. (230,16 euros)
+– En poblaciones de más de 10.000 a 40.000 habitantes: 26.910 pesetas. (161,73 euros)
+– En las poblaciones restantes: 15.525 pesetas. (93,31 euros)
+Nota: Este epígrafe faculta para elaborar confecciones de peletería en el propio establecimiento, así como para realizar arreglos, limpieza y conservación de las confecciones clasificadas en el mismo.
+Asimismo, este epígrafe faculta para la venta al por menor, como complemento, de artículos de piel e imitación o productos sustitutivos, tales como cinturones, carteras, bolsos, etc.
+Grupo 652. Comercio al por menor de medicamentos y de productos farmacéuticos; comercio al por menor de artículos de droguería y limpieza; perfumería y cosméticos de todas clases y de productos químicos en general; comercio al por menor de hierbas y plantas en herbolarios.
+Epígrafe 652.1 Farmacias: Comercio al por menor de medicamentos, productos sanitarios y de higiene personal.
+Cuota mínima municipal de:
+– En poblaciones de más de 500.000 habitantes: 62.100 pesetas. (373,23 euros)
+– En poblaciones de más de 100.000 a 500.000 habitantes: 50.715 pesetas. (304,80 euros)
+– En poblaciones de más de 40.000 a 100.000 habitantes: 38.295 pesetas. (230,16 euros)
+– En poblaciones de más de 10.000 a 40.000 habitantes: 27.324 pesetas. (164,22 euros)
+– En las poblaciones restantes: 16.043 pesetas. (96,42 euros)
+Notas:
+1.ª Este epígrafe comprende la elaboración y dispen­sación de medicamentos tanto de uso humano como animal, entendiendo por medicamentos todos aquellos que vengan definidos como tales en la legislación vigente.
+Asimismo, faculta para dispensar productos sanitarios, materiales de cura (esterilizados, no esterilizados, esparadrapos, algodones, al­coholes, material de sutura, celulosas, termómetros, jeringuillas y agujas hipodérmicas), productos sanitarios para incontinencias, productos sanitarios de óptica, bolsas de agua y hielo, artículos higiénicos de goma o plástico, chupetes, biberones, humidificadores, aparatos de ortopedia con fines curativos, preventivos o correctores, material de ostomía, pequeño instrumental médico-quirúrgico de venta normal en farmacias, cosméticos de carácter dermofarmacéutico y productos de higiene personal, plantas medicinales, insecticidas de aplicación directa en personas o animales, alimentos específicos para la infancia, dietéticos y geriátricos, así como todos los utensilios para la aplicación de estos productos, aguas minero-medicinales, así como la toma de medidas físicas (peso, altura y tensión).
+2.ª Este epígrafe no incluye el ejercicio profesional del farmacéutico analista clínico.
+3.ª Los farmacéuticos que ejerzan la modalidad de óptica oftálmica y acústica audiométrica dentro de la oficina de farmacia, están facultados para la venta de aparatos y materiales de carácter sanitario, propios de este ejercicio profesional, abonando el 50 por ciento de la cuota del epígrafe 659.3 de comercio al por menor de óptica.
+Epígrafe 652.2 Comercio al por menor de productos de droguería, perfumería y cosmética, limpieza, pinturas, barnices, disolventes, papeles y otros productos para la decoración y de productos químicos.
+Cuota mínima municipal de:
+– En poblaciones de más de 500.000 habitantes: 45.540 pesetas. (273,70 euros)
+– En poblaciones de más de 100.000 a 500.000 habitantes: 36.225 pesetas. (217,72 euros)
+– En poblaciones de más de 40.000 a 100.000 habitantes: 26.910 pesetas. (161,73 euros)
+– En poblaciones de más de 10.000 a 40.000 habitantes: 19.665 pesetas. (118,19 euros)
+– En las poblaciones restantes: 12.420 pesetas. (74,65 euros)
+Notas:
+1.ª Este epígrafe faculta para la venta al por menor de los productos clasificados en el epígrafe 652.3.
+2.ª Asimismo, comprende la venta al por menor de productos fitosanitarios, de limpieza, químicos, artículos de plástico, artículos de velas y ceras, productos de higiene y aseo personal, jabones y detergentes, pinturas, barnices y disolventes, brochas, rodillos y útiles de pintor, papeles para la decoración, utensilios y materiales para las reparaciones en el hogar, pinturas artísticas (óleo, acuarela, acrílica, etc.), papeles, bastidores, telas sueltas, pincelería, utensilios y productos para la aplicación de pinturas artísticas, pilas y bombillas.
+Epígrafe 652.3 Comercio al por menor de productos de perfumería y cosmética, y de artículos para la higiene y el aseo personal.
+Cuota mínima municipal de:
+– En poblaciones de más de 500.000 habitantes: 36.225 pesetas. (217,72 euros)
+– En poblaciones de más de 100.000 a 500.000 habitantes: 28.980 pesetas. (174,17 euros)
+– En poblaciones de más de 40.000 a 100.000 habitantes: 22.149 pesetas. (133,12 euros)
+– En poblaciones de más de 10.000 a 40.000 habitantes: 16.560 pesetas. (99,53 euros)
+– En las poblaciones restantes: 11.385 pesetas. (68,43 euros)
+Notas:
+1.ª Este epígrafe comprende la venta al por menor de productos cosméticos, químicos para la cosmética, bisutería para el adorno personal que no contenga metales preciosos, artículos de tocador, aparatos eléctricos para la aplicación de perfumería, máquinas de afeitar, secadores de pelo y aparatos cosméticos de masaje y depilación.
+2.ª Los sujetos pasivos podrán realizar demostraciones de productos de cosmética y maquillaje en el propio local de venta.
+Epígrafe 652.4 Comercio al por menor de plantas y hierbas en herbolarios.
+Cuota de: 31.050 pesetas. (186,61 euros)
+Nota: Este epígrafe comprende la venta al por menor de plantas y hierbas en herbolarios (excepto los de venta exclusiva en farmacias) y faculta para el comercio al por menor de preparados dietéticos y de regímenes especiales, alimentos biológicos, macrobióticos y naturales, plantas medicinales y sus preparados, cosméticos naturales, libros informativos sobre los productos anteriores y su aplicación, así como productos afines.
+Grupo 653. Comercio al por menor de artículos para el equipamiento del hogar y la construcción.
+Epígrafe 653.1 Comercio al por menor de muebles (excepto los de oficina).
+Cuota mínima municipal de:
+– En poblaciones de más de 500.000 habitantes: 41.400 pesetas. (248,82 euros)
+– En poblaciones de más de 100.000 a 500.000 habitantes: 32.085 pesetas. (192,83 euros)
+– En poblaciones de más de 40.000 a 100.000 habitantes: 23.805 pesetas. (143,07 euros)
+– En poblaciones de más de 10.000 a 40.000 habitantes: 17.595 pesetas. (105,75 euros)
+– En las poblaciones restantes: 12.420 pesetas. (74,65 euros)
+Notas:
+1.ª Este epígrafe comprende la venta al por menor de toda clase de muebles (excepto los de oficina y cocina), colchones y somieres.
+Asimismo, comprende la venta al por menor, como complemento, de cuadros, lámparas, pinturas sin firma y otros objetos de decoración del hogar.
+2.ª Los sujetos pasivos matriculados en este epígrafe podrán ejercer la venta al por menor de los productos comprendidos en el epígrafe 651.1, satisfaciendo el 50 por ciento de la cuota asignada al mismo.
+3.ª En los locales en los que se ejerza la actividad clasificada en este epígrafe, la deducción a que se refiere la letra c) de la regla 14.ª1.F) de la Instrucción del impuesto será en todo caso del 20 por 100.
+Epígrafe 653.2 Comercio al por menor de material y aparatos eléctricos, electrónicos, electrodomésticos y otros aparatos de uso doméstico accionados por otro tipo de energía distinta de la eléctrica, así como de muebles de cocina.
+Cuota mínima municipal de:
+– En poblaciones de más de 500.000 habitantes: 72.450 pesetas. (435,43 euros)
+– En poblaciones de más de 100.000 a 500.000 habitantes: 63.135 pesetas. (379,45 euros)
+– En poblaciones de más de 40.000 a 100.000 habitantes: 51.750 pesetas. (311,02 euros)
+– En poblaciones de más de 10.000 a 40.000 habitantes: 35.190 pesetas. (211,50 euros)
+– En las poblaciones restantes: 18.630 pesetas. (111,97 euros)
+Notas:
+1.ª Este epígrafe faculta para la instalación y reparación de los aparatos clasificados en el mismo.
+2.ª Cuando el comercio al por menor al que se refiere este epígrafe se circunscriba exclusivamente a objetos de todas clases para instalaciones eléctricas tales como flexibles, llaves, cajetines, conductores aislados, cinta aislante, tubo Bergman y otros análogos, tubos metálicos, lámparas de incandescencia, fluorescencia y neón, así como lámparas y arañas que no contengan bronce u otros metales cincelados, la cuota será el 40 por 100 de la asignada a este epígrafe.
+Epígrafe 653.3 Comercio al por menor de artículos de menaje, ferretería, adorno, regalo o reclamo (incluyendo bisutería y pequeños electrodomésticos).
+Cuota mínima municipal de:
+– En poblaciones de más de 500.000 habitantes: 56.925 pesetas. (342,13 euros)
+– En poblaciones de más de 100.000 a 500.000 habitantes: 45.540 pesetas. (273,70 euros)
+– En poblaciones de más de 40.000 a 100.000 habitantes: 34.155 pesetas. (205,28 euros)
+– En poblaciones de más de 10.000 a 40.000 habitantes: 22.770 pesetas. (136,85 euros)
+– En las poblaciones restantes: 12.420 pesetas. (74,65 euros)
+Notas:
+1.ª Este epígrafe comprende el comercio al por menor de artículos de ferretería, trefilería, cerrajería, herrajes, metalistería, tornillería, jardinería, grifería, sanitario, cuchillería y sus similares cortantes, herramientas de todas clases, sean o no eléctricas, así como sus accesorios y recambios, maquinaria electroportátil, instrumentos de metal, artículos para unir, pegar y soldar, material de protección personal, material eléctrico y de fontanería, pintura, artículos y vestuario profesional para la protección personal, artículos de seguridad, lubricantes, aceites de uso industrial y engrasadoras, cubertería, artículos de mesa y cocina, siempre que en su fabricación no se empleen metales preciosos, aparatos de uso doméstico sean o no eléctricos, llaves en bruto y mecanizadas, estanterías, bancos de trabajo y armarios metálicos, pequeña maquinaria a pie de obra, tableros, listones y otros artículos de madera para el mantenimiento y mejora del hogar, materiales envasados para las reparaciones de albañilería, utensilios de plástico y materiales para la práctica del bricolage.
+2.ª Este epígrafe faculta para el duplicado de llaves, así como para la venta de cordelería, efectos navales y gas.
+Epígrafe 653.4 Comercio al por menor de materiales de construcción y de artículos y mobiliario de saneamiento.
+Cuota mínima municipal de:
+– En poblaciones de más de 500.000 habitantes: 50.715 pesetas. (304,80 euros)
+– En poblaciones de más de 100.000 a 500.000 habitantes: 40.365 pesetas. (242,60 euros)
+– En poblaciones de más de 40.000 a 100.000 habitantes: 30.015 pesetas. (180,39 euros)
+– En poblaciones de más de 10.000 a 40.000 habitantes: 22.770 pesetas. (136,85 euros)
+– En las poblaciones restantes: 12.420 pesetas. (74,65 euros)
+Nota: Los sujetos pasivos clasificados en este epígrafe están facultados para instalar los cristales que vendan.
+Epígrafe 653.5 Comercio al por menor de puertas, ventanas y persianas, molduras y marcos, tarimas y parqué-mosaico, cestería y artículos de corcho.
+Cuota mínima municipal de:
+– En poblaciones de más de 500.000 habitantes: 33.120 pesetas. (199,06 euros)
+– En poblaciones de más de 100.000 a 500.000 habitantes: 25.875 pesetas. (155,51 euros)
+– En poblaciones de más de 40.000 a 100.000 habitantes: 19.665 pesetas. (118,19 euros)
+– En poblaciones de más de 10.000 a 40.000 habitantes: 15.525 pesetas. (93,31 euros)
+– En las poblaciones restantes: 11.385 pesetas. (68,43 euros)
+Epígrafe 653.6. Comercio al por menor de artículos de «bricolaje».
+Cuota mínima municipal de:
+– En poblaciones de más de 500.000 habitantes: 53.820 pesetas. (323,46 euros)
+– En poblaciones de más de 100.000 a 500.000 habitantes: 42.435 pesetas. (255,04 euros)
+– En poblaciones de más de 40.000 a 100.000 habitantes: 32.085 pesetas. (192,83 euros)
+– En poblaciones de más de 10.000 a 40.000 habitantes: 22.770 pesetas. (136,85 euros)
+– En las poblaciones restantes: 12.420 pesetas. (74,65 euros)
+Nota: Los sujetos pasivos clasificados en este epígrafe están facultados para la venta al por menor de los accesorios y complementos relacionados con esta actividad.
+Epígrafe 653.9 Comercio al por menor de otros artículos para el equipamiento del hogar n.c.o.p.
+Cuota mínima municipal de:
+– En poblaciones de más de 500.000 habitantes: 40.365 pesetas. (242,60 euros)
+– En poblaciones de más de 100.000 a 500.000 habitantes: 32.085 pesetas. (192,83 euros)
+– En poblaciones de más de 40.000 a 100.000 habitantes: 23.805 pesetas. (143,07 euros)
+– En poblaciones de más de 10.000 a 40.000 habitantes: 17.595 pesetas. (105,75 euros)
+– En las poblaciones restantes: 12.420 pesetas. (74,65 euros)
+Grupo 654. Comercio al por menor de vehículos terrestres, aeronaves y embarcaciones y de maquinaria, accesorios y piezas de recambio.
+Epígrafe 654.1 Comercio al por menor de vehículos terrestres.
+Cuota mínima municipal de:
+– En poblaciones de más de 500.000 habitantes: 50.715 pesetas. (304,80 euros)
+– En poblaciones de más de 100.000 a 500.000 habitantes: 40.365 pesetas.(242,60 euros)
+– En poblaciones de más de 40.000 a 100.000 habitantes: 30.015 pesetas. (180,39 euros)
+– En poblaciones de más de 10.000 a 40.000 habitantes: 22.770 pesetas. (136,85 euros)
+– En las poblaciones restantes: 14.490 pesetas. (87,09 euros)
+Nota: Este epígrafe faculta para la venta al por menor de lubri­cantes, accesorios, recambios y herramientas para los indicados vehículos.
+Epígrafe 654.2 Comercio al por menor de accesorios y piezas de recambio para vehículos terrestres.
+Cuota mínima municipal de:
+– En poblaciones de más de 500.000 habitantes: 40.365 pesetas. (242,60 euros)
+– En poblaciones de más de 100.000 a 500.000 habitantes: 32.085 pesetas. (192,83 euros)
+– En poblaciones de más de 40.000 a 100.000 habitantes: 23.805 pesetas. (143,07 euros)
+– En poblaciones de más de 10.000 a 40.000 habitantes: 17.595 pesetas. (105,75 euros)
+– En las poblaciones restantes: 12.420 pesetas. (74,65 euros)
+Nota: Este epígrafe faculta para la venta al por menor de lubricantes y herramientas para vehículos.
+Epígrafe 654.3 Comercio al por menor de vehículos aéreos.
+Cuota mínima municipal de:
+– En poblaciones de más de 500.000 habitantes: 50.715 pesetas. (304,80 euros)
+– En poblaciones de más de 100.000 a 500.000 habitantes: 40.365 pesetas. (242,60 euros)
+– En poblaciones de más de 40.000 a 100.000 habitantes: 30.015 pesetas. (180,39 euros)
+– En poblaciones de más de 10.000 a 40.000 habitantes: 22.770 pesetas. (136,85 euros)
+– En las poblaciones restantes: 14.490 pesetas. (87,09 euros)
+Nota: Este epígrafe faculta para la venta al por menor de lubri­cantes, accesorios, recambios y herramientas para los indicados vehículos.
+Epígrafe 654.4 Comercio al por menor de vehículos fluviales y marítimos de vela o motor y deportivos.
+Cuota mínima municipal de:
+– En poblaciones de más de 500.000 habitantes: 41.400 pesetas. (248,82 euros)
+– En poblaciones de más de 100.000 a 500.000 habitantes: 33.120 pesetas. (199,06 euros)
+– En poblaciones de más de 40.000 a 100.000 habitantes: 24.840 pesetas. (149,29 euros)
+– En poblaciones de más de 10.000 a 40.000 habitantes: 18.630 pesetas. (111,97 euros)
+– En las poblaciones restantes: 12.420 pesetas. (74,65 euros)
+Nota: Este epígrafe faculta para la venta al por menor de lubri­cantes, accesorios, recambios y herramientas para los indicados vehículos.
+Epígrafe 654.5 Comercio al por menor de toda clase de maquinaria (excepto aparatos del hogar, de oficina, médicos, ortopédicos, ópticos y fotográficos).
+Cuota mínima municipal de:
+– En poblaciones de más de 500.000 habitantes: 50.715 pesetas. (304,80 euros)
+– En poblaciones de más de 100.000 a 500.000 habitantes: 40.365 pesetas. (242,60 euros)
+– En poblaciones de más de 40.000 a 100.000 habitantes: 30.015 pesetas. (180,39 euros)
+– En poblaciones de más de 10.000 a 40.000 habitantes: 22.770 pesetas. (136,85 euros)
+– En las poblaciones restantes: 14.490 pesetas. (87,09 euros)
+Nota: Este epígrafe faculta para la venta al por menor de lubricantes, accesorios, recambios y herramientas para la indicada maquinaria.
+Epígrafe 654.6. Comercio al por menor de cubiertas, bandas o bandajes y cámaras de aire para toda clase de vehículos.
+Cuota mínima municipal de:
+En poblaciones de más de 500.000 habitantes: 40.365 pesetas. (242,60 euros)
+En poblaciones de más de 100.000 a 500.000 habitantes: 32.085 pesetas. (192,83 euros)
+En poblaciones de más de 40.000 a 100.000 habitantes: 23.805 pesetas. (143,07 euros)
+En poblaciones de más de 10.000 a 40.000 habitantes: 17.595 pesetas. (105,75 euros)
+En las poblaciones restantes: 12.420 pesetas. (74,65 euros)
+Notas:
+1.ª Este epígrafe faculta para el comercio al por mayor de los artículos clasificados en el mismo.
+2.ª Los sujetos pasivos matriculados en este epígrafe podrán, incrementando un 20 por 100 las cuotas correspondientes, realizar el montaje, equilibrado, alineación y reparación de los artículos que comercialicen.
+Grupo 655. Comercio al por menor de combustibles, carburantes y lubricantes.
+Epígrafe 655.1 Comercio al por menor de combustibles de todas clases, excepto gases y carburantes.
+Cuota mínima municipal de:
+– En poblaciones de más de 500.000 habitantes: 36.225 pesetas. (217,72 euros)
+– En poblaciones de más de 100.000 a 500.000 habitantes: 28.980 pesetas. (174,17 euros)
+– En poblaciones de más de 40.000 a 100.000 habitantes: 20.700 pesetas. (124,41 euros)
+– En poblaciones de más de 10.000 a 40.000 habitantes: 15.525 pesetas. (93,31 euros)
+– En las poblaciones restantes: 12.420 pesetas. (74,65 euros)
+Epígrafe 655.2 Comercio al por menor de gases combustibles de todas clases.
+Cuota mínima municipal de:
+– En poblaciones de más de 500.000 habitantes: 62.100 pesetas. (373,23 euros)
+– En poblaciones de más de 100.000 a 500.000 habitantes: 50.715 pesetas. (304,80 euros)
+– En poblaciones de más de 40.000 a 100.000 habitantes: 38.295 pesetas. (230,16 euros)
+– En poblaciones de más de 10.000 a 40.000 habitantes: 26.910 pesetas. (161,73 euros)
+– En las poblaciones restantes: 15.525 pesetas. (93,31 euros)
+Epígrafe 655.3 Comercio al por menor de carburantes para el surtido de vehículos y aceites y grasas lubricantes.
+Cuota de: 40.365 pesetas. (242,60 euros)
+Grupo 656. Comercio al por menor de bienes usados tales como muebles, prendas y enseres ordinarios de uso doméstico
+Cuota mínima municipal de:
+– En poblaciones de más de 500.000 habitantes: 25.875 pesetas. (155,51 euros)
+– En poblaciones de más de 100.000 a 500.000 habitantes: 20.700 pesetas. (124,41 euros)
+– En poblaciones de más de 40.000 a 100.000 habitantes: 16.560 pesetas. (99,53 euros)
+– En poblaciónes de más de 10.000 a 40.000 habitantes: 12.420 pesetas. (74,65 euros)
+– En las poblaciones restantes: 8.280 pesetas. (49,76 euros)
+Nota: Este Grupo no faculta para el comercio al por menor de bienes tales como artículos de joyería, bisutería y relojería, antigüedades, obras de arte, elementos de transporte, maquinaria y equipamiento industrial y de oficina y material y aparatos electrónicos.
+Grupo 657. Comercio al por menor de instrumentos musicales en general, así como de sus accesorios
+Cuota mínima municipal de:
+– En poblaciones de más de 500.000 habitantes: 36.225 pesetas. (217,72 euros)
+– En poblaciones de más de 100.000 a 500.000 habitantes: 30.015 pesetas. (180,39 euros)
+– En poblaciones de más de 40.000 a 100.000 habitantes: 22.770 pesetas. (136,85 euros)
+– En poblaciones de más de 10.000 a 40.000 habitantes: 17.595 pesetas. (105,75 euros)
+– En las poblaciones restantes: 13.455 pesetas. (80,87 euros)
+Nota: Este Grupo comprende el comercio al por menor de papel pautado de música y composiciones musicales de todas clases, así como la reparación manual de los instrumentos vendidos.
+Grupo 659. Otro comercio al por menor.
+Epígrafe 659.1. Comercio al por menor de sellos, monedas, medallas conmemorativas, billetes para coleccionistas, obras de arte y antigüedades, minerales sueltos o en colecciones, fósiles, insectos, conchas, plantas y animales disecados.
+Cuota mínima municipal de:
+En poblaciones de más de 500.000 habitantes: 32.000 pesetas. (192,32 euros)
+En poblaciones de más de 100.000 a 500.000 habitantes: 25.000 pesetas. (150,25 euros)
+En poblaciones de más de 40.000 a 100.000 habitantes: 19.000 pesetas. (114,19 euros)
+En poblaciones de más de 10.000 a 40.000 habitantes: 15.000 pesetas. (90,15 euros)
+En las poblaciones restantes: 11.000 pesetas. (66,11 euros)
+Nota: Este epígrafe faculta para el comercio al por mayor de los artículos clasificados en el mismo, excepto obras de arte y antigüedades.
+Epígrafe 659.2 Comercio al por menor de muebles de oficina y de máquinas y equipos de oficina.
+Cuota mínima municipal de:
+– En poblaciones de más de 500.000 habitantes: 40.365 pesetas. (242,60 euros)
+– En poblaciones de más de 100.000 a 500.000 habitantes: 32.085 pesetas. (192,83 euros)
+– En poblaciones de más de 40.000 a 100.000 habitantes: 23.805 pesetas. (143,07 euros)
+– En poblaciones de más de 10.000 a 40.000 habitantes: 17.595 pesetas. (105,75 euros)
+– En las poblaciones restantes: 12.420 pesetas. (74,65 euros)
+Epígrafe 659.3 Comercio al por menor de aparatos e instrumentos médicos, ortopédicos, ópticos y fotográficos.
+Cuota mínima municipal de:
+– En poblaciones de más de 500.000 habitantes: 33.120 pesetas. (199,06 euros)
+– En poblaciones de más de 100.000 a 500.000 habitantes: 25.875 pesetas. (155,51 euros)
+– En poblaciones de más de 40.000 a 100.000 habitantes: 19.665 pesetas. (118,19 euros)
+– En poblaciones de más de 10.000 a 40.000 habitantes: 15.525 pesetas. (93,31 euros)
+– En las poblaciones restantes: 11.385 pesetas. (68,43 euros)
+Nota: Los sujetos pasivos clasificados en este epígrafe que vendan material fotográfico están facultados para la recepción de carretes fotográficos y posterior entrega de las correspondientes fotografías reveladas por un laboratorio ajeno.
+Epígrafe 659.4. Comercio al por menor de libros, periódicos, artículos de papelería y escritorio, y artículos de dibujo y bellas artes.
+Cuota mínima municipal de:
+En poblaciones de más de 500.000 habitantes: 31.050 pesetas. (186,61 euros)
+En poblaciones de más de 100.000 a 500.000 habitantes: 24.840 pesetas. (149,29 euros)
+En poblaciones de más de 40.000 a 100.000 habitantes: 18.630 pesetas. (111,97 euros)
+En poblaciones de más de 10.000 a 40.000 habitantes: 14.283 pesetas. (85,84 euros)
+En las poblaciones restantes: 10.350 pesetas. (62,20 euros)
+Notas:
+1.ª Este epígrafe faculta para la venta al por menor de juguetes no mecánicos ni eléctricos ni electrónicos.
+2.ª Se clasifican en este epígrafe los denominados “quioscos de prensa”, entendiendo por tales los establecimientos que tengan como actividad principal el comercio al por menor de prensa y publicaciones periódicas, así como de artículos de venta tradicional en los referidos quioscos, tales como dulces, golosinas, frutos secos, helados, tarjetas de transporte público, para uso telefónico y otras similares, etc.
+Los sujetos pasivos a que se refiere el párrafo anterior, con carácter accesorio y sin pago de cuota adicional alguna, podrán vender al por menor en dichos quioscos publicaciones y colecciones en soportes tales como “cd-rom”, cintas magnetoscópicas y magnetofónicas, “compact-disc”, etc.
+Epígrafe 659.5 Comercio al por menor de artículos de joyería, relojería, platería y bisutería.
+Cuota mínima municipal de:
+– En poblaciones de más de 500.000 habitantes: 82.800 pesetas. (497,64 euros)
+– En poblaciones de más de 100.000 a 500.000 habitantes: 67.275 pesetas. (404,33 euros)
+– En poblaciones de más de 40.000 a 100.000 habitantes: 51.750 pesetas. (311,02 euros)
+– En poblaciones de más de 10.000 a 40.000 habitantes: 36.225 pesetas. (217,72 euros)
+– En las poblaciones restantes: 20.700 pesetas. (124,41 euros)
+Notas:
+1.ª Este epígrafe faculta para reparar, en el propio establecimiento, los artículos que en el mismo se especifican.
+2.ª El comercio al por menor de bisutería exclusivamente, tributará al 50 por 100 de las cuotas anteriores. La misma reducción de las cuotas en el 50 por 100 se aplicará al comercio al por menor de relojería exclusivamente.
+3.ª Este epígrafe faculta para la venta en el propio establecimiento de objetos de cristal, bronce y otros metales, como espejos, arañas, lámparas, candelabros y demás artículos de adorno.
+Epígrafe 659.6 Comercio al por menor de juguetes, ar­tículos de deporte, prendas deportivas de vestido, calzado y tocado, armas, cartuchería y artículos de pirotecnia.
+Cuota mínima municipal de:
+– En poblaciones de más de 500.000 habitantes: 36.225 pesetas. (217,72 euros)
+– En poblaciones de más de 100.000 a 500.000 habitantes: 28.980 pesetas. (174,17 euros)
+– En poblaciones de más de 40.000 a 100.000 habitantes: 22.149 pesetas. (133,12 euros)
+– En poblaciones de más de 10.000 a 40.000 habitantes: 16.560 pesetas. (99,53 euros)
+– En las poblaciones restantes: 11.385 pesetas. (68,43 euros)
+Nota: Este epígrafe comprende la venta al por menor de artículos para parques infantiles, tales como toboganes, columpios, etc.
+Epígrafe 659.7 Comercio al por menor de semillas, abonos, flores y plantas y pequeños animales.
+Cuota mínima municipal de:
+– En poblaciones de más de 500.000 habitantes: 31.050 pesetas. (186,61 euros)
+– En poblaciones de más de 100.000 a 500.000 habitantes: 24.840 pesetas. (149,29 euros)
+– En poblaciones de más de 40.000 a 100.000 habitantes: 18.630 pesetas. (111,97 euros)
+– En poblaciones de más de 10.000 a 40.000 habitantes: 14.490 pesetas. (87,09 euros)
+– En las poblaciones restantes: 10.350 pesetas. (62,20 euros)
+Nota: Este epígrafe faculta para la venta al por menor de toda clase de productos químicos y artículos relacionados con la jardinería, floristería y cuidado de pequeños animales.
+Epígrafe 659.8 Comercio al por menor denominado «sex-shop».
+Cuota mínima municipal de:
+– En poblaciones de más de 500.000 habitantes: 40.365 pesetas. (242,60 euros)
+– En poblaciones de más de 100.000 a 500.000 habitantes: 32.085 pesetas. (192,83 euros)
+– En poblaciones de más de 40.000 a 100.000 habitantes: 23.805 pesetas. (143,07 euros)
+– En poblaciones de más de 10.000 a 40.000 habitantes: 17.595 pesetas. (105,75 euros)
+– En las poblaciones restantes: 12.420 pesetas. (74,65 euros)
+Notas:
+1.ª Cuando en estos establecimientos se presten servicios, tales como masajes, saunas, cabinas de proyección, etc., la cuantía de la cuota de este epígrafe se incrementará en un 75 por ciento.
+2.ª Se clasificarán en este epígrafe las prestaciones de los expresados servicios, sin comercio al por menor, en cuyo caso se satisfará una cuota de 30.000 pesetas. (180,30 euros)
+Epígrafe 659.9 Comercio al por menor de otros productos no especificados en esta Agrupación, excepto los que deban clasificarse en el epígrafe 653.9.
+Cuota mínima municipal de:
+En poblaciones de más de 500.000 habitantes: 99.360 pesetas. (597,17 euros)
+En poblaciones de más de 100.000 a 500.000 habitantes: 80.730 pesetas. (485,20 euros)
+En poblaciones de más de 40.000 a 100.000 habitantes: 62.100 pesetas. (373,23 euros)
+En poblaciones de más de 10.000 a 40.000 habitantes: 43.470 pesetas. (261,26 euros)
+En las poblaciones restantes: 24.840 pesetas. (149,29 euros)
+Nota común a las agrupaciones 64 y 65:
+Cuando los locales en los que se ejerzan las actividades clasificadas en las Agrupaciones 64 y 65 tengan una superficie computable inferior a 50 metros cuadrados, la cuota de los grupos o epígrafes correspondientes será el 50 por 100 de la señalada en cada caso. Cuando dicha superficie computable se encuentre comprendida entre 50 y 70 metros cuadrados la cuota de los grupos o epígrafes correspondientes será el 80 por 100 de la señalada en cada caso.
+
+## agrupacion-66 |  | from 2021-01-01
+Agrupación 66. Comercio mixto o integrado; comercio al por menor fuera de un establecimiento comercial permanente (ambulancia, mercadillos y mercados ocasionales o periódicos); comercio en régimen de expositores en depósito y mediante aparatos automáticos; comercio al por menor por correo y catálogo de productos diversos.
+Grupo 661. Comercio mixto o integrado en grandes su­perficies.
+Epígrafe 661.1 Comercio en grandes almacenes, entendiendo por tales aquellos establecimientos que ofrecen un surtido amplio y, en general, profundo de varias gamas de productos (principalmente artículos para el equipamiento del hogar, confección, calzado, perfumería, alimentación, etc.), presentados en departamentos múltiples; en general con la asistencia de un personal de venta y que ponen además diversos servicios a disposición de los clientes.
+Cuota de:
+Hasta 10.000 m2: 280 pesetas por m2. (1,682834 euros)
+De 10.001 a 20.000 m2: 271 pesetas por m2. (1,628743 euros)
+De 20.001 a 30.000 m2: 235 pesetas por m2. (1,412378 euros)
+De 30.001 a 40.000 m2: 225 pesetas por m2. (1,352277 euros)
+De 40.001 a 50.000 m2: 214 pesetas por m2. (1,286166 euros)
+De 50.001 a 60.000 m2: 188 pesetas por m2. (1,129903 euros)
+De 60.001 a 70.000 m2: 175 pesetas por m2. (1,051771 euros)
+Exceso de 70.000 m2: 75 pesetas por m2. (0,450759 euro)
+Epígrafe 661.2 Comercio en hipermercados, entendiendo por tales aquellos establecimientos que ofrecen principalmente en autoservicio un amplio surtido de productos alimenticios y no alimenticios de gran venta, que disponen, normalmente, de estacionamientos y ponen además diversos servicios a disposición de los clientes.
+Cuota de:
+Hasta 10.000 m2: 233 pesetas por m2. (1,400358 euros)
+De 10.001 a 20.000 m2: 223 pesetas por m2. (1,340257 euros)
+De 20.001 a 30.000 m2: 207 pesetas por m2. (1,244095 euros)
+Exceso de 30.000 m2: 185 pesetas por m2. (1,111872 euros)
+Epígrafe 661.3 Comercio en almacenes populares, entendiendo por tales aquellos establecimientos que ofrecen en secciones múltiples y venden en autoservicio o en preselección un surtido relativamente amplio y poco profundo de bienes de consumo, con una gama de precios baja y un servicio reducido.
+Cuota de:
+Hasta 1.500 m2: 109 pesetas por m2. (0,655103 euro)
+De 1.501 a 3.000 m2: 99 pesetas por m2. (0,595002 euro)
+De 3.001 a 5.000 m2: 88 pesetas por m2. (0,528891 euro)
+Exceso de 5.000 m2: 78 pesetas por m2. (0,468789 euro)
+Epígrafe 661.9. Otro comercio mixto o integrado en grandes superficies, entendiendo por tal el realizado de forma especializada en establecimientos con una superficie útil para la exposición y venta al público igual o superior a los 2.500 m² de productos tales como los relacionados con el bricolaje y el equipamiento del hogar, mobiliario para el hogar y la oficina, artículos electrónicos y electrodomésticos, artículos para el automóvil, artículos para el deporte u otros.
+Cuota de:
+Hasta 10.000 m²: 1,40 euros por m².
+De 10.001 a 20.000 m²: 1,35 euros por m².
+De 20.001 a 30.000 m²: 1,25 euros por m².
+Exceso de 30.000 m²: 1,15 por m².
+Nota: Se entenderá por superficie útil para la exposición y venta al público aquella en la que se exponen artículos para su venta directa, esté cubierta o no y sea utilizable efectivamente por el consumidor.
+Notas comunes a este grupo:
+1.ª Los sujetos pasivos matriculados en este grupo podrán realizar, sin pago de cuota adicional alguna, comercio al por mayor y al por menor, así como todas aquellas otras actividades que les son propias, tales como aparcamiento, cafetería-restaurante, salones de peluquería y belleza, agencia de viajes, confección a medida, montaje y colocación de sus artículos, cámaras frigoríficas, elaboración y preparación de alimentos, etc., así como ceder a terceros el uso de espacios dentro del local, por cualquier título y mediante contraprestación, para la realización de actividades económicas.
+2.ª A efectos del cálculo de las cuotas de este grupo, se computará la superficie íntegra del establecimiento (gran almacén, hipermercado, almacén popular u otra gran superficie), incluyendo las zonas destinadas a oficinas, aparcamiento cubierto, almacenes, etc. Asimismo, se computarán las zonas ocupadas por terceros en virtud de cesión de uso o por cualquier otro título. No se computarán, sin embargo, las superficies descubiertas cualquiera que sea su destino.
+3.ª Quienes en virtud de cesión de uso, o por cualquier otro título, ocupen zonas de los establecimientos de referencia para el ejercicio de actividades económicas, tributarán por la cuota que corresponda en función de la actividad que realicen, sin que a efectos del impuesto tales zonas tengan la consideración de local.
+4.ª No está comprendida en este grupo la venta de tabaco.
+Grupo 662. Comercio mixto o integrado al por menor.
+Epígrafe 662.1 Comercio al por menor de toda clase de artículos en economatos y cooperativas de consumo.
+Cuota de: 108.675 pesetas. (653,15 euros)
+Epígrafe 662.2 Comercio al por menor de toda clase de artículos, incluyendo alimentación y bebidas, en estable­cimientos distintos de los especificados en el grupo 661 y en el epígrafe 662.1.
+Cuota de: 67.275 pesetas. (404,33 euros)
+Nota: Cuando el establecimiento esté ubicado en un municipio con población de derecho inferior a 2.500 habitantes, tributará por una cuota de 6.210 pesetas. (37,32 euros)
+Notas comunes al grupo 662:
+1.ª Cuando los locales en los que se ejerza la actividad clasificada en este Grupo tenga una superficie computable inferior a 50 metros cuadrados, su cuota será el 50 por 100 de la que corresponda. Cuando dicha superficie computable se encuentre comprendida entre 50 y 70 metros cuadrados su cuota será el 80 por 100 de la que corresponda.
+2.ª No está comprendida en este grupo la venta de tabaco.
+Grupo 663. Comercio al por menor fuera de un establecimiento comercial permanente (ambulancia, mercadillos y mercados ocasionales o periódicos).
+Epígrafe 663.1 Comercio al por menor fuera de un establecimiento comercial permanente de productos alimenticios, incluso bebidas y helados.
+Cuota mínima municipal de:
+– En poblaciones de más de 500.000 habitantes: 21.114 pesetas. (126,90 euros)
+– En poblaciones de más de 100.000 a 500.000 habitantes: 16.974 pesetas. (102,02 euros)
+– En poblaciones de más de 40.000 a 100.000 habitantes: 12.731 pesetas. (76,51 euros)
+– En poblaciones de más de 10.000 a 40.000 habitantes: 9.936 pesetas. (59,72 euros)
+– En las poblaciones restantes: 8.487 pesetas. (51,01 euros)
+Cuota provincial de: 52.785 pesetas. (317,24 euros)
+Cuota nacional de: 74.520 pesetas. (447,87 euros)
+Nota: Para aquel comercio al por menor fuera de un establecimiento comercial permanente dedicado exclusivamente al comercio al por menor de masas fritas, con o sin coberturas o rellenos, patatas fritas, productos de aperitivos, frutos secos, golosinas, preparación de chocolate y bebidas refrescantes, se faculta a que pueda elaborar los productos propios de churrería y patatas fritas en la propia instalación o vehículo, siempre que su comercialización se realice en la propia instalación de venta.
+Epígrafe 663.2 Comercio al por menor fuera de un establecimiento comercial permanente de artículos textiles y de confección.
+Cuota mínima municipal de:
+– En poblaciones de más de 500.000 habitantes: 21.114 pesetas. (126,90 euros)
+– En poblaciones de más de 100.000 a 500.000 habitantes: 16.974 pesetas. (102,02 euros)
+– En poblaciones de más de 40.000 a 100.000 habitantes: 12.731 pesetas. (76,51 euros)
+– En poblaciones de más de 10.000 a 40.000 habitantes: 9.936 pesetas. (59,72 euros)
+– En las poblaciones restantes: 8.487 pesetas. (51,01 euros)
+Cuota provincial de: 52.785 pesetas. (317,24 euros)
+Cuota nacional de: 74.520 pesetas. (447,87 euros)
+Epígrafe 663.3 Comercio al por menor fuera de un establecimiento comercial permanente de calzado, pieles y artículos de cuero.
+Cuota mínima municipal de:
+– En poblaciones de más de 500.000 habitantes: 21.114 pesetas. (126,90 euros)
+– En poblaciones de más de 100.000 a 500.000 habitantes: 16.974 pesetas. (102,02 euros)
+– En poblaciones de más de 40.000 a 100.000 habitantes: 12.731 pesetas. (76,51 euros)
+– En poblaciones de más de 10.000 a 40.000 habitantes: 9.936 pesetas. (59,72 euros)
+– En las poblaciones restantes: 8.487 pesetas. (51,01 euros)
+Cuota provincial de: 52.785 pesetas. (317,24 euros)
+Cuota nacional de: 74.520 pesetas. (447,87 euros)
+Epígrafe 663.4 Comercio al por menor fuera de un establecimiento comercial permanente de artículos de droguería y cosméticos y de productos químicos en general.
+Cuota mínima municipal de:
+– En poblaciones de más de 500.000 habitantes: 21.114 pesetas. (126,90 euros)
+– En poblaciones de más de 100.000 a 500.000 habitantes: 16.974 pesetas. (102,02 euros)
+– En poblaciones de más de 40.000 a 100.000 habitantes: 12.731 pesetas. (76,51 euros)
+– En poblaciones de más de 10.000 a 40.000 habitantes: 9.936 pesetas. (59,72 euros)
+– En las poblaciones restantes: 8.487 pesetas. (51,01 euros)
+Cuota provincial de: 52.785 pesetas. (317,24 euros)
+Cuota nacional de: 74.520 pesetas. (447,87 euros)
+Epígrafe 663.9. Comercio al por menor fuera de un establecimiento comercial permanente de otras clases de mercancías n.c.o.p.
+Cuota mínima municipal de:
+En poblaciones de más de 500.000 habitantes: 21.114 pesetas. (126,90 euros)
+En poblaciones de más de 100.000 a 500.000 habitantes: 16.974 pesetas. (102,02 euros)
+En poblaciones de más de 40.000 a 100.000 habitantes: 12.731 pesetas. (76,51 euros)
+En poblaciones de más de 10.000 a 40.000 habitantes: 9.936 pesetas. (59,72 euros)
+En las poblaciones restantes: 8.487 pesetas. (51,01 euros)
+Cuota provincial de 52.785 pesetas. (317,24 euros)
+Cuota nacional de 74.520 pesetas. (447,87 euros)
+Nota: Los sujetos pasivos que ejerzan su actividad en un solo mercado o feria de carácter discontinuo o de temporada tales como mercados navideños, ferias del libro, etc., y a los solos efectos de esta actividad, tributarán por una cuota mínima municipal de 6.210 pesetas. (37,32 euros)
+Grupo 664. Comercio en régimen de expositores en depósito y mediante aparatos automáticos.
+Epígrafe 664.1. Venta de toda clase de artículos diversos en régimen de expositores en depósito:
+Cuota mínima municipal de 828 pesetas por vitrina. (4,976380 euros)
+Esta cuota la satisfará, exclusivamente, el titular del establecimiento o local donde esté instalada la vitrina.
+Cuota nacional de:
+Hasta 500 vitrinas: 31.268 pesetas. (187,92 euros)
+Hasta 1.000 vitrinas: 62.535 pesetas. (375,84 euros)
+Hasta 2.000 vitrinas: 93.803 pesetas. (563,77 euros)
+Hasta 4.000 vitrinas: 125.080 pesetas. (751,75 euros)
+Hasta 6.000 vitrinas: 156.348 pesetas. (939,67 euros)
+Hasta 8.000 vitrinas: 187.615 pesetas. (1.127,59 euros)
+Más de 8.000 vitrinas: 218.882 pesetas. (1.315,51 euros)
+Esta cuota la satisfará, exclusivamente, el propietario de las vitrinas.
+Nota: Los titulares de los establecimientos o locales donde estén instaladas las vitrinas incrementarán la cuota correspondiente a la actividad principal que realizan en dichos establecimientos o locales, con el importe de la cuota municipal que resulte asignada a este epígrafe.
+A efectos de la liquidación del Impuesto, el índice municipal previsto en el artículo 89 de la Ley 39/1988, de 28 de diciembre, reguladora de las Haciendas Locales, sólo se aplicará sobre la parte de la cuota de tarifa incrementada correspondiente a la actividad específica del sujeto pasivo, pero no sobre la parte correspondiente a las vitrinas instaladas en el local.
+Epígrafe 664.2. Puntos de recarga de vehículos eléctricos.
+Cuota mínima municipal de: 13,56 euros por cada punto de recarga.
+Esta cuota la satisfará, exclusivamente, el titular del establecimiento o local en el que el punto de recarga esté instalado.
+Cuota nacional de: 13,56 euros por cada punto de recarga.
+Esta cuota la satisfará, exclusivamente, el propietario de los puntos de recarga.
+Epígrafe 664.9: Comercio al por menor de artículos diversos n.c.o.p. mediante aparatos automáticos, excepto alimentación, bebidas y tabaco.
+Cuota mínima municipal de: 2.257 pesetas (13,564843 euros) por aparato automático.
+Esta cuota la satisfará, exclusivamente, el titular del establecimiento o local en el que el aparato automático esté instalado.
+Cuota nacional de: 2.257 pesetas (13,564843 euros) por aparato automático.
+Esta cuota la satisfará, exclusivamente, el propietario de los aparatos automáticos.
+Grupo 665. Comercio al por menor por correo o por catálogo de productos diversos.
+Cuota mínima municipal de:
+– En poblaciones de más de 500.000 habitantes: 31.257 pesetas. (187,86 euros)
+– En poblaciones de más de 100.000 a 500.000 habitantes: 24.944 pesetas. (149,92 euros)
+– En poblaciones de más de 40.000 a 100.000 habitantes: 18.734 pesetas. (112,59 euros)
+– En poblaciones de más de 10.000 a 40.000 habitantes: 13.973 pesetas. (83,98 euros)
+– En las poblaciones restantes: 10.868 pesetas. (65,32 euros)
+Cuota provincial de: 125.028 pesetas. (751,43 euros)
+Cuota nacional de: 500.112 pesetas. (3.005,73 euros)
+Notas:
+1.ª Quienes colaboren con el sujeto pasivo de la actividad de venta por catálogo, mediante la puesta a disposición de aquél de sus almacenes o depósitos, elementos de transporte y demás instalaciones y servicios propios del comerciante al por mayor, tributarán por este grupo satisfaciendo el 50 por 100 de la cuota correspondiente.
+2.ª Quienes colaboren con el sujeto pasivo de la actividad de venta por catálogo, mediante la prestación de sus locales abiertos al público, recibiendo pedidos, entregando mercancías, devolviendo mercancías, recibiendo el precio de los productos o exhibiendo muestrarios de éstos, así como los catálogos, tributarán por este grupo satisfaciendo el 25 por 100 de la cuota correspondiente. Si el importe de tal tributación fuere inferior a 6.210 pesetas (37,32 euros), el sujeto pasivo tributará por cuota cero.
+
+## agrupacion-68 |  | from 1996-01-01
+Agrupación 68. Servicio de hospedaje.
+Grupo 681. Servicio de hospedaje en hoteles y moteles.
+Cuota de:
+Hoteles de cinco estrellas «gran lujo»: 4.140 pesetas/habitación. (24,881901 euros)
+Hoteles de cinco estrellas: 2.898 pesetas/habitación. (17,417331 euros)
+Hoteles de cuatro estrellas: 1.656 pesetas/habitación. (9,952760 euros)
+Hoteles y moteles de tres estrellas: 932 pesetas/habitación. (5,601433 euros)
+Hoteles y moteles de dos estrellas: 725 pesetas/habitación. (4,357338 euros)
+Hoteles y moteles de una estrella: 570 pesetas/habitación. (3,425769 euros)
+Nota: En aquellos hoteles o moteles que permanezcan abiertos menos de ocho meses al año, su cuota será el 70 por ciento de la señalada en este grupo.
+Grupo 682. Servicio de hospedaje en hostales y pensiones.
+Cuota de:
+Hostales y pensiones de tres estrellas: 725 pesetas/habitación. (4,357338 euros)
+Hostales y pensiones de dos estrellas: 497 pesetas/habitación. (2,987030 euros)
+Hostales y pensiones de una estrella: 414 pesetas/habitación. (2,488190 euros)
+Nota: En aquellos hostales y pensiones que permanezcan abiertos menos de ocho meses al año, su cuota será el 70 por ciento de la señalada en este grupo.
+Grupo 683. Servicio de hospedaje en fondas y casas de huéspedes.
+Cuota de: 270 pesetas/habitación. (1,622733 euros)
+Grupo 684. Servicio de hospedaje en hoteles-apartamentos.
+Cuota de:
+De cuatro estrellas: 1.656 pesetas/habitación. (9,952760 euros)
+De tres estrellas: 932 pesetas/habitación. (5,601433 euros)
+De dos estrellas: 725 pesetas/habitación. (4,357338 euros)
+De una estrella: 570 pesetas/habitación. (3,425769 euros)
+Nota: En aquellos hoteles-apartamentos que permanezcan abiertos menos de ocho meses al año, su cuota será el 70 por ciento de la señalada en este grupo.
+Grupo 685. Alojamientos turísticos extrahoteleros.
+Cuota de:
+De cuatro llaves: 1.408 pesetas por alojamiento. (8,462250 euros)
+De tres llaves: 797 pesetas por alojamiento. (4,790066 euros)
+De dos llaves: 621 pesetas por alojamiento. (3,732285 euros)
+De una llave: 497 pesetas por alojamiento. (2,987030 euros)
+Nota: En aquellos alojamientos turísticos extrahoteleros que permanezcan abiertos menos de ocho meses al año, su cuota será el 70 por ciento de la señalada en este grupo.
+Grupo 686. Explotación de apartamentos privados a través de agencia o empresa organizada.
+Cuota mínima municipal de: 41.400 pesetas. (248,82 euros)
+Cuota provincial de: 103.500 pesetas. (622,05 euros)
+Cuota nacional de: 258.750 pesetas. (1.555,12 euros)
+Grupo 687. Campamentos turísticos en los que se prestan los servicios mínimos de salubridad, como agua potable, lavabos, fregaderos, etc.
+Epígrafe 687.1 Campamentos de lujo.
+Cuota de: 145 pesetas por plaza. (0,871468 euros)
+Epígrafe 687.2 Campamentos de primera clase.
+Cuota de: 94 pesetas por plaza. (0,564951 euro)
+Epígrafe 687.3 Campamentos de segunda clase.
+Cuota de: 63 pesetas por plaza. (0,378638 euro)
+Epígrafe 687.4 Campamentos de tercera clase.
+Cuota de: 52 pesetas por plaza. (0,312526 euro)
+Notas comunes al grupo:
+1.ª En aquellos campamentos turísticos que permanezcan abiertos menos de ocho meses al año, su cuota será el 70 por ciento de la señalada en este grupo.
+2.ª Cuando los titulares de los campamentos realicen en ellos por sí mismos, y no a través de terceras personas, otras actividades tales como prestación de servicios de café, bar y restaurante, comercio al por menor de artículos de alimentación y bebidas, etc., los sujetos pasivos satisfarán el 25 por ciento de la cuota correspondiente a dichas actividades.
+Nota común a las agrupaciones 67 y 68: Los sujetos pasivos clasificados en las agrupaciones 67 y 68, en cuyos locales tengan instaladas máquinas recreativas y de azar tipo «A» o tipo «B», incrementarán la cuota correspondiente a su actividad específica con la cantidad asignada a cada máquina en el epígrafe 969.4, sin tener que darse de alta por este último.
+A efectos de la liquidación del impuesto, el índice municipal previsto en el artículo 89 de la Ley 39/1988, de 28 de diciembre, reguladora de las Haciendas Locales, sólo se aplicará sobre la parte de la cuota de Tarifa incrementada correspondiente a la actividad específica del sujeto pasivo, pero no sobre la parte correspondiente a las máquinas instaladas en el local.
+
+## regla-4 | Regla 4.ª Facultades | from 2018-07-05
+1. Con carácter general, el pago de la cuota correspondiente a una actividad faculta, exclusivamente, para el ejercicio de esa actividad, salvo que en la Ley reguladora de este Impuesto, en las Tarifas o en la presente Instrucción se disponga otra cosa.
+2. No obstante lo anterior:
+A) El pago de las cuotas correspondientes al ejercicio de actividades mineras e industriales, clasificadas en las Divisiones 1 a 4 de la Sección 1.ª de las Tarifas, faculta para la venta al por mayor y al por menor, así como para la explotación de las materias, productos, subproductos y residuos, obtenidos como consecuencia de tales actividades.
+Asimismo, el pago de las cuotas a que se refiere el párrafo primero de esta letra faculta para la adquisición, tanto en territorio nacional como en el extranjero, de las materias primas necesarias para el desarrollo de las actividades correspondientes, siempre que las referidas materias primas se integren en el proceso productivo propio.
+Tratándose de actividades industriales, el pago de las cuotas correspondientes faculta para la extracción de las materias primas, siempre que estas materias primas se integren en el proceso productivo propio y tanto la actividad de extracción como la industrial se realicen dentro del mismo término municipal.
+Para el ejercicio de las actividades a que se refiere la presente letra, así como para el desarrollo de las facultades que en la misma se regulan, los sujetos pasivos podrán disponer de almacenes o depósitos cerrados al público. En todo caso, la superficie de los referidos almacenes o depósitos se compu­tará a efectos de lo dispuesto en la letra F) del apartado 1 de la Regla 14.ª
+B) El pago de las cuotas correspondientes al ejercicio de actividades de construcción, clasificadas en la División 5 de la Sección 1.ª de las Tarifas, faculta para la adquisición, tanto en territorio nacional como en el extranjero, de las materias primas y de los artículos necesarios para el desarrollo de la actividad correspondiente.
+Para el ejercicio de las actividades a que se refiere la presente letra, así como para el desarrollo de las facultades que en la misma se regulan, los sujetos pasivos podrán disponer de almacenes o depósitos cerrados al público. En todo caso, la superficie de los referidos almacenes o depósitos se compu­tará a efectos de lo dispuesto en la letra F) del apartado 1 de la Regla 14.ª
+C) El pago de las cuotas correspondientes al ejercicio de actividades de comercio al por mayor faculta para la venta al por menor, así como para la importación y exportación de las materias o productos objeto de aquéllas.
+A efectos del Impuesto sobre Actividades Económicas, se considera comercio al por mayor el realizado con:
+a) Los establecimientos y almacenes dedicados a la reventa para su surtido.
+b) Toda clase de empresas industriales, en relación con los elementos que deban ser integrados en sus procesos productivos, cualquiera que sea la forma que adopte el contrato. A estos efectos, se considerarán como tales empresas las que se dedican a producir, transformar o preparar alguna materia o producto con fines industriales.
+c) Las Fuerzas Armadas y la Marina Mercante, en todo caso.
+No obstante, el régimen de facultades de los sujetos pasivos clasificados en el epígrafe 618.1 será el establecido en las notas al referido epígrafe.
+Asimismo, para que el comercio se considere al por mayor bastará con que se ejecuten transacciones o remisiones, aunque sea sin disponer de almacén o establecimiento, o que se conserven las mercancías en poder de los proveedores o en almacén ajeno en calidad de depósito a la orden y voluntad del depositante.
+D) El pago de las cuotas correspondientes al ejercicio de actividades de comercio al por menor faculta para la importación de las materias o productos objeto de aquéllas.
+A efectos del Impuesto sobre Actividades Económicas se considera comercio al por menor el efectuado para el uso o consumo directo. Igual consideración tendrá el que con el mismo destino se realice sin almacén o establecimiento, siendo suficiente que se efectúen las transacciones o que se conserven las mercancías en poder de los proveedores, o en almacén ajeno en calidad de depósito a la orden y voluntad del depositante.
+Para el ejercicio de las actividades a las que se refiere la presente letra, así como para el desarrollo de las facultades que en la misma se regulan, los sujetos pasivos podrán disponer de almacenes o depósitos cerrados al público. En todo caso, la superficie de los referidos almacenes o depósitos se computará a efectos de lo dispuesto en la letra F) del apartado 1 de la Regla 14.ª
+E) El pago de las cuotas correspondientes al ejercicio de actividades de prestación de servicios, en general, faculta para la adquisición, tanto en territorio nacional como en el extranjero, de las materias o productos necesarios para el ejercicio de aquéllas.
+Para el ejercicio de las actividades y facultades a que se refiere el párrafo anterior, los sujetos pasivos podrán disponer de almacenes o depósitos, cerrados al público. En todo caso, la superficie de los referidos almacenes o depósitos se compu­tará a efectos de lo dispuesto en la letra F) del apartado 1 de la Regla 14.ª
+F) Los sujetos pasivos por prestación de servicios de hospedaje, podrán prestar, sin pago de cuota adicional alguna, servi­cios complementarios, tales como salones de peluquería y belleza, limpieza de ropa y calzado, garaje e instalaciones deportivas, cambio de moneda, venta de periódicos y postales, alquiler de instalaciones y elementos deportivos, etc., siempre que los mismos se exploten directamente por aquéllos y se destinen a uso exclusivo de los clientes del establecimiento. No obstante, se computará la superficie de los locales en los que se presten los referidos servicios a efectos de lo dispuesto en la letra F) del apartado 1 de la Regla 14.ª
+Cuando los servicios complementarios a que se refiere el párrafo anterior se presten al público en general, los sujetos pasivos deberán satisfacer el 50 por 100 de la cuota correspondiente a cada uno de ellos, aunque los exploten directamente.
+Cuando tales servicios complementarios se presten por personas o Entidades distintas del titular de la explotación hotelera, dichas personas o Entidades satisfarán el 100 por 100 de las cuotas correspondientes a los mismos, con independencia de que dichos servicios se presten con carácter exclusivo a los clientes del establecimiento hotelero, o al público en general.
+G) El pago de las cuotas correspondientes a las actividades de transporte faculta para la prestación de servicios auxiliares, tales como reserva de plazas y venta anticipada de billetes, servicios combinados de enlaces, facturación y despacho de mercancías, servicios de reclamaciones, etc.
+La superficie de los locales en que se presten los referidos servicios se computará a efectos de lo dispuesto en la letra F) del apartado 1 de la Regla 14.ª
+H) Cuando una misma zona portuaria se extienda sobre más de un término municipal, los sujetos pasivos que ejerzan en dicha zona actividades relacionadas con el tráfico portuario tributarán por cuota mínima municipal a aquel Ayuntamiento de los situados en la referida zona portuaria en el que radique su establecimiento principal, pudiendo ejercer la actividad, sin pago adicional de cuota alguna, en los restantes Municipios de la zona portuaria.
+Además, el pago de la cuota correspondiente a la actividad de consignación de buques faculta para realizar operaciones de carga y descarga del buque consignado, y a realizar las operaciones propias de la actividad naviera, dentro de los límites del apoderamiento cuando se asuma la representación de la empresa naviera.
+Si el consignatario de buques fuese al mismo tiempo consignatario o destinatario de las mercancías, estará obligado a tributar por la actividad de comercio que corresponda.
+I) El pago de las cuotas correspondientes a la prestación de servi­cios recreativos en discotecas y salas de baile faculta para el suministro de bebidas en dichos locales.
+J) Sin perjuicio de lo dispuesto en el apartado 4 de esta regla, cualquiera de las rúbricas de las Tarifas faculta a los sujetos pasivos para prestar a sus clientes, por cuenta de las entidades financieras cuya actividad esté clasificada en los grupos 811 y 812 de la sección primera de las Tarifas, el servicio combinado de retirada de efectivo y pago por los bienes o servicios adquiridos (servicio de “cashback”).
+3. A efectos del Impuesto sobre Actividades Económicas, la expresión «almacenes y depósitos» incluye los almacenes frigoríficos.
+4. El hecho de figurar inscrito en la Matrícula o de satisfacer el Impuesto sobre Actividades Económicas no legitima el ejercicio de una actividad si para ello se exige en las disposiciones vigentes el cumplimiento de otros requisitos.
+
+## regla-10 | Regla 10.ª Cuotas mínimas municipales | from 1990-10-22
+1. Son cuotas mínimas municipales, las que con tal denominación aparecen específicamente señaladas en las Tarifas, sumando, en su caso, el elemento superficie de los locales en los que se realicen las actividades gravadas, así como cualesquiera otras que no tengan la calificación expresa, en las referidas Tarifas, de cuotas provinciales o nacionales.
+Igual consideración de cuotas mínimas municipales tendrán aquéllas que, por aplicación de lo dispuesto en la Regla 14.ª1.F), su importe está intagrado, exclusivamente, por el valor del elemento tributario de superficie.
+2. El pago de las cuotas mínimas municipales faculta para el ejercicio de las actividades correspondientes en el término municipal en el que aquél tenga lugar, de conformidad con lo previsto en la Regla 5.ª de esta Instrucción.
+3. Si una misma actividad se ejerce en varios locales, el sujeto pasivo estará obligado a satisfacer tantas cuotas mínimas municipales, incrementadas, en su caso, con los coeficientes previstos en los artículos 88 y 89 de la Ley 39/1988, cuantos locales en los que ejerza la actividad. Si en un mismo local se ejercen varias actividades, se satisfarán tantas cuotas mínimas municipales cuantas actividades se realicen, aunque el titular de éstas sea la misma persona o Entidad.
+4. Las actuaciones que realicen los profesionales fuera del término municipal en el que radique el local en el que ejerzan su actividad, no darán lugar al pago de ninguna otra cuota, ni mínima municipal ni provincial ni nacional.
+5. Los profesionales que no ejerzan su actividad en local determinado y los artistas satisfarán la cuota correspondiente al lugar en el que realicen sus actividades, pudiendo llevar a cabo, fuera del mismo, cuantas actuaciones sean propias de dichas actividades.
+
+## regla-14 | Regla 14.ª Elementos tributarios | from 2026-03-22
+1. A efectos de lo previsto en la Regla 1.ª b), se consideran elementos tributarios aquellos módulos indiciarios de la actividad, configurados por las Tarifas, o por la presente Regla, para la determinación de las cuotas. A continuación se exponen los principales elementos tributarios:
+A) Potencia instalada.
+Se considera potencia instalada tributable la resultante de la suma de las potencias nominales, según las normas tipificadas, de los elementos energéticos afectos al equipo industrial, de naturaleza eléctrica o mecánica.
+No serán, por tanto, computables las potencias de los elementos dedicados a calefacción, iluminación, acondicionamiento de aire, instalaciones anticontaminantes, ascensores de personal, servicios sociales, sanitarios y, en general, todos aquellos que no estén directamente afectos a la producción, incluyendo los destinados a transformación y rectificación de energía eléctrica.
+Tampoco se considerarán a estos efectos los hornos y calderas que funcionen a base de combustibles sólidos, líquidos o gaseosos, ni los hornos y calderas eléctricos.
+La potencia fiscal en función de la cual se obtendrán las cuotas de la industria será el resultado matemático de reducir a kilovatios la totalidad de la potencia instalada computable, utilizando, en su caso, la equivalencia 1 CV = 0,736 kW.
+La potencia instalada en bancos de pruebas, plataformas de ensayo y similares se computará por el 10 por 100 de la potencia real instalada.
+Los equipos de reserva de las instalaciones fabriles no constituyen elemento tributario cuando se declaren como tales a la Administración tributaria.
+B) Número de obreros.
+Se considera número de obreros el que constituya la plantilla total de profesionales de oficio, especialistas y peones afectos directamente a la producción objeto de la empresa.
+No se computarán, por tanto, en dicho número, a título enunciativo y no exhaustivo, al personal directivo, técnico administrativo, comercial, de reparto, conductores, vigilantes, ordenanzas, aprendices y pinches, con un límite máximo para estas dos últimas categorías del 15 por 100 del total de obreros computables.
+Cuando existan obreros que trabajen en la fábrica y otros en su domicilio por cuenta de aquélla, el cómputo se establecerá para estos últimos mediante equivalencia con obreros de plantilla. A estos efectos se calculará un suplemento igual al cociente entero por defecto que resulte de dividir el valor económico incorporado correspondiente a la mano de obra aplicada a domicilio por el jornal unitario anual medio ponderado de la especialidad de que se trate, incluidas las cantidades complementarias que legalmente pudieran corresponderle.
+Los obreros eventuales se computarán también por equivalencia con los fijos, tomando el cociente entero por defecto que resulte de dividir la suma de las jornadas trabajadas por ellos, por el total de días laborables al año.
+C) Turnos de trabajo diarios.
+Las cuotas del Impuesto facultan para el ejercicio de la actividad, cualesquiera que sean el número de turnos de trabajo.
+D) Población de derecho.
+La población de derecho del municipio está constituida por el total de los residentes inscritos en el Padrón Municipal de Habitantes, presentes y ausentes. La condición de residentes se adquiere en el momento de realizar tal inscripción.
+E) Aforo de locales de espectáculos.
+La capacidad de la sala o recinto donde se celebran los espectáculos se fijará mediante el cómputo de las localidades de que conste cuando estén numeradas.
+En los espectáculos dotados de asientos corridos o localidades de pie distribuidas por filas, sin numerar, se estimará un asiento o localidad por cada 50 centímetros de longitud.
+F) Superficie de los locales.
+a) A efectos de la aplicación del elemento superficie a que se refiere la nota común de la Sección 1.ª y la segunda nota común de la Sección 2.ª de las Tarifas, se entiende por locales en los que se ejercen las actividades gravadas los definidos como tales en la Regla 6.ª de la presente Instrucción.
+b) A tal fin, se tomará como superficie de los locales la total comprendida dentro del polígono de los mismos, expresada en metros cuadrados y, en su caso, por la suma de la de todas sus plantas.
+No obstante lo previsto en el párrafo anterior, sólo se tomará como superficie:
+1.º El 20 por 100 de la superficie no construida o descubierta y que se dedique a depósitos de materias primas o de productos de cualquier clase, secaderos al aire libre, depósitos de agua y, en general, a cualquier aspecto de la actividad de que se trate. No obstante lo anterior, tratándose de instalaciones deportivas directamente afectas a actividades gravadas, o a algún aspecto de éstas, sólo se computará el 5 por 100 de su superficie, excepto la ocupada por gradas, graderíos y demás instalaciones permanentes destinadas a la ubicación del público asistente a los espectáculos deportivos, de la cual se computará el 20 por 100.
+En consecuencia, no se computará, a ningún efecto, la superficie no construida o descubierta en la que no se realice directamente la actividad de que se trate, o algún aspecto de ésta, tal como la destinada a viales, jardines, zonas de seguridad, aparcamientos, etc.
+2.º El 40 por ciento de la superficie utilizada para actividades de temporada mediante la ocupación de la vía pública con puestos y similares.
+En aquellas actividades para las que las Tarifas prevean una reducción en la cuota correspondiente a su epígrafe o grupo mediante la aplicación de un porcentaje sobre la misma, por permanecer abierto el establecimiento durante un periodo inferior al año, dicho porcentaje será de aplicación también a la superficie de los locales.
+3.º El 10 por 100 de la superficie cubierta o construida de toda clase de instalaciones deportivas y locales dedicados a espectáculos cinematográficos, teatrales y análogos, excepto la ocupada por gradas, graderíos y asientos y demás instalaciones permanentes destinadas a la ubicación del público asistente a los espectáculos deportivos, cinematográficos, teatrales y análogos de la cual se computará el 50 por 100.
+4.º El 50 por 100 de la superficie de los locales destinados a la enseñanza en todos sus grados, cuando la actividad no esté exenta.
+5.º El 55 por 100 de la superficie de los almacenes y depósitos de todas clases.
+6.º El 55 por 100 de la superficie de los aparcamientos cubiertos.
+c) Del número total de metros cuadrados que resulte de aplicar las normas contenidas en la letra b) anterior, se deducirá, en todo caso, el 5 por 100 en concepto de zonas destinadas a huecos, comedores de empresa, ascensores, escaleras y demás elementos no directamente afectos a la actividad gravada.
+Tratándose de la actividad de hospedaje, la deducción a que se refiere el párrafo anterior será del 40 por ciento, si bien dicha deducción se aplicará, exclusivamente, sobre el número total de metros cuadrados de superficie construida destinada directamente a la referida actividad principal de hospedaje.
+d) Para cuantificar el elemento superficie, se aplicarán los siguientes cuadros:
+1.º Cuadro I: Este cuadro se aplicará para calcular el valor de la superficie de los locales en los que se ejerzan las actividades clasificadas en las Divisiones 1 a 6 y 9 de la Sección 1.ª de las Tarifas, y en la Sección 2.ª de las mismas.
+(Pesetas por metro cuadrado)
+Superficie del local | Población de derecho // Más de 500.000 habitantes | De 100.001 a 500.000 hbts. | De 50.001 a 100.000 hbts. | De 20.001 a 50.000 hbts. | De 5.001 a 20.000 hbts. | Menos de 5.000 hbts. // De 0 a 500 m2 | 120 | 84 | 55 | 34 | 17 | 7 // De 500,1 a 3.000 m2 | 93 | 65 | 42 | 25 | 13 | 6 // De 3.000,1 a 6.000 m2 | 74 | 52 | 35 | 21 | 11 | 5 // De 6.000,1 a 10.000 m2 | 64 | 45 | 29 | 18 | 10 | 5 // Exceso de 10.000 m2 | 55 | 39 | 25 | 15 | 8 | 4
+(Euros por metro cuadrado)
+Superficie del local | Población de derecho // Más de 500.000 habitantes | De 100.001 a 500.000 hbts. | De 50.001 a 100.000 hbts. | De 20.001 a 50.000 hbts. | De 5.001 a 20.000 hbts. | Menos de 5.000 hbts. // De 0 a 500 m2 | 0,721215 | 0,504850 | 0,330557 | 0,204344 | 0,102172 | 0,042071 // De 500,1 a 3.000 m2 | 0,558941 | 0,390658 | 0,252425 | 0,150253 | 0,078132 | 0,036061 // De 3.000,1 a 6.000 m2 | 0,444749 | 0,312526 | 0,210354 | 0,126213 | 0,066111 | 0,030051 // De 6.000,1 a 10.000 m2 | 0,384648 | 0,270455 | 0,174294 | 0,108182 | 0,060101 | 0,030051 // Exceso de 10.000 m2 | 0,330557 | 0,234395 | 0,150253 | 0,090152 | 0,048081 | 0,024040
+2.º Cuadro II: Este cuadro se aplicará para calcular el valor de la superficie de los locales en los que se ejerzan las actividades de transporte y comunicaciones clasificadas en la División 7 de la Sección 1.ª de las Tarifas.
+(Pesetas por metro cuadrado)
+Superficie del local | Población de derecho // Más de 500.000 habitantes | De 100.001 a 500.000 hbts. | De 50.001 a 100.000 hbts. | De 20.001 a 50.000 hbts. | De 5.001 a 20.000 hbts. | Menos de 5.000 hbts. // De 0 a 500 m2 | 90 | 63 | 41 | 24 | 13 | 6 // De 500,1 a 3.000 m2 | 69 | 48 | 32 | 19 | 10 | 5 // De 3.000,1 a 6.000 m2 | 56 | 40 | 26 | 16 | 9 | 4 // De 6.000,1 a 10.000 m2 | 48 | 34 | 22 | 14 | 8 | 4 // Exceso de 10.000 m2 | 43 | 31 | 20 | 12 | 7 | 3
+(Euros por metro cuadrado)
+Superficie del local | Población de derecho // Más de 500.000 habitantes | De 100.001 a 500.000 hbts. | De 50.001 a 100.000 hbts. | De 20.001 a 50.000 hbts. | De 5.001 a 20.000 hbts. | Menos de 5.000 hbts. // De 0 a 500 m2 | 0,540911 | 0,378638 | 0,246415 | 0,144243 | 0,078132 | 0,036061 // De 500,1 a 3.000 m2 | 0,414698 | 0,288486 | 0,192324 | 0,114192 | 0,060101 | 0,030051 // De 3.000,1 a 6.000 m2 | 0,336567 | 0,240405 | 0,156263 | 0,096162 | 0,054091 | 0,024040 // De 6.000,1 a 10.000 m2 | 0,288486 | 0,204344 | 0,132223 | 0,084142 | 0,048081 | 0,024040 // Exceso de 10.000 m2 | 0,258435 | 0,186314 | 0,120202 | 0,072121 | 0,042071 | 0,018030
+3.º Cuadro III: Este cuadro se aplicará para calcular el valor de la superficie de los locales en los que se ejerzan las actividades de instituciones financieras, seguros, servicios prestados a las empresas y alquileres clasificados en la División 8 de la Sección 1.ª de las Tarifas.
+(Pesetas por metro cuadrado)
+Superficie del local | Población de derecho // Más de 500.000 habitantes | De 100.001 a 500.000 hbts. | De 50.001 a 100.000 hbts. | De 20.001 a 50.000 hbts. | De 5.001 a 20.000 hbts. | Menos de 5.000 hbts. // De 0 a 500 m2 | 284 | 199 | 130 | 78 | 40 | 16 // De 500,1 a 3.000 m2 | 218 | 153 | 100 | 61 | 31 | 13 // De 3.000,1 a 6.000 m2 | 174 | 123 | 80 | 48 | 24 | 10 // 6.000,1 a 10.000 m2 | 149 | 104 | 68 | 41 | 21 | 9 // Exceso de 10.000 m2 | 128 | 90 | 58 | 36 | 18 | 8
+(Euros por metro cuadrado)
+Superficie del local | Población de derecho // Más de 500.000 habitantes | De 100.001 a 500.000 hbts. | De 50.001 a 100.000 hbts. | De 20.001 a 50.000 hbts. | De 5.001 a 20.000 hbts. | Menos de 5.000 hbts. // De 0 a 500 m2 | 1,706874 | 1,196014 | 0,781316 | 0,468789 | 0,240405 | 0,096162 // De 500,1 a 3.000 m2 | 1,310206 | 0,919549 | 0,601012 | 0,366617 | 0,186314 | 0,078132 // De 3.000,1 a 6.000 m2 | 1,045761 | 0,739245 | 0,480810 | 0,288486 | 0,144243 | 0,060101 // 6.000,1 a 10.000 m2 | 0,895508 | 0,625053 | 0,408688 | 0,246415 | 0,126213 | 0,054091 // Exceso de 10.000 m2 | 0,769295 | 0,540911 | 0,348587 | 0,216364 | 0,108182 | 0,048081
+El importe total del valor del elemento superficie será el resultante de sumar, en su caso, los valores parciales correspondientes a cada tramo de superficie del local, calculándose dichos valores parciales mediante la multiplicación del número de metros cuadrados a computar en cada tramo por el número de pesetas asignadas a los mismos en función de la población de derecho del Municipio en el que esté situado el local.
+e) El importe total del valor del elemento superficie, resultante de la aplicación de los cuadros contenidos en la letra d) anterior, se ponderará mediante la aplicación del coeficiente corrector que corresponda según el siguiente cuadro, en función del tipo de actividad que ejerza el sujeto pasivo y el importe de la cuota que resulte para éste de la aplicación de las Tarifas antes de considerar el elemento superficie:
+Coeficientes correctores a aplicar según cuantía de la cuota y naturaleza de la actividad
+Tramos de cuota | Sección 1.ª: Divisiones 1 a 7 y 9. Sección 2.ª | Sección 1.ª: División 8 // De 6.210 a 103.500 pts. | 1,0 | 0,5 // De 103.501 a 207.000 pts. | 1,5 | 0,5 // De 207.001 a 517.500 pts. | 2,0 | 1,0 // De 517.501 a 1.035.000 pts. | 2,5 | 1,5 // Más de 1.035.000 pts. | 3,0 | 2,0
+Tramos de cuota Euros | Sección 1.ª: Divisiones 1 a 7 y 9. Sección 2.ª | Sección 1.ª: División 8 // De 37,32 a 622,05 | 1,0 | 0,5 // De 622,06 a 1.244,10 | 1,5 | 0,5 // De 1.244,11 a 3.110,24 | 2,0 | 1,0 // De 3.110,25 a 6.220,48 | 2,5 | 1,5 // Más de 6.220,48 | 3,0 | 2,0
+f) Cuando en un mismo local se ejerza más de una actividad, por el mismo sujeto pasivo o por sujetos pasivos distintos, se imputará a cada una de ellas la superficie utilizada directamente, más la parte proporcional que corresponda del resto del local ocupada en común. Cuando lo anterior no fuere posible, se imputará a cada actividad el número de metros cuadrados que resulte de dividir la superficie total del local entre el número de dichas actividades.
+g) Para calcular las cuotas provinciales y nacionales se tomará en cuenta, en todo caso, el valor del elemento superficie de todos los locales directa o indirectamente afectos a la actividad de que se trate.
+Para calcular dicho valor se agregarán todos los metros cuadrados de superficie computable según las normas contenidas en las letras a), b) y c) anteriores, y se aplicará el cuadro siguiente:
+Cuotas provinciales y nacionales
+De 0 a 500 m2 | 389 pesetas (2,337937 euros) // De 500,1 a 3.000 m2 | 285 pesetas (1,712884 euros) // De 3.000,1 a 6.000 m2 | 233 pesetas (1,400358 euros) // De 6.000,1 a 10.000 m2 | 192 pesetas (1,153943 euros) // Exceso de 10.000 m2 | 166 pesetas (0,997680 euro)
+h) Los locales en los que los sujetos pasivos por cuota mínima municipal no ejerzan directamente sus actividades respectivas, tales como centros de dirección, oficinas administrativas, centros de cálculo, almacenes o depósitos para los que se esté facultado, etc., tributarán cada uno de ellos por una cuota mínima de las previstas en el párrafo segundo de apartado 1 de la Regla 10.ª Dicha cuota mínima estará integrada, exclusivamente, por el importe que resulte de aplicar el cuadro que corresponda de los contenidos en la letra d) anterior, sin que proceda ponderar dicho importe por aplicación del coeficiente resultante del cuadro contenido en la letra e).
+i) Cuando se tribute por cuota mínima municipal, en Municipios en los que no estuviere establecido el Impuesto Municipal sobre la Radicación a 31 de diciembre de 1991, la parte de la cuota correspondiente al elemento tributario superficie de los locales se reducirá aplicando los siguientes porcentajes:
+a) Durante 1992, el 80 % de reducción.
+b) Durante 1993, el 60 % de reducción.
+c) Durante 1994, el 40 % de reducción.
+d) Durante 1995, el 20 % de reducción.
+j) El elemento tributario regulado en esta letra F), no se aplicará en la determinación de aquellas cuotas para cuyo cálculo las tarifas del impuesto hayan tenido en cuenta expresamente, como elemento tributario, la superficie de los locales, computada en metros cuadrados, en los que se ejercen las actividades correspondientes.
+En consecuencia con lo anterior, la mención a los metros cuadrados contenida en la descripción de determinadas rúbricas de las tarifas, tal y como sucede por ejemplo en el caso de los Epígrafes 647.2, 647.3 y 647.4 de la Sección 1.ª de las tarifas, se entiende realizada, exclusivamente, a efectos de la definición y clasificación de las actividades contenidas en las mismas, sin que, en ningún caso, deba considerarse la expresada mención a los metros cuadrados como elemento tributario configurador de la cuota correspondiente, no siendo en estos casos de aplicación lo dispuesto en el párrafo anterior.
+2. Normas generales de aplicación de los elementos tributarios.
+Las oscilaciones en más o en menos no superiores al 20 por 100 de los elementos tributarios, no alterarán la cuantía de las cuotas por las que se venga tributando. Cuando las oscilaciones de referencia fuesen superiores al porcentaje indicado, las mismas tendrán la consideración de variaciones a efectos de lo dispuesto en el párrafo segundo del artículo 91.2 de la Ley 39/1988, de 28 de diciembre.
+Tratándose del elemento tributario constituido por el número de obreros, y en relación a las oscilaciones en más de su número, las Ordenanzas fiscales podrán aumentar el límite máximo del 20 por 100 a que se refiere el párrafo primero de este apartado hasta el 50 por 100.
+3. Sectores declarados en crisis.
+Para los sectores declarados en crisis para los que se apruebe la reconversión de sus planes de trabajo, se modifica su tributación por el Impuesto, con objeto de atemperarla a su nuevo ritmo de funcionamiento, para lo cual se seguirán las siguientes normas en la determinación de sus elementos tributarios:
+a) El número de obreros sujetos a la cuota de tarifa se obtendrá multiplicando el número realmente existente de ellos en plantilla por el cociente de dividir las horas efectivamente trabajadas de un año por las que resultarían de una jornada normal de trabajo en igual período de tiempo.
+b) En cuanto a los kilovatios de potencia instalada sujetos a tributar se sustituyen por los kilovatios de potencia media «consumida», obtenida al dividir el consumo anual kilovatios-hora por las horas efectivamente trabajadas.
+c) A los efectos de aplicar las letras anteriores se tomarán los datos referentes al ejercicio anterior como base del cálculo para determinar los elementos tributarios a regir durante un determinado año.
+4. Paralización de industrias.
+Cuando en las industrias ocurra alguno de los casos de interdicción judicial, incendio, inundación, hundimiento, falta absoluta de caudal de aguas empleado como fuerza motriz o graves averías en el equipo industrial, los interesados darán parte a la Administración Gestora del impuesto, y en el caso de comprobarse plenamente la interdicción por más de treinta días, o el siniestro o paralización de la industria, podrán obtener la rebaja de la parte proporcional de la cuota, según el tiempo que la industria hubiera dejado de funcionar.
+No será de aplicación la reducción antes fijada a la industria cuya cuota esté regulada según el tiempo de funcionamiento.
+5. Actividades de temporada o cuyos establecimientos permanezcan abiertos al público durante un periodo inferior al año.
+En las actividades de temporada o cuyos establecimientos permanezcan abiertos al público durante un periodo inferior al año, la presentación de la declaración de baja en la actividad será incompatible con la aplicación de las reducciones en la cuota previstas para tales supuestos en las Tarifas y en el apartado 1.F).b).2.º de la presente regla.
+
+## regla-16 | Regla 16.ª Importe mínimo de las cuotas | from 1996-01-01
+Salvo lo previsto en la Regla anterior, el importe mínimo de las cuotas será de 6.210 pesetas. (37,32 euros)

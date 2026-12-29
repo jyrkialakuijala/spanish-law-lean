@@ -1,0 +1,72 @@
+# BOE-A-2017-13644 | Real Decreto-ley 19/2017, de 24 de noviembre, de cuentas de pago básicas, traslado de cuentas de pago y comparabilidad de comisiones.
+# as in force on 2026-12-29; last update of the source: 20251219
+
+## 2 | Artículo 2. Definiciones. | from 2017-11-25
+A los efectos de este Real Decreto-ley, se entiende por:
+a) «Cliente o potencial cliente»: Personas físicas que actúen con un propósito ajeno a su actividad comercial, empresarial, oficio o profesión.
+b) «Cuenta de pago»: Una cuenta abierta a nombre de uno o varios usuarios de servicios de pago y utilizada para la ejecución de operaciones de pago.
+c) «Cuenta de pago básica»: Aquella cuenta de pago, denominada en euros, abierta en una entidad de crédito que permita prestar, al menos, los servicios recogidos en el artículo 8, identificada como tal por las entidades de crédito.
+d) «Proveedor de servicios de pago»: Los organismos públicos, entidades y empresas autorizadas para prestar servicios de pago en España o en cualquier otro Estado miembro de la Unión Europea, se acojan o no a las excepciones previstas en el artículo 26 de la Directiva 2007/64/CE del Parlamento Europeo y del Consejo de 13 de noviembre de 2007 sobre servicios de pago en el mercado interior, por la que se modifican las Directivas 97/7/CE, 2002/65/CE, 2005/60/CE y 2006/48/CE y por la que se deroga la Directiva 97/5/CE, así como los de terceros países, que se dediquen profesionalmente a la prestación de servicios de pago.
+e) «Soporte duradero»: Todo instrumento que permita al consumidor almacenar información que se transmita personalmente a dicho consumidor de forma que en el futuro pueda recuperarla fácilmente durante un período de tiempo acorde con los fines de dicha información, y que permita la reproducción de la información almacenada sin cambios.
+
+## 3 | Artículo 3. Derecho de acceso a una cuenta de pago básica. | from 2017-11-25
+Las entidades de crédito que ofrezcan cuentas de pago estarán obligadas a ofrecer cuentas ⟦de pago ⟧básicas a aquellos potenciales clientes que:
+a) Residan legalmente en la Unión Europea, incluidos los clientes que no tengan domicilio fijo;
+b) sean solicitantes de asilo;
+c) no tengan un permiso de residencia pero su expulsión sea imposible por razones jurídicas o de hecho.
+
+## 4 | Artículo 4. Denegación del acceso a una cuenta de pago básica. | from 2017-11-25
+1. Las entidades de crédito denegarán el acceso a las cuentas de pago básicas cuando se de alguna de las siguientes circunstancias:
+a) El potencial cliente no aporte la información requerida por la entidad en función del nivel de riesgo de blanqueo de capitales o de financiación del terrorismo de dicho cliente dentro del marco de lo previsto en el capítulo II de la Ley 10/2010, de 28 de abril, de prevención del blanqueo de capitales y la financiación del terrorismo, y sus normas de desarrollo,
+b) su apertura sea contraria a los intereses de la seguridad nacional o de orden público definidos por las leyes, las normas europeas o por la jurisprudencia del Tribunal de Justicia de la Unión Europa, en los supuestos en que así se haya acordado por el Consejo de Ministros, a propuesta del Ministro de Economía, Industria y Competitividad, o
+c) el potencial cliente ya sea titular en España de una cuenta en un proveedor de servicios de pago que le permita realizar los servicios contemplados en el artículo 8.1, salvo que éste le haya notificado su decisión unilateral de resolver el contrato marco de cuenta de pago. En este caso, antes de abrir una cuenta ⟦de pago ⟧básica, la entidad de crédito podrá verificar si el cliente dispone o no de una cuenta en España que le permita realizar los servicios citados. Las entidades de crédito podrán basarse a tal fin en una declaración responsable firmada por el propio cliente.
+La entidad conservará los documentos y el análisis realizado en el que se base esta decisión.
+2. El acceso a la cuenta de pago básica no podrá supeditarse a la adquisición de otros servicios, ni a la adquisición de participaciones en el capital, o instrumentos análogos, de la entidad de crédito, salvo que fuese impuesto por la normativa aplicable o bien requisito ineludible para toda la clientela de la entidad.
+
+## 5 | Artículo 5. Notificación de la denegación del acceso a una cuenta de pago básica. | from 2017-11-25
+1. La entidad de crédito deberá informar al potencial cliente de la denegación de la apertura de una cuenta de pago básica, a menos que no resulte compatible con lo establecido en la Ley 10/2010, de 28 de abril, o con los intereses de seguridad nacional o de orden público que hayan motivado dicha denegación.
+2. La denegación se notificará al potencial cliente por escrito y de manera gratuita, expresando las razones concretas en las que se funda, sin demora injustificada, y a más tardar en un plazo máximo de diez días hábiles a contar desde la fecha de recepción de la solicitud completa.
+3. Asimismo, al notificar el rechazo de la solicitud de apertura, las entidades informarán al potencial cliente del procedimiento que ha de seguir para presentar una reclamación contra la denegación y de su derecho a dirigirse al procedimiento de reclamación previsto en el artículo 30 de la Ley 44/2002, de 22 de noviembre, de Medidas de Reforma del Sistema Financiero, y su normativa de desarrollo.
+
+## 6 | Artículo 6. Resolución de los contratos de cuentas de pago básicas. | from 2017-11-25
+Las entidades de crédito podrán resolver unilateralmente un contrato marco de cuenta de pago básica, sin perjuicio de lo dispuesto en la Ley 16/2009, de 13 de noviembre, de servicios de pago, cuando se cumpla alguna de las siguientes condiciones:
+a) Que el cliente haya utilizado deliberadamente la cuenta para fines ilícitos.
+b) Que no se haya efectuado ninguna operación en la cuenta durante más de 24 meses consecutivos.
+c) Que el cliente, para obtener la cuenta de pago básica, haya facilitado información incorrecta cuando, de haber facilitado la información correcta, no habría tenido derecho a esa cuenta.
+d) Que el cliente no resida legalmente en la Unión Europea, con excepción del supuesto previsto en el artículo 3.c).
+e) Que el cliente haya abierto posteriormente en España una cuenta que le permita hacer uso de los servicios enumerados en el artículo 8.
+f) Que el cliente no haya aportado la documentación o información requerida en el curso de la relación de negocios, determinando la imposibilidad de aplicar las medidas de diligencia debida u otras obligaciones previstas en la Ley 10/2010, de 28 de abril.
+
+## 7 | Artículo 7. Notificación de la resolución de los contratos de cuentas de pago básicas. | from 2017-11-25
+1. Cuando la entidad de crédito resuelva el contrato de una cuenta ⟦de pago ⟧básica por alguna de las razones mencionadas en las letras b), d) o e) del artículo anterior, notificará al cliente, gratuitamente y por escrito, al menos dos meses antes de que la resolución sea efectiva, los motivos y la justificación de la rescisión.
+Si la entidad de crédito resuelve el contrato por las razones indicadas en las letras a), c) o f) del artículo anterior, la resolución será efectiva de forma inmediata y, en el caso de la letra f), sin necesidad de justificación.
+2. En la notificación de la resolución se informará al cliente del procedimiento que ha de seguir para presentar una reclamación contra la resolución y de su derecho a dirigirse al sistema de reclamaciones previsto en el artículo 30 de la Ley 44/2002, de 22 de noviembre y su normativa de desarrollo.
+
+## 8 | Artículo 8. Servicios asociados a las cuentas de pago básicas. | from 2017-11-25
+1. Las cuentas de pago básicas permitirán al cliente, al menos, ejecutar una cantidad ilimitada de operaciones de los siguientes servicios:
+a) Apertura, utilización y cierre de cuenta.
+b) Depósito de fondos.
+c) Retirada de dinero en efectivo en las oficinas de la entidad o en los cajeros automáticos en la Unión Europea.
+d) Las siguientes operaciones de pago en la Unión Europea:
+1.º Adeudos domiciliados.
+2.º Operaciones de pago mediante una tarjeta de débito o prepago, incluidos pagos en línea.
+3.º Transferencias, inclusive órdenes permanentes en las oficinas de la entidad y mediante los servicios en línea de la entidad de crédito cuando esta disponga de ellos.
+2. Las entidades proporcionarán estos servicios en la medida en que ya los ofrezcan a los clientes que dispongan de cuentas distintas de las cuentas de pago básicas.
+3. En todo caso, el cliente podrá gestionar y realizar operaciones de pago en relación con la cuenta de pago básica en las sucursales de la entidad de crédito donde esté abierta la cuenta. También podrá hacerlo a través de los servicios bancarios en línea de la entidad de crédito, cuando ésta disponga de ellos.
+
+## 12 | Artículo 12. Denegación de la transferencia de saldo | from 2017-11-25
+Los proveedores de servicios de pago podrán denegar la transferencia del saldo acreedor de una cuenta de pago a aquellos clientes que tengan obligaciones exigibles y pendientes de cargo en dicha cuenta a favor del proveedor de servicios de pago donde se encuentra abierta o de terceros.
+
+## 13 | Artículo 13. Procedimiento para el traslado de cuentas de pago | from 2017-11-25
+1. El traslado de una cuenta de pago requerirá la solicitud expresa de todos los clientes titulares de la misma. El cliente especificará la fecha de ejecución del traslado de cuenta, que no podrá ser inferior a seis días hábiles a partir de la fecha en que el proveedor de servicios de pago receptor reciba, conforme a lo dispuesto en los apartados siguientes, la información necesaria del proveedor de servicios de pago transmisor.
+2. En el plazo máximo de dos días hábiles a contar desde la recepción de la autorización del cliente, el proveedor de servicios de pago receptor solicitará al proveedor de servicios de pago transmisor que remita la información necesaria para realizar el traslado de cuenta.
+3. Una vez que reciba la solicitud del proveedor de servicios de pago receptor, el proveedor de servicios de pago transmisor enviará al proveedor de servicios de pago receptor la información precisa en un plazo máximo de cinco días hábiles.
+4. Una vez recibida esta información, el proveedor de servicios de pago receptor tomará las medidas necesarias para garantizar la eficacia total del traslado de cuenta en el plazo señalado por el cliente.
+5. Sin perjuicio de lo dispuesto en el artículo 26.2 de la Ley 16/2009, de 13 de noviembre, de servicios de pago, el proveedor de servicios de pago transmisor no bloqueará los instrumentos de pago antes de la fecha especificada en la solicitud del cliente, de manera que la prestación de servicios de pago al cliente no se vea interrumpida durante la prestación del servicio de traslado.
+6. El Ministro de Economía, Industria y Competitividad establecerá, las reglas y procedimientos que han de seguir los proveedores de servicios de pago en el proceso de ejecución del servicio de traslado de cuentas, incluyendo la apertura transfronteriza de cuentas, la información a suministrar al cliente, antes y después de completarse el proceso, así como las comisiones máximas que podrán aplicar por el servicio de traslado de cuenta. Las comisiones que, en su caso, puedan establecer las entidades en el servicio de traslado deberán ser acordes con los costes efectivamente soportados por el proveedor de servicios de pago.
+
+## 14 | Artículo 14. Perjuicio financiero del cliente. | from 2017-11-25
+1. Los proveedores de servicios de pago deberán reembolsar al cliente, a la mayor brevedad posible, cualquier perjuicio financiero, incluidos los gastos e intereses, en que este haya incurrido por motivo del incumplimiento del proveedor de servicios de pago de sus obligaciones en el proceso de traslado de cuenta.
+2. El deber de resarcimiento previsto en este artículo no se aplicará en los siguientes supuestos:
+a) Cuando concurran circunstancias excepcionales e imprevisibles, ajenas al control del proveedor de servicios de pago que las invoque, cuyas consecuencias no hubieran podido evitarse aunque hubiera empleado la máxima diligencia;
+b) Cuando el proveedor de servicios de pago esté vinculado por otras obligaciones legales que le impidan ejecutar en tiempo o forma la solicitud del traslado de cuenta de pago.

@@ -1,0 +1,51 @@
+# BOE-A-2014-3673 | Real Decreto 176/2014, de 21 de marzo, por el que se regula el procedimiento para la tramitación de las iniciativas y quejas relativas al régimen de personal y a las condiciones de vida que pueda plantear el militar.
+# as in force on 2026-12-29; last update of the source: 20251219
+
+## 2 | Artículo 2. Definiciones. | from 2014-04-08
+A efectos de este real decreto se establecen las siguientes definiciones:
+a) Iniciativa o propuesta: Es el derecho que tiene el militar de plantear a título individual cualquier tipo de actuación, incluida la modificación de normativa, relativa al régimen de personal y las condiciones de vida, ya sea de carácter general o específica de su unidad, que afecte a los miembros de su categoría.
+b) Queja: La reclamación que el militar hace a título individual ante el mando u órgano directivo competente para manifestar su disconformidad con cualquier aspecto del régimen de personal y las condiciones de vida, sean las que existen con carácter general en las Fuerzas Armadas o las que se den específicamente en su unidad.
+c) Unidad: Conforme a lo establecido en el artículo 2.2 de las Normas sobre seguridad en las Fuerzas Armadas, aprobadas por Real Decreto 194/2010, de 26 de febrero, hace referencia tanto a una unidad militar o buque, centro u organismo, como a una base, acuartelamiento o establecimiento.
+
+## 3 | Artículo 3. Ámbito de aplicación. | from 2014-04-08
+1. Este real decreto será de aplicación a todos los miembros de las Fuerzas Armadas, salvo que, con arreglo a lo establecido en los artículos 109 y 110 de la Ley 39/2007, de 19 de noviembre, de la carrera militar, tengan su condición militar en suspenso.
+2. Las iniciativas y quejas elevadas por los militares deberán estar relacionadas con el régimen de personal y las condiciones de vida.
+3. Las iniciativas y quejas no podrán referirse a materias relacionadas con las decisiones de política de seguridad y defensa, con el planeamiento y conducción de las operaciones militares y con el empleo de la fuerza, así como con la tramitación y resolución de los procedimientos administrativos o jurisdiccionales.
+4. No se considerarán quejas aquellas demandas que directa o indirectamente impliquen la solicitud de una modificación de la normativa vigente, que serán consideradas como iniciativas de las reguladas en el capítulo II.
+
+## 5 | Artículo 5. Efectos. | from 2014-04-08
+1. Lo previsto en este real decreto será sin perjuicio del ejercicio de los derechos y acciones que legalmente correspondan a los miembros de las Fuerzas Armadas.
+2. Las iniciativas y quejas reguladas en este real decreto no tendrán el carácter de reclamación en vía administrativa, su presentación no interrumpirá los plazos de prescripción o caducidad de los procedimientos administrativos o jurisdiccionales, y los acuerdos que resuelvan dichas iniciativas o quejas tampoco serán susceptibles de recurso alguno.
+
+## 7 | Artículo 7. Estudio de iniciativas. | from 2014-04-08
+1. Presentada la iniciativa al militar designado, éste podrá elaborar su propio informe, que trasladará, en su caso, al jefe de unidad a través de la unidad administrativa responsable, que abrirá el correspondiente expediente en el que se incluirán todos los documentos que genere su tramitación.
+2. Si la iniciativa o propuesta no reuniera los requisitos establecidos en el artículo 6.5 o no reflejara los datos necesarios con la suficiente claridad, se requerirá al proponente para que subsane los defectos advertidos. En caso de que no proceda a su subsanación, se le tendrá por desistido en su petición.
+3. Serán causas de inadmisión de las iniciativas presentadas las siguientes:
+a) Que haya sido tramitada y estudiada con anterioridad otra sustancialmente igual.
+b) Que quede fuera del ámbito de aplicación definido en el artículo 3.
+En este caso, se podrán proponer por conducto regular a la autoridad competente las actuaciones que se deriven de la naturaleza jurídica del contenido de la iniciativa.
+c) Que venga suscrita por más de una persona o que pretenda presentarse en representación de personas distintas del proponente.
+4. El jefe de unidad, tras el estudio de la iniciativa, y siempre que esté dentro del ámbito de sus competencias, la atenderá o, si apreciare causa de inadmisión, la devolverá al interesado, indicando los motivos y, en su caso, las actuaciones que pudieran derivarse de la naturaleza jurídica del contenido de la iniciativa. De esta inadmisión se dará cuenta al mando o jefatura de personal correspondiente y también, por conducto regular, al militar ante el que fue presentada dicha iniciativa. Si la cuestión planteada excediera de su ámbito de competencias, la remitirá, comunicándolo al interesado, con el informe que proceda y el resto del expediente, al mando o jefatura de personal correspondiente.
+5. Recibida la iniciativa, el mando o jefatura de personal acusará recibo al jefe de unidad y al interesado. Tras el estudio de la iniciativa, y siempre que esté dentro del ámbito de sus competencias, la atenderá o, si apreciare causa de inadmisión, la devolverá al interesado, indicando los motivos y, en su caso, las actuaciones que pudieran derivarse de la naturaleza jurídica del contenido de la iniciativa. De esta inadmisión se dará cuenta por conducto regular al militar ante el que fue presentada dicha iniciativa. En el caso de que el asunto propuesto también exceda de su competencia, remitirá el expediente con su informe a la Subsecretaría de Defensa, comunicándolo al interesado y al jefe de unidad.
+6. Todas las iniciativas serán analizadas por las autoridades competentes y, cuando se encuentren dentro del ámbito de competencia del mando o jefatura de personal, por el grupo de trabajo al que hace referencia el artículo 4.5, previamente a la decisión que proceda.
+7. La autoridad competente, cuando lo considere oportuno por razón de la naturaleza o entidad de la iniciativa o por cualquier otra circunstancia que lo aconseje, podrá citar al militar que la haya planteado para ser oído. En cualquier caso, la comparecencia a dicho trámite tendrá carácter voluntario.
+
+## 8 | Artículo 8. Adopción de acuerdos sobre las iniciativas. | from 2014-04-08
+La autoridad competente, tras el estudio realizado, adoptará un acuerdo motivado que comunicará al interesado. También se dará cuenta de dicho acuerdo al jefe de la unidad y a la autoridad que remitió el expediente.
+El plazo en el que deberá adoptarse el acuerdo será de seis meses.
+
+## 10 | Artículo 10. Tramitación. | from 2014-04-08
+En la tramitación de las quejas se estará a lo dictado para la tramitación de iniciativas en todos aquellos aspectos que no se encuentren definidos en este capítulo, y particularmente, en lo que se refiere a las causas de inadmisión y subsanación.
+
+## 11 | Artículo 11. Presentación, tramitación y resolución inicial de quejas. | from 2014-04-08
+1. Los miembros de las Fuerzas Armadas podrán presentar sus quejas siguiendo el conducto regular en la estructura jerárquica de las Fuerzas Armadas y haciéndolo de buen modo, verbalmente o por escrito.
+Toda queja por escrito incluirá necesariamente el nombre, la tarjeta de identidad militar, empleo y destino del militar, el motivo de la queja, la fecha de presentación y la firma del interesado.
+2. El superior jerárquico correspondiente recibirá la queja y, si fuera verbal, salvo que la autoridad competente la atendiera en el momento, la pondrá por escrito, a través de la unidad administrativa responsable, elevándola a continuación al jefe de unidad, que acusará recibo de la misma y procederá a su estudio y análisis, para lo cual, si no dispusiera de la información precisa, podrá solicitar los datos que necesite para su contestación.
+3. Si es competente para resolver la queja, informará al interesado el acuerdo motivado que proceda por escrito. Si no es competente, la trasladará por escrito a quien corresponda para que actúe, dando conocimiento al interesado de este traslado.
+
+## 12 | Artículo 12. Presentación, tramitación y acuerdo de quejas en segunda instancia. | from 2014-04-08
+1. El militar que haya presentado una queja y, una vez adoptado el acuerdo que proceda, considerase que no ha sido suficientemente atendida o, transcurrido un mes, no hubiese sido contestada, podrá presentar la misma queja directamente y por escrito, remitiendo copia al jefe de unidad, ante el mando o jefatura de personal que le corresponda, según su ámbito de competencias. En cualquier caso, el mes comenzará a contar desde la fecha del acuse de recibo de la presentación de la queja.
+2. El mando o jefatura de personal que reciba la queja acusará recibo y practicará las actuaciones correspondientes para obtener la información precisa que permita ajustar el acuerdo que proceda a la situación y normativa vigente.
+3. Si el mando o jefatura de personal que reciba la queja no es competente en la materia tratada solicitará los informes que considere adecuados para la adopción del acuerdo y remitirá la queja al Jefe de Estado Mayor del ejército correspondiente o al Subsecretario de Defensa, en su caso, dando cuenta al interesado.
+Las autoridades competentes referidas en los apartados 2 y 3 adoptarán el acuerdo que proceda y lo comunicarán al interesado, informando al jefe de unidad. Si el acuerdo rechazara la queja, deberá ir debidamente motivado.
+El plazo en el que deberá adoptarse el acuerdo será de seis meses.

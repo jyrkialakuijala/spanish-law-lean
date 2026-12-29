@@ -1,0 +1,11 @@
+name = "spanish-law"
+version = "0.1.0"
+defaultTargets = ["SpanishLaw", "spanish-law"]
+
+[[lean_lib]]
+name = "SpanishLaw"
+globs = ["SpanishLaw.*"]
+
+[[lean_exe]]
+name = "spanish-law"
+root = "Main"

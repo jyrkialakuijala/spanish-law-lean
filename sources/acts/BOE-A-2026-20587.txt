@@ -1,0 +1,5 @@
+# BOE-A-2026-20587 | Orden HAC/1028/2026, de 2 de octubre, por la que se regula la solución pública de facturación electrónica, de acuerdo con lo dispuesto en la disposición final tercera del Real Decreto 238/2026, de 25 de marzo, por el que se desarrolla el sistema de facturación electrónica obligatoria entre empresarios y profesionales y por el que se modifica el Reglamento por el que se regulan las obligaciones de facturación, aprobado por el Real Decreto 1619/2012, de 30 de noviembre.
+# as in force on 2026-12-29; last update of the source: 20261005
+
+## df-unica | Disposición final única. Entrada en vigor y producción de efectos. | from 2026-10-06
+Esta orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado», dándose inicio al cómputo de los plazos previstos en la disposición final octava de la Ley 18/2022, de 28 de septiembre, de creación y crecimiento de empresas, y en las disposiciones transitorias primera a tercera y disposición final cuarta, del Real Decreto 238/2026, de 25 de marzo.

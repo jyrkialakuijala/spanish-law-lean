@@ -1,0 +1,38 @@
+# BOE-A-2008-3646 | Real Decreto 261/2008, de 22 de febrero, por el que se aprueba el Reglamento de Defensa de la Competencia.
+# as in force on 2026-12-29; last update of the source: 20251219
+
+## 1 | Artículo 1. Conductas de menor importancia atendiendo a la cuota de mercado. | from 2008-02-28
+A efectos de lo establecido en el artículo 5 de la Ley 15/2007, de 3 de julio, de Defensa de la Competencia, se entenderán de menor importancia, sin que sea necesaria una previa declaración a tal efecto:
+a) Las conductas entre empresas competidoras, reales o potenciales, cuando su cuota de mercado conjunta no exceda del 10 por ciento en ninguno de los mercados relevantes afectados.
+b) Las conductas entre empresas que no sean competidoras, ni reales ni potenciales, cuando la cuota de mercado de cada una no exceda del 15 por ciento en ninguno de los mercados relevantes afectados.
+c) En los casos en los que no resulte posible determinar si se trata de una conducta entre competidores o entre no competidores, se aplicará el porcentaje del 10 por ciento de cada uno en los mercados relevantes afectados.
+d) Cuando, en un mercado de referencia, la competencia se vea restringida por los efectos acumulativos de acuerdos paralelos para la venta de bienes o servicios concluidos por proveedores o distribuidores diferentes, los porcentajes de cuota de mercado fijados en los apartados anteriores quedarán reducidos al 5 por ciento. No se apreciará la existencia de un efecto acumulativo si menos del 30 por ciento del mercado de referencia está cubierto por redes paralelas de acuerdos.
+
+## 2 | Artículo 2. Conductas excluidas del concepto de menor importancia. | from 2008-02-28
+1. Con independencia de lo establecido en el artículo anterior, no se entenderán de menor importancia las conductas entre competidores que tengan por objeto, directa o indirectamente, de forma aislada o en combinación con otros factores controlados por las empresas partícipes:
+a) La fijación de los precios de venta de los productos a terceros;
+b) la limitación de la producción o las ventas;
+c) el reparto de mercados o clientes, incluidas las pujas fraudulentas, o la restricción de las importaciones o las exportaciones.
+2. Con independencia de lo establecido en el artículo anterior, no se entenderán de menor importancia las conductas entre no competidores que tengan por objeto, directa o indirectamente, de forma aislada o en combinación con otros factores controlados por las empresas partícipes:
+a) El establecimiento de un precio de reventa fijo o mínimo al que haya de ajustarse el comprador;
+b) la restricción de las ventas activas o pasivas a usuarios finales por parte de los miembros de una red de distribución selectiva, sin perjuicio de la posibilidad de que el proveedor restrinja la capacidad de dichos miembros para operar fuera del establecimiento autorizado;
+c) la restricción de los suministros recíprocos entre distribuidores pertenecientes a un mismo sistema de distribución selectiva, incluso entre distribuidores que operen en distintos niveles comerciales;
+d) la restricción acordada entre un proveedor de componentes y un comprador que los incorpora a otros productos que limite la capacidad del proveedor de vender esos componentes como piezas sueltas a usuarios finales, a talleres de reparación independientes o a proveedores de otros servicios a los que el comprador no haya encomendado la reparación o el mantenimiento de sus productos;
+e) el establecimiento de cualquier cláusula de no competencia cuya duración sea indefinida o exceda de cinco años;
+f) la restricción del territorio en el que el comprador pueda vender los bienes o servicios contractuales, o de los clientes a los que pueda vendérselos, excepto:
+1.º La restricción de las ventas activas en el territorio o al grupo de clientes reservados en exclusiva al proveedor o asignados en exclusiva por el proveedor a otro comprador, cuando tal prohibición no limite las ventas de los clientes del comprador;
+2.º la restricción de las ventas a usuarios finales por un comprador que opere en el comercio al por mayor;
+3.º la restricción de las ventas a distribuidores no autorizados por los miembros de un sistema de distribución selectiva; y
+4.º la restricción de la capacidad del comprador de vender componentes a clientes que los usarían para fabricar el mismo tipo de bienes que los que produce el proveedor.
+3. Con independencia de lo establecido en el artículo anterior, no se entenderán de menor importancia los acuerdos, decisiones o recomendaciones colectivas o prácticas concertadas o conscientemente paralelas entre competidores que, a efectos del acuerdo, operen en niveles distintos de la cadena de producción o distribución, cuando dichos acuerdos contengan cualquiera de las restricciones contempladas en los apartados 1 y 2 de este artículo.
+4. Con independencia de lo establecido en el artículo anterior, no se entenderán de menor importancia:
+a) Las conductas desarrolladas por empresas titulares o beneficiarias de derechos exclusivos;
+b) las conductas desarrolladas por empresas presentes en mercados relevantes en los que más del 50 por ciento esté cubierto por redes paralelas de acuerdos verticales cuyas consecuencias sean similares.
+5. A efectos de lo establecido en este artículo:
+a) Se entenderá por ventas activas la aproximación activa a clientes individuales dentro del territorio exclusivo o del grupo de clientes exclusivo de otro distribuidor mediante, entre otros, correo directo o visitas; publicidad en medios de comunicación, otras actividades destinadas específicamente a aquellos clientes, y el establecimiento de un almacén o un centro de distribución en el territorio exclusivo de otro distribuidor.
+b) Se entenderá por ventas pasivas la respuesta a pedidos no suscitados activamente procedentes de clientes individuales o grupos de clientes específicos, incluida la entrega de bienes y servicios a dichos clientes.
+c) Se entenderá por cláusula de no competencia cualquier obligación directa o indirecta que prohíba al comprador fabricar, adquirir, vender o revender bienes o servicios que compitan con los bienes o servicios contractuales, o cualquier obligación, directa o indirecta, que exija al comprador adquirir al proveedor o a otra empresa designada por éste más del 80 por ciento del total de sus compras de los bienes o servicios contractuales y de sus sustitutos en el mercado de referencia, calculadas sobre la base del valor de sus compras en el año precedente.
+
+## 3 | Artículo 3. Otras conductas de menor importancia. | from 2008-02-28
+1. Sin perjuicio de lo dispuesto en los artículos anteriores y a efectos de lo establecido en los artículos 5 y 53.1.b) de la Ley 15/2007, de 3 de julio, el Consejo de la Comisión Nacional de la Competencia podrá declarar no aplicables los artículos 1 a 3 de la citada ley a las conductas que, atendiendo a su contexto jurídico y económico, no sean aptas para afectar de manera significativa a la competencia.
+2. El Consejo de la Comisión Nacional de la Competencia, oído el Consejo de Defensa de la Competencia, podrá adoptar Comunicaciones para desarrollar los criterios de delimitación de las conductas de menor importancia del artículo 5 de la Ley 15/2007, de 3 de julio.

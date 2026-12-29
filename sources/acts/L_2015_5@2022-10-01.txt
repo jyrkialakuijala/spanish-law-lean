@@ -1,0 +1,57 @@
+# BOE-A-2015-4607 | Ley 5/2015, de 27 de abril, de fomento de la financiación empresarial.
+# as in force on 2022-10-01; last update of the source: 20261126
+
+## 46 | Artículo 46. Plataformas de financiación participativa. | from 2015-04-29 | changes 2022-11-10
+1. Son plataformas de financiación participativa las empresas autorizadas cuya actividad consiste en poner en contacto, de manera profesional y a través de páginas web u otros medios electrónicos, a una pluralidad de personas físicas o jurídicas que ofrecen financiación a cambio de un rendimiento dinerario, denominados inversores, con personas físicas o jurídicas que solicitan financiación en nombre propio para destinarlo a un proyecto de financiación participativa, denominados promotores.
+2. No tendrán la consideración de plataformas de financiación participativa las empresas que desarrollen la actividad prevista en el apartado anterior cuando la financiación captada por los promotores sea exclusivamente a través de:
+a) Donaciones.
+b) Venta de bienes y servicios.
+c) Préstamos sin intereses.
+3. El régimen jurídico de las plataformas de financiación participativa será el previsto en esta Ley y su normativa de desarrollo, sin perjuicio de la restante normativa aplicable a estas empresas y su actividad.
+
+## 68 | Artículo 68. Límites al número de proyectos e importe máximo de captación. | from 2015-04-29 | changes 2022-11-10
+1. Las plataformas de financiación participativa se asegurarán de que ningún promotor tiene publicado simultáneamente en la plataforma más de un proyecto.
+2. El importe máximo de captación de fondos por proyecto de financiación participativa a través de cada una de las plataformas de financiación participativa no podrá ser superior a 2.000.000 de euros, siendo posible la realización de sucesivas rondas de financiación que no superen el citado importe en cómputo anual. Cuando los proyectos se dirijan exclusivamente a inversores acreditados, el importe máximo anterior podrá alcanzar los 5.000.000 de euros.
+
+## 69 | Artículo 69. Límites temporales y cuantitativos del proyecto. | from 2015-04-29 | changes 2022-11-10
+1. Las plataformas de financiación participativa se asegurarán de que para cada proyecto de financiación participativa se establezca un objetivo de financiación y un plazo máximo para poder participar en la misma.
+2. Las plataformas de financiación participativa podrán establecer en sus reglas de funcionamiento que el objetivo de financiación y el plazo máximo a los que se refiere el apartado 1 puedan ser superados hasta en un 25 por ciento siempre que se informe, con carácter previo a la inversión, de tal posibilidad y de los supuestos que dan lugar a la misma.
+3. La plataforma de financiación participativa garantizará que el objetivo de financiación y el plazo máximo a los que se refieren los apartados 1 y 2 no sean superados.
+4. Si no se alcanzara el objetivo de financiación dentro del plazo temporal fijado o, en su caso, superado de acuerdo con el apartado 2, se procederá a la devolución de las cantidades aportadas.
+5. No obstante lo dispuesto en el apartado 4, las plataformas de financiación participativa podrán establecer en sus reglas de funcionamiento que el proyecto reciba la financiación cuando se hubiere alcanzado al menos el 90 por ciento del objetivo de financiación, una vez descontada la participación en el proyecto que pudiera tener la propia plataforma de acuerdo con el artículo 63.1, y siempre que se informe, con carácter previo a la inversión, de tal posibilidad y de los supuestos que dan lugar a la misma.
+
+## 81 | Artículo 81. Tipos de inversores. | from 2015-04-29 | changes 2022-11-10
+1. Los inversores podrán ser acreditados o no acreditados.
+2. En el caso de proyectos a los que se refiere el artículo 50.1.b) y c) de esta Ley, tendrán la consideración de inversor acreditado:
+a) Las personas físicas y jurídicas a las que se refieren las letras a), b) y d) del artículo 78 bis.3 de la Ley 24/1988, de 28 de julio, del Mercado de Valores.
+b) Los empresarios que individualmente reúnan, al menos, dos de las siguientes condiciones:
+1.º Que el total de las partidas del activo sea igual o superior a 1 millón de euros,
+2.º que el importe de su cifra anual de negocios sea igual o superior a 2 millones de euros,
+3.º que sus recursos propios sean iguales o superiores a 300.000 euros.
+c) Las personas físicas que cumplan con las siguientes condiciones:
+1.º Acreditar unos ingresos anuales superiores a 50.000 euros o bien un patrimonio financiero superior a 100.000 euros, y
+2.º solicitar ser considerados como inversores acreditados con carácter previo, y renunciar de forma expresa a su tratamiento como cliente no acreditado.
+La admisión de la solicitud y renuncia deberá realizarse conforme lo dispuesto en el artículo 84 y quedará condicionada a que la plataforma de financiación participativa efectúe la adecuada evaluación de la experiencia y conocimientos del cliente, y se asegure de que puede tomar sus propias decisiones de inversión y comprende sus riesgos.
+d) Las pequeñas y medianas empresas y personas jurídicas no mencionadas en los apartados anteriores cuando cumplan lo dispuesto en el número 2.º del apartado anterior.
+3. Además de las personas anteriormente citadas, también tendrán la consideración de inversor acreditado las personas físicas o jurídicas que acrediten la contratación del servicio de asesoramiento financiero sobre los instrumentos de financiación de la plataforma por parte de una empresa de servicios de inversión autorizada.
+4. Todo inversor que no cumpla con lo dispuesto en los apartados 2 y 3 de este artículo tendrá la consideración de no acreditado.
+5. Los inversores acreditados según las letras c) y d) del apartado 2 de este artículo que no proporcionen financiación a un proyecto de la plataforma de financiación participativa en el plazo de doce meses, perderán la condición de acreditados, si bien podrán recuperarla cuando cumplan con los requisitos establecidos en las referidas letras. Igualmente, perderán la consideración de acreditados cuando lo soliciten por escrito.
+
+## 82 | Artículo 82. Límites a la inversión en proyectos publicados en plataformas de financiación participativa. | from 2015-04-29 | changes 2022-11-10
+1. Las plataformas de financiación participativa se asegurarán de que ningún inversor no acreditado:
+a) Se comprometa a invertir o invierta a través de ella más de 3.000 euros en el mismo proyecto publicado por una misma plataforma de financiación participativa.
+b) Se comprometa a invertir o invierta a través de ella más de 10.000 euros en un periodo de doce meses, en proyectos publicados por una misma plataforma de financiación participativa.
+2. Asimismo, las plataformas de financiación participativa deberán requerir de los inversores no acreditados la manifestación a la que se refiere el artículo 84.2.b) para evitar que los inversores no acreditados inviertan en un periodo de 12 meses más de 10.000 euros en proyectos publicados en el conjunto de plataformas.
+
+## 84 | Artículo 84. Expresiones del inversor. | from 2015-04-29 | changes 2022-11-10
+1. La plataforma de financiación participativa exigirá que todo inversor acreditado, antes de operar por primera vez como tal, exprese que ha sido advertido de que al ser considerado inversor acreditado está expuesto a mayores riesgos y goza de menor protección respecto de la inversión en un proyecto de financiación participativa. Dicha expresión podrá realizarse al mismo tiempo que las que se refieren en las letras c) y d) del artículo 81.2 de esta Ley.
+2. Inmediatamente antes de adquirir ningún compromiso de pago, la plataforma de financiación participativa exigirá que, junto con su consentimiento, todo inversor no acreditado manifieste que:
+a) Ha sido advertido de los riesgos que implica la inversión en el proyecto de financiación participativa o los proyectos de financiación participativa en el caso de que el inversor participe en varios mediante una única actuación, y
+b) teniendo en cuenta la operación que realiza, su inversión total en los últimos doce meses en proyectos publicados por el conjunto de plataformas de financiación participativa no supera el umbral de 10.000 euros.
+3. Las manifestaciones del inversor a las que se refieren tanto los apartados 1 y 2 de este artículo, como las letras c) y d) del artículo 81.2 podrán obtenerse tanto a través de su expresión manuscrita, como a través de canales electrónicos o telefónicos, siempre que se establezcan medidas eficaces que impidan la manipulación de la información con posterioridad a la realización de la operación. En el caso de prestación de servicios por vía electrónica, deberán establecerse los medios necesarios para asegurar que el cliente pueda teclear la expresión correspondiente y la entidad deberá ser capaz de acreditar que así se ha realizado. Para ello se requerirá la utilización de alguno de los siguientes medios:
+a) Firma electrónica cualificada o firma electrónica avanzada basada en un certificado cualificado de firma electrónica.
+b) Sello electrónico cualificado o sello electrónico avanzado basado en un certificado cualificado de sello electrónico, si el inversor es una persona jurídica.
+c) Intervención de un tercero de confianza en la operación.
+d) Otros métodos que permitan acreditar que el cliente efectivamente ha tecleado la expresión correspondiente en el momento de la solicitud del inversor acreditado.
+En el caso de prestación de servicios por vía telefónica, la entidad deberá solicitar al inversor que se identifique antes de iniciar la operación y conservar la grabación con la expresión verbal del cliente.
+4. La plataforma de financiación participativa conservará el registro de las manifestaciones referidas en los apartados anteriores durante, al menos, cinco años.

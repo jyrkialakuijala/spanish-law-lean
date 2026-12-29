@@ -1,0 +1,604 @@
+# BOE-A-1996-8930 | Real Decreto Legislativo 1/1996, de 12 de abril, por el que se aprueba el texto refundido de la Ley de Propiedad Intelectual, regularizando, aclarando y armonizando las disposiciones legales vigentes sobre la materia.
+# as in force on 2026-12-29; last update of the source: 20260731
+
+## 1 | Artículo 1. Hecho generador. | from 1996-04-23
+La propiedad intelectual de una obra literaria, artística o científica corresponde al autor por el solo hecho de su creación.
+
+## 5 | Artículo 5. Autores y otros beneficiarios. | from 1996-04-23
+1. Se considera autor a la persona natural que crea alguna obra literaria, artística o científica.
+2. No obstante, de la protección que esta Ley concede al autor se podrán beneficiar personas jurídicas en los casos expresamente previstos en ella.
+
+## 6 | Artículo 6. Presunción de autoría, obras anónimas o seudónimas. | from 1996-04-23
+1. Se presumirá autor, salvo prueba en contrario, a quien aparezca como tal en la obra, mediante su nombre, firma o signo que lo identifique.
+2. Cuando la obra se divulgue en forma anónima o bajo seudónimo o signo, el ejercicio de los derechos de propiedad intelectual corresponderá a la persona natural o jurídica que la saque a la luz con el consentimiento del autor, mientras éste no revele su identidad.
+
+## 7 | Artículo 7. Obra en colaboración. | from 1996-04-23
+1. Los derechos sobre una obra que sea resultado unitario de la colaboración de varios autores corresponden a todos ellos.
+2. Para divulgar y modificar la obra se requiere el consentimiento de todos los coautores. En defecto de acuerdo, el Juez resolverá.
+Una vez divulgada la obra, ningún coautor puede rehusar injustificadamente su consentimiento para su explotación en la forma en que se divulgó.
+3. A reserva de lo pactado entre los coautores de la obra en colaboración, éstos podrán explotar separadamente sus aportaciones, salvo que causen perjuicio a la explotación común.
+4. Los derechos de propiedad intelectual sobre una obra en colaboración corresponden a todos los autores en la proporción que ellos determinen. En lo no previsto en esta Ley, se aplicarán a estas obras las reglas establecidas en el Código Civil para la comunidad de bienes.
+
+## 8 | Artículo 8. Obra colectiva. | from 1996-04-23
+Se considera obra colectiva la creada por la iniciativa y bajo la coordinación de una persona natural o jurídica que la edita y divulga bajo su nombre y está constituida por la reunión de aportaciones de diferentes autores cuya contribución personal se funde en una creación única y autónoma, para la cual haya sido concebida sin que sea posible atribuir separadamente a cualquiera de ellos un derecho sobre el conjunto de la obra realizada.
+Salvo pacto en contrario, los derechos sobre la obra colectiva corresponderán a la persona que la edite y divulgue bajo su nombre.
+
+## 10 | Artículo 10. Obras y títulos originales. | from 1996-04-23
+1. Son objeto de propiedad intelectual todas las creaciones originales literarias, artísticas o científicas expresadas por cualquier medio o soporte, tangible o intangible, actualmente conocido o que se invente en el futuro, comprendiéndose entre ellas:
+a) Los libros, folletos, impresos, epistolarios, escritos, discursos y alocuciones, conferencias, informes forenses, explicaciones de cátedra y cualesquiera otras obras de la misma naturaleza.
+b) Las composiciones musicales, con o sin letra.
+c) Las obras dramáticas y dramático-musicales, las coreografías, las pantomimas y, en general, las obras teatrales.
+d) Las obras cinematográficas y cualesquiera otras obras audiovisuales.
+e) Las esculturas y las obras de pintura, dibujo, grabado, litografía y las historietas gráficas, tebeos o comics, así como sus ensayos o bocetos y las demás obras plásticas, sean o no aplicadas.
+f) Los proyectos, planos, maquetas y diseños de obras arquitectónicas y de ingeniería.
+g) Los gráficos, mapas y diseños relativos a la topografía, la geografía y, en general, a la ciencia.
+h) Las obras fotográficas y las expresadas por procedimiento análogo a la fotografía.
+i) Los programas de ordenador.
+2. El título de una obra, cuando sea original, quedará protegido como parte de ella.
+
+## 13 | Artículo 13. Exclusiones. | from 1996-04-23
+No son objeto de propiedad intelectual las disposiciones legales o reglamentarias y sus correspondientes proyectos, las resoluciones de los órganos jurisdiccionales y los actos, acuerdos, deliberaciones y dictámenes de los organismos públicos, así como las traducciones oficiales de todos los textos anteriores.
+
+## 14 | Artículo 14. Contenido y características del derecho moral. | from 1996-04-23
+Corresponden al autor los siguientes derechos irrenunciables e inalienables:
+1.º Decidir si su obra ha de ser divulgada y en qué forma.
+2.º Determinar si tal divulgación ha de hacerse con su nombre, bajo seudónimo o signo, o anónimamente.
+3.º Exigir el reconocimiento de su condición de autor de la obra.
+4.º Exigir el respeto a la integridad de la obra e impedir cualquier deformación, modificación, alteración o atentado contra ella que suponga perjuicio a sus legítimos intereses o menoscabo a su reputación.
+5.º Modificar la obra respetando los derechos adquiridos por terceros y las exigencias de protección de bienes de interés cultural.
+6.º Retirar la obra del comercio, por cambio de sus convicciones intelectuales o morales, previa indemnización de daños y perjuicios a los titulares de derechos de explotación.
+Si, posteriormente, el autor decide reemprender la explotación de su obra deberá ofrecer preferentemente los correspondientes derechos al anterior titular de los mismos y en condiciones razonablemente similares a las originarias.
+7.º Acceder al ejemplar único o raro de la obra, cuando se halle en poder de otro, a fin de ejercitar el derecho de divulgación o cualquier otro que le corresponda.
+Este derecho no permitirá exigir el desplazamiento de la obra y el acceso a la misma se llevará a efecto en el lugar y forma que ocasionen menos incomodidades al poseedor, al que se indemnizará, en su caso, por los daños y perjuicios que se le irroguen.
+
+## 15 | Artículo 15. Supuestos de legitimación «mortis causa». | from 1996-04-23
+1. Al fallecimiento del autor, el ejercicio de los derechos mencionados en los apartados 3.º y 4.º del artículo anterior corresponde, sin límite de tiempo, a la persona natural o jurídica a la que el autor se lo haya confiado expresamente por disposición de última voluntad. En su defecto, el ejercicio de estos derechos corresponderá a los herederos.
+2. Las mismas personas señaladas en el número anterior y en el mismo orden que en él se indica, podrán ejercer el derecho previsto en el apartado 1.º del artículo 14, en relación con la obra no divulgada en vida de su autor y durante un plazo de setenta años desde su muerte o declaración de fallecimiento, sin perjuicio de lo establecido en el artículo 40.
+
+## 17 | Artículo 17. Derecho exclusivo de explotación y sus modalidades. | from 1996-04-23
+Corresponde al autor el ejercicio exclusivo de los derechos de explotación de su obra en cualquier forma y, en especial, los derechos de reproducción, distribución, comunicación pública y transformación, que no podrán ser realizadas sin su autorización, salvo en los casos previstos en la presente Ley.
+
+## 18 | Artículo 18. Reproducción. | from 2006-07-28
+Se entiende por reproducción la fijación directa o indirecta, provisional o permanente, por cualquier medio y en cualquier forma, de toda la obra o de parte de ella, que permita su comunicación o la obtención de copias.
+
+## 19 | Artículo 19. Distribución. | from 2015-01-01
+1. Se entiende por distribución la puesta a disposición del público del original o de las copias de la obra, en un soporte tangible, mediante su venta, alquiler, préstamo o de cualquier otra forma.
+2. Cuando la distribución se efectúe mediante venta u otro título de transmisión de la propiedad, en el ámbito de la Unión Europea, por el propio titular del derecho o con su consentimiento, este derecho se agotará con la primera, si bien sólo para las ventas y transmisiones de propiedad sucesivas que se realicen en dicho ámbito territorial.
+3. Se entiende por alquiler la puesta a disposición de los originales y copias de una obra para su uso por tiempo limitado y con un beneficio económico o comercial directo o indirecto.
+Quedan excluidas del concepto de alquiler la puesta a disposición con fines de exposición, de comunicación pública a partir de fonogramas o de grabaciones audiovisuales, incluso de fragmentos de unos y otras, y la que se realice para consulta in situ.
+4. Se entiende por préstamo la puesta a disposición de originales y copias de una obra para su uso por tiempo limitado sin beneficio económico o comercial directo ni indirecto, siempre que dicho préstamo se lleve a cabo a través de establecimientos accesibles al público.
+Se entenderá que no existe beneficio económico o comercial directo ni indirecto cuando el préstamo efectuado por un establecimiento accesible al público dé lugar al pago de una cantidad que no exceda de lo necesario para cubrir los gastos de funcionamiento. Esta cantidad no podrá incluir total o parcialmente el importe del derecho de remuneración que deba satisfacerse a los titulares de derechos de propiedad intelectual conforme a lo dispuesto en el artículo 37.2.
+Quedan excluidas del concepto de préstamo las operaciones mencionadas en el párrafo segundo del apartado 3 y las que se efectúen entre establecimientos accesibles al público.
+5. Lo dispuesto en este artículo en cuanto al alquiler y al préstamo no se aplicará a los edificios ni a las obras de artes aplicadas.
+
+## 20 | Artículo 20. Comunicación pública. | from 2021-11-04
+1. Se entenderá por comunicación pública todo acto por el cual una pluralidad de personas pueda tener acceso a la obra sin previa distribución de ejemplares a cada una de ellas.
+No se considerará pública la comunicación cuando se celebre dentro de un ámbito estrictamente doméstico que no esté integrado o conectado a una red de difusión de cualquier tipo.
+2. Especialmente, son actos de comunicación pública:
+a) Las representaciones escénicas, recitaciones, disertaciones y ejecuciones públicas de las obras dramáticas, dramático-musicales, literarias y musicales mediante cualquier medio o procedimiento.
+b) La proyección o exhibición pública de las obras cinematográficas y de las demás audiovisuales.
+c) La emisión de cualesquiera obras por radiodifusión o por cualquier otro medio que sirva para la difusión inalámbrica de signos, sonidos o imágenes. El concepto de emisión comprende la producción de señales portadoras de programas hacia un satélite, cuando la recepción de las mismas por el público no es posible sino a través de entidad distinta de la de origen.
+d) La radiodifusión o comunicación al público vía satélite de cualesquiera obras, es decir, el acto de introducir, bajo el control y la responsabilidad de la entidad radiodifusora, las señales portadoras de programas, destinadas a la recepción por el público en una cadena ininterrumpida de comunicación que vaya al satélite y desde éste a la tierra. Los procesos técnicos normales relativos a las señales portadoras de programas no se consideran interrupciones de la cadena de comunicación.
+Cuando las señales portadoras de programas se emitan de manera codificada existirá comunicación al público vía satélite siempre que se pongan a disposición del público por la entidad radiodifusora, o con su consentimiento, medios de descodificación.
+A efectos de lo dispuesto en los dos párrafos anteriores, se entenderá por satélite cualquiera que opere en bandas de frecuencia reservadas por la legislación de telecomunicaciones a la difusión de señales para la recepción por el público o para la comunicación individual no pública, siempre que, en este último caso, las circunstancias en las que se lleve a efecto la recepción individual de las señales sean comparables a las que se aplican en el primer caso.
+e) La transmisión de cualesquiera obras al público por hilo, cable, fibra óptica u otro procedimiento análogo, sea o no mediante abono.
+f) La retransmisión, por cualquiera de los medios citados en los apartados anteriores y por entidad distinta de la de origen, de la obra radiodifundida.
+Se entiende por distribución por cable la retransmisión simultánea, inalterada e íntegra por cable o microondas, para su recepción por el público, de una transmisión inicial de otro Estado miembro, alámbrica o inalámbrica, incluida vía satélite, de programas de radio o televisión destinados a su recepción por el público, independientemente de la manera en que el operador de un servicio de retransmisión por cable obtenga del organismo de radiodifusión las señales portadoras de programas con fines de retransmisión.
+g) La emisión o transmisión, en lugar accesible al público, mediante cualquier instrumento idóneo, de la obra radiodifundida.
+h) La exposición pública de obras de arte o sus reproducciones.
+i) La puesta a disposición del público de obras, por procedimientos alámbricos o inalámbricos, de tal forma que cualquier persona pueda acceder a ellas desde el lugar y en el momento que elija.
+j) El acceso público en cualquier forma a las obras incorporadas a una base de datos, aunque dicha base de datos no esté protegida por las disposiciones del Libro I de la presente Ley.
+k) La realización de cualquiera de los actos anteriores, respecto a una base de datos protegida por el Libro I de la presente Ley.
+3. La comunicación al público vía satélite en el territorio de la Unión Europea se regirá por las siguientes disposiciones:
+a) La comunicación al público vía satélite se producirá únicamente en el Estado miembro de la Unión Europea en que, bajo el control y responsabilidad de la entidad radiodifusora, las señales portadoras de programas se introduzcan en la cadena ininterrumpida de comunicación a la que se refiere el párrafo d) del apartado 2 de este artículo.
+b) Cuando la comunicación al público vía satélite se produzca en el territorio de un Estado no perteneciente a la Unión Europea donde no exista el nivel de protección que para dicho sistema de comunicación al público establece este apartado 3, se tendrá en cuenta lo siguiente:
+1.º Si la señal portadora del programa se envía al satélite desde una estación de señal ascendente situada en un Estado miembro se considerará que la comunicación al público vía satélite se ha producido en dicho Estado miembro. En tal caso, los derechos que se establecen relativos a la radiodifusión vía satélite podrán ejercitarse frente a la persona que opere la estación que emite la señal ascendente.
+2.º Si no se utiliza una estación de señal ascendente situada en un Estado miembro pero una entidad de radiodifusión establecida en un Estado miembro ha encargado la emisión vía satélite, se considerará que dicho acto se ha producido en el Estado miembro en el que la entidad de radiodifusión tenga su establecimiento principal. En tal caso, los derechos que se establecen relativos a la radiodifusión vía satélite podrán ejercitarse frente a la entidad de radiodifusión.
+4. La retransmisión por cable definida en el párrafo segundo del apartado 2.f) de este artículo, dentro del territorio de la Unión Europea, se regirá por las siguientes disposiciones:
+a) La retransmisión en territorio español de emisiones, radiodifusiones vía satélite o transmisiones iniciales de programas procedentes de otros Estados miembros de la Unión Europea se realizará, en lo relativo a los derechos de autor, de acuerdo con lo dispuesto en la presente Ley y con arreglo a lo establecido en los acuerdos contractuales, individuales o colectivos, firmados entre los titulares de derechos y las empresas de retransmisión por cable.
+b) El derecho que asiste a los titulares de derechos de autor de autorizar la retransmisión por cable se ejercerá, exclusivamente, a través de una entidad de gestión de derechos de propiedad intelectual.
+c) En el caso de titulares que no hubieran encomendado la gestión de sus derechos a una entidad de gestión de derechos de propiedad intelectual, los mismos se harán efectivos a través de la entidad que gestione derechos de la misma categoría.
+Cuando existiere más de una entidad de gestión de los derechos de la referida categoría, sus titulares podrán encomendar la gestión de los mismos a cualquiera de las entidades.
+Los titulares a que se refiere esta letra c) gozarán de los derechos y quedarán sujetos a las obligaciones derivadas del acuerdo celebrado entre la empresa de retransmisión por cable y la entidad en la que se considere hayan delegado la gestión de sus derechos, en igualdad de condiciones con los titulares de derechos que hayan encomendado la gestión de los mismos a tal entidad. Asimismo, podrán reclamar a la entidad de gestión a la que se refieren los párrafos anteriores de esta letra c), sus derechos en los términos del artículo 177.
+d) Cuando el titular de derechos autorice la emisión, radiodifusión vía satélite o transmisión inicial en territorio español de una obra protegida, se presumirá que consiente en no ejercitar, a título individual, sus derechos para, en su caso, la retransmisión por cable de la misma, sino a ejercitarlos con arreglo a lo dispuesto en este apartado 4.
+e) Lo dispuesto en los párrafos b), c) y d) de este apartado 4 no se aplicará a los derechos ejercidos por las entidades de radiodifusión respecto de sus propias emisiones, radiodifusiones vía satélite o transmisiones, con independencia de que los referidos derechos sean suyos o les hayan sido transferidos por otros titulares de derechos de autor.
+f) Cuando, por falta de acuerdo entre las partes, no se llegue a celebrar un contrato para la autorización de la retransmisión por cable, las partes podrán acceder, por vía de mediación, a la Comisión Mediadora y Arbitral de la Propiedad Intelectual.
+Será aplicable a la mediación contemplada en el párrafo anterior lo previsto en el artículo 193 y en el real decreto de desarrollo de dicha disposición.
+g) Cuando alguna de las partes, en abuso de su posición negociadora, impida la iniciación o prosecución de buena fe de las negociaciones para la autorización de la retransmisión por cable, u obstaculice, sin justificación válida, las negociaciones o la mediación a que se refiere el párrafo anterior, se aplicará lo dispuesto en el Título I, capítulo I, de la Ley 16/1989, de 17 de julio, de Defensa de la Competencia.
+
+## 21 | Artículo 21. Transformación. | from 1998-04-01
+1. La transformación de una obra comprende su traducción, adaptación y cualquier otra modificación en su forma de la que se derive una obra diferente.
+Cuando se trate de una base de datos a la que hace referencia el artículo 12 de la presente Ley se considerará también transformación, la reordenación de la misma.
+2. Los derechos de propiedad intelectual de la obra resultado de la transformación corresponderán al autor de esta última, sin perjuicio del derecho del autor de la obra preexistente de autorizar, durante todo el plazo de protección de sus derechos sobre ésta, la explotación de esos resultados en cualquier forma y en especial mediante su reproducción, distribución, comunicación pública o nueva transformación.
+
+## 24 | Artículo 24. Derecho de participación. | from 2021-10-13
+1. Los autores de obras de arte gráficas o plásticas, tales como los cuadros, collages, pinturas, dibujos, grabados, estampas, litografías, esculturas, tapices, cerámicas, objetos de cristal, fotografías y piezas de vídeo arte, tendrán derecho a percibir del vendedor una participación en el precio de toda reventa que de las mismas se realice tras la primera cesión realizada por el autor. Los ejemplares de obras de arte objeto de este derecho que hayan sido realizados por el propio autor o bajo su autoridad se considerarán obras de arte originales. Dichos ejemplares estarán numerados, firmados o debidamente autorizados por el autor.
+2. El derecho de participación se reconoce al autor de la obra y a sus derechohabientes tras la muerte o declaración de fallecimiento.
+3. La protección del derecho de participación se reconoce a los autores españoles, a los autores nacionales de otros Estados miembros de la Unión Europea, así como a los nacionales de terceros países con residencia habitual en España. Para los autores que sean nacionales de terceros países y no tengan residencia habitual en España, el derecho de participación se reconocerá únicamente cuando la legislación del país de que el autor sea nacional reconozca a su vez el derecho de participación a los autores de los Estados miembros de la Unión Europea y a sus derechohabientes.
+4. El derecho se aplicará a todas las reventas en las que participen, como vendedores, compradores o intermediarios, profesionales del mercado del arte tales como salas de venta, salas de subastas, galerías de arte, marchantes de obras de arte y, en general, cualquier persona física o jurídica que realice habitualmente actividades de intermediación en este mercado.
+5. El derecho se aplicará igualmente cuando los profesionales del mercado del arte lleven a cabo las actividades descritas a través de prestadores de servicios de la sociedad de la información, de conformidad con lo establecido en la Ley 34/2002, de 11 de julio, de Servicios de la Sociedad de la Información y de Comercio Electrónico.
+6. Se exceptúan de los apartados 4 y 5 los actos de reventa de la obra que haya sido comprada por una galería de arte directamente al autor, siempre que el período transcurrido entre esta primera adquisición y la reventa no supere tres años y el precio de reventa no exceda de 10.000 euros excluidos impuestos.
+7. El derecho de participación de los autores nacerá cuando el precio de la reventa sea igual o superior a 800 euros, excluidos los impuestos, por obra vendida o conjunto concebido con carácter unitario.
+8. El importe de la participación que corresponderá a los autores estará en función de los siguientes porcentajes:
+a) El 4 % de los primeros 50.000 euros del precio de la reventa.
+b) El 3 % de la parte del precio de la reventa comprendida entre 50.000,01 y 200.000 euros.
+c) El 1 % de la parte del precio de la reventa comprendida entre 200.000,01 y 350.000 euros.
+d) El 0,5 % de la parte del precio de la reventa comprendida entre 350.000,01 y 500.000 euros.
+e) El 0,25 % de la parte del precio de la reventa que exceda de 500.000 euros.
+En ningún caso el importe total del derecho podrá exceder de 12.500 euros.
+Los precios de reventa contemplados en este apartado se calcularán sin inclusión del impuesto devengado por la reventa de la obra.
+9. El derecho de participación es inalienable, irrenunciable, se transmitirá únicamente por sucesión mortis causa y se extinguirá transcurridos setenta años a contar desde el 1 de enero del año siguiente a aquel en que se produjo la muerte o la declaración de fallecimiento del autor.
+10. El derecho de participación reconocido en el apartado 1 se hará efectivo a través de las entidades de gestión de derechos de propiedad intelectual. Cuando concurran varias entidades que, conforme a sus estatutos, gestionen el derecho de participación, éstas deberán actuar frente a los deudores en todo lo relativo a la percepción de este derecho bajo una sola representación en los términos que convencionalmente acuerden. Estas entidades de gestión comunicarán al Ministerio de Cultura y Deporte el acuerdo que hayan adoptado.
+11. Las entidades de gestión notificarán al titular del derecho que se ha hecho efectivo el pago a que se refiere el apartado 15 en el plazo máximo de un mes desde que éste haya tenido lugar.
+12. Las entidades de gestión liquidarán el importe debido al titular, en concepto de derecho de participación, en el plazo establecido en el artículo 177.1, salvo que en dicho plazo el titular reclame la liquidación, en cuyo caso ésta se efectuará en el mes siguiente a la reclamación.
+13. Cuando el derecho de participación se refiera a una obra creada por dos o más autores, su importe se repartirá por partes iguales entre los autores de dicha obra, salvo pacto en contrario.
+14. Los profesionales del mercado del arte que hayan intervenido en una reventa sujeta al derecho de participación estarán obligados a:
+a) Notificar al vendedor y a la entidad de gestión correspondiente la reventa efectuada. La notificación se hará por escrito o por otro medio que permita dejar constancia de la remisión y recepción de la notificación en el plazo de dos meses a contar desde el día siguiente al de la fecha de la reventa y deberá contener en todo caso:
+i) El lugar y la fecha en la que se efectuó la reventa.
+ii) El precio íntegro de la enajenación.
+iii) La documentación acreditativa de la reventa necesaria para la verificación de los datos y la práctica de la correspondiente liquidación. Dicha documentación deberá incluir, al menos, el lugar y la fecha en la que se realizó la reventa, el precio de la misma y los datos identificativos de la obra revendida, así como de los sujetos contratantes, de los intermediarios, en su caso, y del autor de la obra.
+b) Retener el importe del derecho de participación del autor en el precio de la obra revendida.
+c) Mantener en depósito gratuito, y sin obligación de pago de intereses, la cantidad retenida hasta la entrega a la entidad de gestión correspondiente.
+d) Cuando haya intervenido en la reventa de la obra más de un profesional del mercado del arte, el sujeto obligado a efectuar la operación, tanto en lo referido a la notificación, como la retención, el depósito y el pago del derecho, será el profesional del mercado del arte que haya actuado como vendedor y, en su defecto, el que haya actuado de intermediario.
+15. Efectuada la notificación a que se refiere el apartado a) del apartado 14, los profesionales del mercado del arte harán efectivo el pago del derecho a la entidad de gestión correspondiente en un plazo máximo de dos meses.
+16. Los profesionales del mercado del arte que intervengan en las reventas sujetas al derecho de participación conforme a los apartados 4 a 6, responderán solidariamente con el vendedor del pago del derecho.
+17. Las entidades de gestión de los derechos de propiedad intelectual podrán exigir a cualquier profesional del mercado del arte de los mencionados en el apartado 4, durante un plazo de tres años a partir de la fecha de la reventa, la información indicada en la letra a) del apartado 14 que resulte necesaria para calcular el importe del derecho de participación.
+18. Las entidades de gestión deberán respetar los principios de confidencialidad o intimidad mercantil en relación con cualquier información que conozcan en el ejercicio de las facultades previstas en la presente ley.
+19. La acción de las entidades de gestión para hacer efectivo el derecho ante los profesionales del mercado del arte prescribirá a los tres años de la notificación de la reventa.
+20. La administración del Fondo de Ayuda a las Bellas Artes corresponde a una Comisión adscrita al Ministerio de Cultura y Deporte, sin perjuicio de su autonomía funcional. Dicha Comisión está presidida por el Ministro de Cultura y Deporte o la persona en quien él delegue y estará integrada por representantes de las Comunidades Autónomas, de los sujetos obligados y de las entidades que gestionan el derecho de participación en la forma en que se determine por vía reglamentaria.
+21. Las cantidades percibidas por las entidades de gestión en concepto de derecho de participación no repartidas a sus titulares en el plazo establecido en el apartado 12 por falta de identificación de éstos y sobre las que no pese reclamación alguna, deberán ser ingresadas en el Fondo de Ayuda a las Bellas Artes en el plazo máximo de un año.
+22. Las entidades de gestión estarán obligadas a notificar a la Comisión Administradora del Fondo de Ayuda a las Bellas Artes, en el primer trimestre de cada año, la relación de cantidades percibidas por el derecho de participación y los repartos efectuados, así como los motivos que hayan hecho imposible el reparto de las cantidades ingresadas en el Fondo.
+23. La Comisión Administradora del Fondo publicará, con carácter anual, un informe sobre la aplicación del derecho de participación.
+24. Las Comunidades Autónomas, de acuerdo con su competencia exclusiva en la materia, gestionarán directa e íntegramente los recursos del Fondo de Ayuda a las Bellas Artes en sus respectivos territorios. Los criterios y mecanismos de reparto deberán, a su vez, acordarse con las Comunidades Autónomas.
+
+## 26 | Artículo 26. Duración y cómputo. | from 1996-04-23
+Los derechos de explotación de la obra durarán toda la vida del autor y setenta años después de su muerte o declaración de fallecimiento.
+
+## 27 | Artículo 27. Duración y cómputo en obras póstumas, seudónimas y anónimas. | from 1996-04-23
+1. Los derechos de explotación de las obras anónimas o seudónimas a las que se refiere el artículo 6 durarán setenta años desde su divulgación lícita.
+Cuando antes de cumplirse este plazo fuera conocido el autor, bien porque el seudónimo que ha adoptado no deje dudas sobre su identidad, bien porque el mismo autor la revele, será de aplicación lo dispuesto en el artículo precedente.
+2. Los derechos de explotación de las obras que no hayan sido divulgadas lícitamente durarán setenta años desde la creación de éstas, cuando el plazo de protección no sea computado a partir de la muerte o declaración de fallecimiento del autor o autores.
+
+## 28 | Artículo 28. Duración y cómputo de las obras en colaboración y colectivas. | from 2015-01-01
+1. Los derechos de explotación de las obras en colaboración definidas en el artículo 7, comprendidas las obras cinematográficas y audiovisuales, durarán toda la vida de los coautores y setenta años desde la muerte o declaración de fallecimiento del último coautor superviviente.
+En el caso de las composiciones musicales con letra, los derechos de explotación durarán toda la vida del autor de la letra y del autor de la composición musical y setenta años desde la muerte o declaración de fallecimiento del último superviviente, siempre que sus contribuciones fueran creadas específicamente para la respectiva composición musical con letra.
+2. Los derechos de explotación sobre las obras colectivas definidas en el artículo 8 de esta Ley durarán setenta años desde la divulgación lícita de la obra protegida. No obstante, si las personas naturales que hayan creado la obra son identificadas como autores en las versiones de la misma que se hagan accesibles al público, se estará a lo dispuesto en los artículos 26 ó 28.1, según proceda.
+Lo dispuesto en el párrafo anterior se entenderá sin perjuicio de los derechos de los autores identificados cuyas aportaciones identificables estén contenidas en dichas obras, a las cuales se aplicarán el artículo 26 y el apartado 1 de este artículo, según proceda.
+
+## 29 | Artículo 29. Obras publicadas por partes. | from 1996-04-23
+En el caso de obras divulgadas por partes, volúmenes, entregas o fascículos, que no sean independientes y cuyo plazo de protección comience a transcurrir cuando la obra haya sido divulgada de forma lícita, dicho plazo se computará por separado para cada elemento.
+
+## 30 | Artículo 30. Cómputo de plazo de protección. | from 1996-04-23
+Los plazos de protección establecidos en esta Ley se computarán desde el día 1 de enero del año siguiente al de la muerte o declaración de fallecimiento del autor o al de la divulgación lícita de la obra, según proceda.
+
+## 31 | Artículo 31. Reproducciones provisionales y copia privada. | from 2017-08-01
+1. No requerirán autorización del autor los actos de reproducción provisional a los que se refiere el artículo 18 que, además de carecer por sí mismos de una significación económica independiente, sean transitorios o accesorios y formen parte integrante y esencial de un proceso tecnológico y cuya única finalidad consista en facilitar bien una transmisión en red entre terceras partes por un intermediario, bien una utilización lícita, entendiendo por tal la autorizada por el autor o por la ley.
+2. Sin perjuicio de la compensación equitativa prevista en el artículo 25, no necesita autorización del autor la reproducción, en cualquier soporte, sin asistencia de terceros, de obras ya divulgadas, cuando concurran simultáneamente las siguientes circunstancias, constitutivas del límite legal de copia privada:
+a) Que se lleve a cabo por una persona física exclusivamente para su uso privado, no profesional ni empresarial, y sin fines directa ni indirectamente comerciales.
+b) Que la reproducción se realice a partir de una fuente lícita y que no se vulneren las condiciones de acceso a la obra o prestación.
+c) Que la copia obtenida no sea objeto de una utilización colectiva ni lucrativa, ni de distribución mediante precio.
+3. Quedan excluidas de lo dispuesto en el anterior apartado:
+a) Las reproducciones de obras que se hayan puesto a disposición del público conforme al artículo 20.2.i), de tal forma que cualquier persona pueda acceder a ellas desde el lugar y momento que elija, autorizándose, con arreglo a lo convenido por contrato, y, en su caso, mediante pago de precio, la reproducción de la obra.
+b) Las bases de datos electrónicas.
+c) Los programas de ordenador, en aplicación de la letra a) del artículo 99.
+
+## 32 | Artículo 32. Citas y reseñas e ilustración con fines educativos o de investigación científica. | from 2021-11-04
+1. Es lícita la inclusión en una obra propia de fragmentos de otras ajenas de naturaleza escrita, sonora o audiovisual, así como la de obras aisladas de carácter plástico o fotográfico figurativo, siempre que se trate de obras ya divulgadas y su inclusión se realice a título de cita o para su análisis, comentario o juicio crítico. Tal utilización solo podrá realizarse con fines docentes o de investigación, en la medida justificada por el fin de esa incorporación e indicando la fuente y el nombre del autor de la obra utilizada.
+Las recopilaciones periódicas efectuadas en forma de reseñas o revista de prensa tendrán la consideración de citas. No obstante, cuando se realicen recopilaciones de artículos periodísticos que consistan básicamente en su mera reproducción y dicha actividad se realice con fines comerciales, el autor que no se haya opuesto expresamente tendrá derecho a percibir una remuneración equitativa. En caso de oposición expresa del autor, dicha actividad no se entenderá amparada por este límite.
+En todo caso, la reproducción, distribución o comunicación pública, total o parcial, de artículos periodísticos aislados en un dossier de prensa que tenga lugar dentro de cualquier organización requerirá la autorización de los titulares de derechos.
+2. La puesta a disposición del público, por parte de prestadores de servicios electrónicos de agregación de contenidos, de textos o fragmentos de textos de publicaciones de prensa objeto de derechos de propiedad intelectual requerirá la concesión, por parte de los titulares de derechos en lo relativo a usos en línea, de la correspondiente autorización prevista en el artículo 129 bis.
+Sin perjuicio de lo establecido en el párrafo anterior, la puesta a disposición del público por parte de prestadores de servicios que faciliten instrumentos de búsqueda de palabras aisladas no estará sujeta a autorización ni remuneración siempre que tal puesta a disposición del público se produzca sin finalidad comercial propia y se realice estrictamente circunscrita a lo imprescindible para ofrecer resultados de búsqueda en respuesta a consultas previamente formuladas por un usuario al buscador y siempre que la puesta a disposición del público incluya un enlace a la página de origen de los contenidos.
+3. El profesorado de la educación reglada impartida en centros integrados en el sistema educativo español y el personal de Universidades y Organismos Públicos de investigación en sus funciones de investigación científica, no necesitarán autorización del autor o editor para realizar actos de reproducción, distribución y comunicación pública de pequeños fragmentos de obras y de obras aisladas de carácter plástico o fotográfico figurativo, cuando, no concurriendo una finalidad comercial, se cumplan simultáneamente las siguientes condiciones:
+a) Que tales actos se hagan únicamente para la ilustración de sus actividades educativas, tanto en la enseñanza presencial como en la enseñanza a distancia, o con fines de investigación científica, y en la medida justificada por la finalidad no comercial perseguida.
+b) Que se trate de obras ya divulgadas.
+c) Que las obras no tengan la condición de libro de texto, manual universitario o publicación asimilada, salvo que se trate de:
+1.º Actos de reproducción para la comunicación pública, incluyendo el propio acto de comunicación pública, que no supongan la puesta a disposición ni permitan el acceso de los destinatarios a la obra o fragmento. En estos casos deberá incluirse expresamente una localización desde la que los alumnos puedan acceder legalmente a la obra protegida.
+2.º Actos de distribución de copias exclusivamente entre el personal investigador colaborador de cada proyecto específico de investigación y en la medida necesaria para este proyecto.
+A estos efectos, se entenderá por libro de texto, manual universitario o publicación asimilada, cualquier publicación, impresa o susceptible de serlo, editada con el fin de ser empleada como recurso o material del profesorado o el alumnado de la educación reglada para facilitar el proceso de la enseñanza o aprendizaje.
+d) Que se incluyan el nombre del autor y la fuente, salvo en los casos en que resulte imposible.
+A estos efectos, se entenderá por pequeño fragmento de una obra, un extracto o porción cuantitativamente poco relevante sobre el conjunto de la misma.
+Los autores y editores no tendrán derecho a remuneración alguna por la realización de estos actos.
+4. Tampoco necesitarán la autorización del autor o editor los actos de reproducción parcial, de distribución y de comunicación pública de obras o publicaciones, impresas o susceptibles de serlo, cuando concurran simultáneamente las siguientes condiciones:
+a) Que tales actos se lleven a cabo únicamente para la ilustración con fines educativos y de investigación científica.
+b) Que los actos se limiten a un capítulo de un libro, artículo de una revista o extensión equivalente respecto de una publicación asimilada, o extensión asimilable al 10 por ciento del total de la obra, resultando indiferente a estos efectos que la copia se lleve a cabo a través de uno o varios actos de reproducción.
+c) Que los actos se realicen en las universidades o centros públicos de investigación, por su personal y con sus medios e instrumentos propios.
+d) Que concurra, al menos, una de las siguientes condiciones:
+1.º Que la distribución de las copias parciales se efectúe exclusivamente entre los alumnos y personal docente o investigador del mismo centro en el que se efectúa la reproducción.
+2.º Que sólo los alumnos y el personal docente o investigador del centro en el que se efectúe la reproducción parcial de la obra puedan tener acceso a la misma a través de los actos de comunicación pública autorizados en el presente apartado, llevándose a cabo la puesta a disposición a través de las redes internas y cerradas a las que únicamente puedan acceder esos beneficiarios o en el marco de un programa de educación a distancia ofertado por dicho centro docente.
+En defecto de previo acuerdo específico al respecto entre el titular del derecho de propiedad intelectual y el centro universitario u organismo de investigación, y salvo que dicho centro u organismo sea titular de los correspondientes derechos de propiedad intelectual sobre las obras reproducidas, distribuidas y comunicadas públicamente de forma parcial según el apartado b), los autores y editores de éstas tendrán un derecho irrenunciable a percibir de los centros usuarios una remuneración equitativa, que se hará efectiva a través de las entidades de gestión.
+5. No se entenderán comprendidas en los apartados 3 y 4 las partituras musicales, las obras de un solo uso ni las compilaciones o agrupaciones de fragmentos de obras, o de obras aisladas de carácter plástico o fotográfico figurativo.
+
+## 34 | Artículo 34. Utilización de bases de datos por el usuario legítimo y limitaciones a los derechos de explotación del titular de una base de datos. | from 1998-04-01
+1. El usuario legítimo de una base de datos protegida en virtud del artículo 12 de esta Ley o de copias de la misma, podrá efectuar, sin la autorización del autor de la base, todos los actos que sean necesarios para el acceso al contenido de la base de datos y a su normal utilización por el propio usuario, aunque estén afectados por cualquier derecho exclusivo de ese autor. En la medida en que el usuario legítimo esté autorizado a utilizar sólo una parte de la base de datos, esta disposición será aplicable únicamente a dicha parte.
+Cualquier pacto en contrario a lo establecido en esta disposición será nulo de pleno derecho.
+2. Sin perjuicio de lo dispuesto en el artícu lo 31, no se necesitará la autorización del autor de una base de datos protegida en virtud del ar tículo 12 de esta Ley y que haya sido divulgada:
+a) Cuando tratándose de una base de datos no electrónica se realice una reproducción con fines privados.
+b) Cuando la utilización se realice con fines de ilustración de la enseñanza o de investigación científica siempre que se lleve a efecto en la medida justificada por el objetivo no comercial que se persiga e indicando en cualquier caso su fuente.
+c) Cuando se trate de una utilización para fines de seguridad pública o a efectos de un procedimiento administrativo o judicial.
+
+## 39 | Artículo 39. Parodia. | from 1996-04-23
+No será considerada transformación que exija consentimiento del autor la parodia de la obra divulgada, mientras no implique riesgo de confusión con la misma ni se infiera un daño a la obra original o a su autor.
+
+## 43 | Artículo 43. Transmisión «inter vivos». | from 1996-04-23
+1. Los derechos de explotación de la obra pueden transmitirse por actos «inter vivos», quedando limitada la cesión al derecho o derechos cedidos, a las modalidades de explotación expresamente previstas y al tiempo y ámbito territorial que se determinen.
+2. La falta de mención del tiempo limita la transmisión a cinco años y la del ámbito territorial al país en el que se realice la cesión. Si no se expresan específicamente y de modo concreto las modalidades de explotación de la obra, la cesión quedará limitada a aquella que se deduzca necesariamente del propio contrato y sea indispensable para cumplir la finalidad del mismo.
+3. Será nula la cesión de derechos de explotación respecto del conjunto de las obras que pueda crear el autor en el futuro.
+4. Serán nulas las estipulaciones por las que el autor se comprometa a no crear alguna obra en el futuro.
+5. La transmisión de los derechos de explotación no alcanza a las modalidades de utilización o medios de difusión inexistentes o desconocidos al tiempo de la cesión.
+
+## 44 | Artículo 44. Menores de vida independiente. | from 1996-04-23
+Los autores menores de dieciocho años y mayores de dieciséis, que vivan de forma independiente con consentimiento de sus padres o tutores o con autorización de la persona o institución que los tengan a su cargo, tienen plena capacidad para ceder derechos de explotación.
+
+## 45 | Artículo 45. Formalización escrita. | from 1996-04-23
+Toda cesión deberá formalizarse por escrito. Si, previo requerimiento fehaciente, el cesionario incumpliere esta exigencia, el autor podrá optar por la resolución del contrato.
+
+## 46 | Artículo 46. Remuneración proporcional y a tanto alzado. | from 1996-04-23
+1. La cesión otorgada por el autor a título oneroso le confiere una participación proporcional en los ingresos de la explotación, en la cuantía convenida con el cesionario.
+2. Podrá estipularse, no obstante, una remuneración a tanto alzado para el autor en los siguientes casos:
+a) Cuando, atendida la modalidad de la explotación, exista dificultad grave en la determinación de los ingresos o su comprobación sea imposible o de un coste desproporcionado con la eventual retribución.
+b) Cuando la utilización de la obra tenga carácter accesorio respecto de la actividad o del objeto material a los que se destinen.
+c) Cuando la obra, utilizada con otras, no constituya un elemento esencial de la creación intelectual en la que se integre.
+d) En el caso de la primera o única edición de las siguientes obras no divulgadas previamente:
+1.º Diccionarios, antologías y enciclopedias.
+2.º Prólogos, anotaciones, introducciones y presentaciones.
+3.º Obras científicas.
+4.º Trabajos de ilustración de una obra.
+5.º Traducciones.
+6.º Ediciones populares a precios reducidos.
+
+## 47 | Artículo 47. Acción de revisión por remuneración no equitativa. | from 2021-11-04
+1. Si en la cesión se produjese una manifiesta desproporción entre la remuneración inicialmente pactada por el autor en comparación con la totalidad de los ingresos subsiguientes derivados de la explotación de las obras obtenidos por el cesionario o su derechohabiente, aquel podrá pedir la revisión del contrato y, en defecto de acuerdo, acudir al Juez para que fije una remuneración adecuada y equitativa, atendidas las circunstancias del caso.
+2. Esta facultad podrá ejercitarse dentro de los diez años siguientes al de la cesión, siempre que no exista pacto expreso acordado al efecto, convenio colectivo o acuerdo sectorial entre los representantes de los autores y los cesionarios que prevean un procedimiento de revisión de la remuneración no equitativa por la cesión de derechos como el indicado en el apartado anterior.
+3. Esta acción de revisión no será aplicable a los autores de los programas de ordenador en el sentido del artículo 97, ni a las autorizaciones exclusivas concedidas por las entidades de gestión y los operadores de gestión independiente regulados en el Título IV del Libro II.
+
+## 48 | Artículo 48. Cesión en exclusiva. | from 1996-04-23
+La cesión en exclusiva deberá otorgarse expresamente con este carácter y atribuirá al cesionario, dentro del ámbito de aquélla, la facultad de explotar la obra con exclusión de otra persona, comprendido el propio cedente, y, salvo pacto en contrario, las de otorgar autorizaciones no exclusivas a terceros. Asimismo, le confiere legitimación, con independencia de la del titular cedente, para perseguir las violaciones que afecten a las facultades que se le hayan concedido.
+Esta cesión constituye al cesionario en la obligación de poner todos los medios necesarios para la efectividad de la explotación concedida, según la naturaleza de la obra y los usos vigentes en la actividad profesional, industrial o comercial de que se trate.
+
+## 48-bis | Artículo 48 bis. Derecho de revocación. | from 2021-11-04
+1. Cuando un autor haya concedido una autorización o cedido sus derechos sobre una obra de forma exclusiva podrá resolver, en todo o en parte, la autorización o cesión si la obra no está siendo explotada.
+El autor podrá optar, como alternativa a la resolución anterior, por poner fin a la exclusividad del contrato.
+El presente apartado no será de aplicación si la ausencia de explotación se debe principalmente a circunstancias que se puede razonablemente esperar sean subsanadas por el autor o el artista intérprete o ejecutante.
+2. Quedan excluidas de lo dispuesto en el apartado anterior las obras colectivas, las obras en colaboración y los programas de ordenador.
+3. Este derecho podrá ejercerse, previa comunicación, una vez transcurridos cinco años desde la autorización o cesión de los derechos siempre que no exista pacto expreso acordado al efecto, convenio colectivo o acuerdo sectorial en el que se regule el ejercicio de este derecho. La comunicación del autor fijará un plazo no inferior a un año vencido el cual podrá decidir poner fin a la autorización, a la cesión o a la exclusividad del contrato.
+4. El derecho regulado en este artículo será irrenunciable.
+
+## 49 | Artículo 49. Transmisión del derecho del cesionario en exclusiva. | from 1996-04-23
+El cesionario en exclusiva podrá transmitir a otro su derecho con el consentimiento expreso del cedente.
+En defecto de consentimiento, los cesionarios responderán solidariamente frente al primer cedente de las obligaciones de la cesión.
+No será necesario el consentimiento cuando la transmisión se lleve a efecto como consecuencia de la disolución o del cambio de titularidad de la empresa cesionaria.
+
+## 50 | Artículo 50. Cesión no exclusiva | from 1996-04-23
+1. El cesionario no exclusivo quedará facultado para utilizar la obra de acuerdo con los términos de la cesión y en concurrencia tanto con otros cesionarios como con el propio cedente. Su derecho será intransmisible, salvo en los supuestos previstos en el párrafo tercero del artículo anterior.
+2. Las autorizaciones no exclusivas concedidas por las entidades de gestión para utilización de sus repertorios serán, en todo caso, intransmisibles.
+
+## 51 | Artículo 51. Transmisión de los derechos del autor asalariado. | from 1996-04-23
+1. La transmisión al empresario de los derechos de explotación de la obra creada en virtud de una relación laboral se regirá por lo pactado en el contrato, debiendo éste realizarse por escrito.
+2. A falta de pacto escrito, se presumirá que los derechos de explotación han sido cedidos en exclusiva y con el alcance necesario para el ejercicio de la actividad habitual del empresario en el momento de la entrega de la obra realizada en virtud de dicha relación laboral.
+3. En ningún caso podrá el empresario utilizar la obra o disponer de ella para un sentido o fines diferentes de los que se derivan de lo establecido en los dos apartados anteriores.
+4. Las demás disposiciones de esta Ley serán, en lo pertinente, de aplicación a estas transmisiones, siempre que así se derive de la finalidad y objeto del contrato.
+5. La titularidad de los derechos sobre un programa de ordenador creado por un trabajador asalariado en el ejercicio de sus funciones o siguiendo las instrucciones de su empresario se regirá por lo previsto en el apartado 4 del artículo 97 de esta Ley.
+
+## 52 | Artículo 52. Transmisión de derechos para publicaciones periódicas. | from 1996-04-23
+Salvo estipulación en contrario, los autores de obras reproducidas en publicaciones periódicas conservan su derecho a explotarlas en cualquier forma que no perjudique la normal de la publicación en la que se hayan insertado.
+El autor podrá disponer libremente de su obra, si ésta no se reprodujese en el plazo de un mes desde su envío o aceptación en las publicaciones diarias o en el de seis meses en las restantes, salvo pacto en contrario.
+La remuneración del autor de las referidas obras podrá consistir en un tanto alzado.
+
+## 55 | Artículo 55. Beneficios irrenunciables. | from 1996-04-23
+Salvo disposición de la propia Ley, los beneficios que se otorgan en el presente Título a los autores y a sus derechohabientes serán irrenunciables.
+
+## 56 | Artículo 56. Transmisión de derechos a los propietarios de ciertos soportes materiales. | from 1996-04-23
+1. El adquirente de la propiedad del soporte a que se haya incorporado la obra no tendrá, por este solo título, ningún derecho de explotación sobre esta última.
+2. No obstante, el propietario del original de una obra de artes plásticas o de una obra fotográfica tendrá el derecho de exposición pública de la obra, aunque ésta no haya sido divulgada, salvo que el autor hubiera excluido expresamente este derecho en el acto de enajenación del original. En todo caso, el autor podrá oponerse al ejercicio de este derecho, mediante la aplicación, en su caso, de las medidas cautelares previstas en esta Ley, cuando la exposición se realice en condiciones que perjudiquen su honor o reputación profesional.
+
+## 57 | Artículo 57. Aplicación preferente de otras disposiciones. | from 1996-04-23
+La transmisión de derechos de autor para su explotación a través de las modalidades de edición, representación o ejecución, o de producción de obras audiovisuales se regirá, respectivamente y en todo caso, por lo establecido en las disposiciones específicas de este Libro I, y en lo no previsto en las mismas, por lo establecido en este capítulo.
+Las cesiones de derechos para cada una de las distintas modalidades de explotación deberán formalizarse en documentos independientes.
+
+## 58 | Artículo 58. Concepto. | from 2021-11-04
+1. Por el contrato de edición el autor o sus derechohabientes ceden al editor, mediante compensación económica, el derecho de reproducir su obra y el de distribuirla. El editor se obliga a realizar estas operaciones por su cuenta y riesgo en las condiciones pactadas y con sujeción a lo dispuesto en esta ley.
+2. Esta cesión constituye fundamento jurídico suficiente para que el editor tenga derecho a una parte de la compensación equitativa prevista en el artículo 25.
+
+## 59 | Artículo 59. Obras futuras, encargo de una obra y colaboraciones en publicaciones periódicas. | from 1996-04-23
+1. Las obras futuras no son objeto del contrato de edición regulado en esta Ley.
+2. El encargo de una obra no es objeto del contrato de edición, pero la remuneración que pudiera convenirse será considerada como anticipo de los derechos que al autor le correspondiesen por la edición, si ésta se realizase.
+3. Las disposiciones de este capítulo tampoco serán de aplicación a las colaboraciones en publicaciones periódicas, salvo que así lo exijan, en su caso, la naturaleza y la finalidad del contrato.
+
+## 60 | Artículo 60. Formalización y contenido mínimo. | from 1996-04-23
+El contrato de edición deberá formalizarse por escrito y expresar en todo caso:
+1.º Si la cesión del autor al editor tiene carácter de exclusiva.
+2.º Su ámbito territorial.
+3.º El número máximo y mínimo de ejemplares que alcanzará la edición o cada una de las que se convengan.
+4.º La forma de distribución de los ejemplares y los que se reserven al autor, a la crítica y a la promoción de la obra.
+5.º La remuneración del autor, establecida conforme a lo dispuesto en el artículo 46 de esta Ley.
+6.º El plazo para la puesta en circulación de los ejemplares de la única o primera edición, que no podrá exceder de dos años contados desde que el autor entregue al editor la obra en condiciones adecuadas para realizar la reproducción de la misma.
+7.º El plazo en que el autor deberá entregar el original de su obra al editor.
+
+## 61 | Artículo 61. Supuestos de nulidad y de subsanación de omisiones. | from 1996-04-23
+1. Será nulo el contrato no formalizado por escrito, así como el que no exprese los extremos exigidos en los apartados 3.º y 5.º del artículo anterior.
+2. La omisión de los extremos mencionados en los apartados 6.º y 7.º del artículo anterior dará acción a los contratantes para compelerse recíprocamente a subsanar la falta. En defecto de acuerdo, lo hará el Juez atendiendo a las circunstancias del contrato, a los actos de las partes en su ejecución y a los usos.
+
+## 62 | Artículo 62. Edición en forma de libro. | from 1996-04-23
+1. Cuando se trate de la edición de una obra en forma de libro, el contrato deberá expresar, además, los siguientes extremos:
+a) La lengua o lenguas en que ha de publicarse la obra.
+b) El anticipo a conceder, en su caso, por el editor al autor a cuenta de sus derechos.
+c) La modalidad o modalidades de edición y, en su caso, la colección de la que formarán parte.
+2. La falta de expresión de la lengua o lenguas en que haya de publicarse la obra sólo dará derecho al editor a publicarla en el idioma original de la misma.
+3. Cuando el contrato establezca la edición de una obra en varias lenguas españolas oficiales, la publicación en una de ellas no exime al editor de la obligación de su publicación en las demás.
+Si transcurridos cinco años desde que el autor entregue la obra, el editor no la hubiese publicado en todas las lenguas previstas en el contrato, el autor podrá resolverlo respecto de las lenguas en las que no se haya publicado.
+4. Lo dispuesto en el apartado anterior se aplicará también para las traducciones de las obras extranjeras en España.
+
+## 63 | Artículo 63. Excepciones al artículo 60.6.º | from 1996-04-23
+La limitación del plazo prevista en el apartado 6.º del artículo 60 no será de aplicación a las ediciones de los siguientes tipos de obras:
+1.º Antologías de obras ajenas, diccionarios, enciclopedias y colecciones análogas.
+2.º Prólogos, epílogos, presentaciones, introducciones, anotaciones, comentarios e ilustraciones de obras ajenas.
+
+## 67 | Artículo 67. Derechos de autor en caso de venta en saldo y destrucción de la edición. | from 1996-04-23
+1. El editor no podrá, sin consentimiento del autor, vender como saldo la edición antes de dos años de la inicial puesta en circulación de los ejemplares.
+2. Transcurrido dicho plazo, si el editor decide vender como saldo los que le resten, lo notificará fehacientemente al autor, quien podrá optar por adquirirlos ejerciendo tanteo sobre el precio de saldo o, en el caso de remuneración proporcional, percibir el 10 por 100 del facturado por el editor. La opción deberá ejercerla dentro de los treinta días siguientes al recibo de la notificación.
+3. Si, tras el mismo plazo, el editor decide destruir el resto de los ejemplares de una edición, deberá asimismo notificarlo al autor, quien podrá exigir que se le entreguen gratuitamente todos o parte de los ejemplares, dentro del plazo de treinta días desde la notificación. El autor no podrá destinar dichos ejemplares a usos comerciales.
+
+## 68 | Artículo 68. Resolución. | from 1996-04-23
+1. Sin perjuicio de las indemnizaciones a que tenga derecho, el autor podrá resolver el contrato de edición en los casos siguientes:
+a) Si el editor no realiza la edición de la obra en el plazo y condiciones convenidos.
+b) Si el editor incumple alguna de las obligaciones mencionadas en los apartados 2.º, 4.º y 5.º del artículo 64, no obstante el requerimiento expreso del autor exigiéndole su cumplimiento.
+c) Si el editor procede a la venta como saldo o a la destrucción de los ejemplares que le resten de la edición, sin cumplir los requisitos establecidos en el artículo 67 de esta Ley.
+d) Si el editor cede indebidamente sus derechos a un tercero.
+e) Cuando, previstas varias ediciones y agotada la última realizada, el editor no efectúe la siguiente edición en el plazo de un año desde que fuese requerido para ello por el autor. Una edición se considerará agotada a los efectos de este artículo cuando el número de ejemplares sin vender sea inferior al 5 por 100 del total de la edición y, en todo caso, inferior a 100.
+f) En los supuestos de liquidación o cambio de titularidad de la empresa editorial, siempre que no se haya iniciado la reproducción de la obra, con devolución, en su caso, de las cantidades percibidas como anticipo.
+2. Cuando por cese de la actividad del editor o a consecuencia de un procedimiento concursal se suspenda la explotación de la obra, la autoridad judicial, a instancia del autor, podrá fijar un plazo para que se reanude aquélla, quedando resuelto el contrato de edición si así no se hiciere.
+
+## 69 | Artículo 69. Causas de extinción. | from 1996-04-23
+El contrato de edición se extingue, además de por las causas generales de extinción de los contratos, por las siguientes:
+1.ª Por la terminación del plazo pactado.
+2.ª Por la venta de la totalidad de los ejemplares, si ésta hubiera sido el destino de la edición.
+3.ª Por el transcurso de diez años desde la cesión si la remuneración se hubiera pactado exclusivamente a tanto alzado de acuerdo con lo establecido en el artículo 46, apartado 2.d), de esta Ley.
+4.ª En todo caso, a los quince años de haber puesto el autor al editor en condiciones de realizar la reproducción de la obra.
+
+## 70 | Artículo 70. Efectos de la extinción. | from 1996-04-23
+Extinguido el contrato, y salvo estipulación en contrario, el editor, dentro de los tres años siguientes y cualquiera que sea la forma de distribución convenida, podrá enajenar los ejemplares que, en su caso, posea. El autor podrá adquirirlos por el 60 por 100 de su precio de venta al público o por el que se determine pericialmente, u optar por ejercer tanteo sobre el precio de venta.
+Dicha enajenación quedará sujeta a las condiciones establecidas en el contrato extinguido.
+
+## 71 | Artículo 71. Contrato de edición musical. | from 1996-04-23
+El contrato de edición de obras musicales o dramático-musicales por el que se conceden además al editor derechos de comunicación pública, se regirá por lo dispuesto en este capítulo, sin perjuicio de las siguientes normas:
+1.ª Será válido el contrato aunque no se exprese el número de ejemplares. No obstante, el editor deberá confeccionar y distribuir ejemplares de la obra en cantidad suficiente para atender las necesidades normales de la explotación concedida, de acuerdo con el uso habitual en el sector profesional de la edición musical.
+2.ª Para las obras sinfónicas y dramático-musicales el límite de tiempo previsto en el apartado 6.º del artículo 60 será de cinco años.
+3.ª No será de aplicación a este contrato lo dispuesto en el apartado 1.c) del artículo 68, y en las cláusulas 2.ª, 3.ª y 4.ª del artículo 69.
+
+## 75 | Artículo 75. Modalidades y duración máxima del contrato. | from 1996-04-23
+1. Las partes podrán contratar la cesión por plazo cierto o por número determinado de comunicaciones al público.
+En todo caso, la duración de la cesión en exclusiva no podrá exceder de cinco años.
+2. En el contrato deberá estipularse el plazo dentro del cual debe llevarse a efecto la comunicación única o primera de la obra. Dicho plazo no podrá ser superior a dos años desde la fecha del contrato o, en su caso, desde que el autor puso al empresario en condiciones de realizar la comunicación.
+Si el plazo no fuese fijado, se entenderá otorgado por un año. En el caso de que tuviera por objeto la representación escénica de la obra, el referido plazo será el de duración de la temporada correspondiente al momento de la conclusión del contrato.
+
+## 76 | Artículo 76. Interpretación restrictiva del contrato. | from 1996-04-23
+Si en el contrato no se hubieran determinado las modalidades autorizadas, éstas quedarán limitadas a las de recitación y representación en teatros, salas o recintos cuya entrada requiera el pago de una cantidad de dinero.
+
+## 81 | Artículo 81. Causas de resolución. | from 1996-04-23
+El contrato podrá ser resuelto por voluntad del autor en los siguientes casos:
+1.º Si el empresario que hubiese adquirido derechos exclusivos, una vez iniciadas las representaciones públicas de la obra, las interrumpiere durante un año.
+2.º Si el empresario incumpliere la obligación mencionada en el apartado 1.º del artículo 78.
+3.º Si el empresario incumpliere cualquiera de las obligaciones citadas en los apartados 2.º, 3.º, 4.º y 5.º del mismo artículo 78, después de haber sido requerido por el autor para su cumplimiento.
+
+## 82 | Artículo 82. Causas de extinción. | from 1996-04-23
+El contrato de representación se extingue, además de por las causas generales de extinción de los contratos, cuando, tratándose de una obra de estreno y siendo su representación escénica la única modalidad de comunicación contemplada en el contrato, aquélla hubiese sido rechazada claramente por el público y así se hubiese expresado en el contrato.
+
+## 88 | Artículo 88. Presunción de cesión en exclusiva y límites. | from 1996-04-23
+1. Sin perjuicio de los derechos que corresponden a los autores, por el contrato de producción de la obra audiovisual se presumirán cedidos en exclusiva al productor, con las limitaciones establecidas en este Título, los derechos de reproducción, distribución y comunicación pública, así como los de doblaje o subtitulado de la obra.
+No obstante, en las obras cinematográficas será siempre necesaria la autorización expresa de los autores para su explotación, mediante la puesta a disposición del público de copias en cualquier sistema o formato, para su utilización en el ámbito doméstico, o mediante su comunicación pública a través de la radiodifusión.
+2. Salvo estipulación en contrario, los autores podrán disponer de su aportación en forma aislada, siempre que no se perjudique la normal explotación de la obra audiovisual.
+
+## 89 | Artículo 89. Presunción de cesión en caso de transformación de obra preexistente. | from 1996-04-23
+1. Mediante el contrato de transformación de una obra preexistente que no esté en el dominio público, se presumirá que el autor de la misma cede al productor de la obra audiovisual los derechos de explotación sobre ella en los términos previstos en el artículo 88.
+2. Salvo pacto en contrario, el autor de la obra preexistente conservará sus derechos a explotarla en forma de edición gráfica y de representación escénica y, en todo caso, podrá disponer de ella para otra obra audiovisual a los quince años de haber puesto su aportación a disposición del productor.
+
+## 90 | Artículo 90. Remuneración de los autores. | from 2006-07-28
+1. La remuneración de los autores de la obra audiovisual por la cesión de los derechos mencionados en el artículo 88 y, en su caso, la correspondiente a los autores de las obras preexistentes, hayan sido transformadas o no, deberán determinarse para cada una de las modalidades de explotación concedidas.
+2. Cuando los autores a los que se refiere el apartado anterior suscriban con un productor de grabaciones audiovisuales contratos relativos a la producción de las mismas, se presumirá que, salvo pacto en contrario en el contrato y a salvo del derecho irrenunciable a una remuneración equitativa a que se refiere el párrafo siguiente, han transferido su derecho de alquiler.
+El autor que haya transferido o cedido a un productor de fonogramas o de grabaciones audiovisuales su derecho de alquiler respecto de un fonograma o un original o una copia de una grabación audiovisual, conservará el derecho irrenunciable a obtener una remuneración equitativa por el alquiler de los mismos. Tales remuneraciones serán exigibles de quienes lleven a efecto las operaciones de alquiler al público de los fonogramas o grabaciones audiovisuales en su condición de derechohabientes de los titulares del correspondiente derecho de autorizar dicho alquiler y se harán efectivas a partir del 1 de enero de 1997.
+3. En todo caso, y con independencia de lo pactado en el contrato, cuando la obra audiovisual sea proyectada en lugares públicos mediante el pago de un precio de entrada, los autores mencionados en el apartado 1 de este artículo tendrán derecho a percibir de quienes exhiban públicamente dicha obra un porcentaje de los ingresos procedentes de dicha exhibición pública. Las cantidades pagadas por este concepto podrán deducirlas los exhibidores de las que deban abonar a los cedentes de la obra audiovisual.
+En el caso de exportación de la obra audiovisual, los autores podrán ceder el derecho mencionado por una cantidad alzada, cuando en el país de destino les sea imposible o gravemente dificultoso el ejercicio efectivo del derecho.
+Los empresarios de salas públicas o de locales de exhibición deberán poner periódicamente a disposición de los autores las cantidades recaudadas en concepto de dicha remuneración. A estos efectos, el Gobierno podrá establecer reglamentariamente los oportunos procedimientos de control.
+4. La proyección o exhibición sin exigir precio de entrada, la transmisión al público por cualquier medio o procedimiento, alámbrico o inalámbrico, incluido, entre otros, la puesta a disposición en la forma establecida en el artículo 20.2.i) de una obra audiovisual, dará derecho a los autores a recibir la remuneración que proceda, de acuerdo con las tarifas generales establecidas por la correspondiente entidad de gestión.
+5. Con el objeto de facilitar al autor el ejercicio de los derechos que le correspondan por la explotación de la obra audiovisual, el productor, al menos una vez al año, deberá facilitar a instancia del autor la documentación necesaria.
+6. Los derechos establecidos en los apartados 3 y 4 de este artículo serán irrenunciables e intransmisibles por actos «inter vivos» y no serán de aplicación a los autores de obras audiovisuales de carácter publicitario.
+7. Los derechos contemplados en los apartados 2, 3 y 4 del presente artículo se harán efectivos a través de las entidades de gestión de los derechos de propiedad intelectual.
+
+## 95 | Artículo 95. Régimen jurídico. | from 1996-04-23
+El derecho de autor sobre los programas de ordenador se regirá por los preceptos del presente Título y, en lo que no esté específicamente previsto en el mismo, por las disposiciones que resulten aplicables de la presente Ley.
+
+## 96 | Artículo 96. Objeto de la protección. | from 1996-04-23
+1. A los efectos de la presente Ley se entenderá por programa de ordenador toda secuencia de instrucciones o indicaciones destinadas a ser utilizadas, directa o indirectamente, en un sistema informático para realizar una función o una tarea o para obtener un resultado determinado, cualquiera que fuere su forma de expresión y fijación.
+A los mismos efectos, la expresión programas de ordenador comprenderá también su documentación preparatoria. La documentación técnica y los manuales de uso de un programa gozarán de la misma protección que este Título dispensa a los programas de ordenador.
+2. El programa de ordenador será protegido únicamente si fuese original, en el sentido de ser una creación intelectual propia de su autor.
+3. La protección prevista en la presente Ley se aplicará a cualquier forma de expresión de un programa de ordenador. Asimismo, esta protección se extiende a cualesquiera versiones sucesivas del programa así como a los programas derivados, salvo aquellas creadas con el fin de ocasionar efectos nocivos a un sistema informático.
+Cuando los programas de ordenador formen parte de una patente o un modelo de utilidad gozarán, sin perjuicio de lo dispuesto en la presente Ley, de la protección que pudiera corresponderles por aplicación del régimen jurídico de la propiedad industrial.
+4. No estarán protegidos mediante los derechos de autor con arreglo a la presente Ley las ideas y principios en los que se basan cualquiera de los elementos de un programa de ordenador incluidos los que sirven de fundamento a sus interfaces.
+
+## 97 | Artículo 97. Titularidad de los derechos. | from 1996-04-23
+1. Será considerado autor del programa de ordenador la persona o grupo de personas naturales que lo hayan creado, o la persona jurídica que sea contemplada como titular de los derechos de autor en los casos expresamente previstos por esta Ley.
+2. Cuando se trate de una obra colectiva tendrá la consideración de autor, salvo pacto en contrario, la persona natural o jurídica que la edite y divulgue bajo su nombre.
+3. Los derechos de autor sobre un programa de ordenador que sea resultado unitario de la colaboración entre varios autores serán propiedad común y corresponderán a todos éstos en la proporción que determinen.
+4. Cuando un trabajador asalariado cree un programa de ordenador, en el ejercicio de las funciones que le han sido confiadas o siguiendo las instrucciones de su empresario, la titularidad de los derechos de explotación correspondientes al programa de ordenador así creado, tanto el programa fuente como el programa objeto, corresponderán, exclusivamente, al empresario, salvo pacto en contrario.
+5. La protección se concederá a todas las personas naturales y jurídicas que cumplan los requisitos establecidos en esta Ley para la protección de los derechos de autor.
+
+## 98 | Artículo 98. Duración de la protección. | from 1996-04-23
+1. Cuando el autor sea una persona natural la duración de los derechos de explotación de un programa de ordenador será, según los distintos supuestos que pueden plantearse, la prevista en el capítulo I del Título III de este Libro.
+2. Cuando el autor sea una persona jurídica la duración de los derechos a que se refiere el párrafo anterior será de setenta años, computados desde el día 1 de enero del año siguiente al de la divulgación lícita del programa o al de su creación si no se hubiera divulgado.
+
+## 99 | Artículo 99. Contenido de los derechos de explotación. | from 1996-04-23
+Sin perjuicio de lo dispuesto en el artículo 100 de esta Ley los derechos exclusivos de la explotación de un programa de ordenador por parte de quien sea su titular con arreglo al artículo 97, incluirán el derecho de realizar o de autorizar:
+a) La reproducción total o parcial, incluso para uso personal, de un programa de ordenador, por cualquier medio y bajo cualquier forma, ya fuere permanente o transitoria. Cuando la carga, presentación, ejecución, transmisión o almacenamiento de un programa necesiten tal reproducción deberá disponerse de autorización para ello, que otorgará el titular del derecho.
+b) La traducción, adaptación, arreglo o cualquier otra transformación de un programa de ordenador y la reproducción de los resultados de tales actos, sin perjuicio de los derechos de la persona que transforme el programa de ordenador.
+c) Cualquier forma de distribución pública incluido el alquiler del programa de ordenador original o de sus copias.
+A tales efectos, cuando se produzca cesión del derecho de uso de un programa de ordenador, se entenderá, salvo prueba en contrario, que dicha cesión tiene carácter no exclusivo e intransferible, presumiéndose, asimismo, que lo es para satisfacer únicamente las necesidades del usuario. La primera venta en la Unión Europea de una copia de un programa por el titular de los derechos o con su consentimiento, agotará el derecho de distribución de dicha copia, salvo el derecho de controlar el subsiguiente alquiler del programa o de una copia del mismo.
+
+## 100 | Artículo 100. Límites a los derechos de explotación. | from 1996-04-23
+1. No necesitarán autorización del titular, salvo disposición contractual en contrario, la reproducción o transformación de un programa de ordenador incluida la corrección de errores, cuando dichos actos sean necesarios para la utilización del mismo por parte del usuario legítimo, con arreglo a su finalidad propuesta.
+2. La realización de una copia de seguridad por parte de quien tiene derecho a utilizar el programa no podrá impedirse por contrato en cuanto resulte necesaria para dicha utilización.
+3. El usuario legítimo de la copia de un programa estará facultado para observar, estudiar o verificar su funcionamiento, sin autorización previa del titular, con el fin de determinar las ideas y principios implícitos en cualquier elemento del programa, siempre que lo haga durante cualquiera de las operaciones de carga, visualización, ejecución, transmisión o almacenamiento del programa que tiene derecho a hacer.
+4. El autor, salvo pacto en contrario, no podrá oponerse a que el cesionario titular de derechos de explotación realice o autorice la realización de versiones sucesivas de su programa ni de programas derivados del mismo.
+5. No será necesaria la autorización del titular del derecho cuando la reproducción del código y la traducción de su forma en el sentido de los párrafos a) y b) del artículo 99 de la presente Ley, sea indispensable para obtener la información necesaria para la interoperabilidad de un programa creado de forma independiente con otros programas, siempre que se cumplan los siguientes requisitos:
+a) Que tales actos sean realizados por el usuario legítimo o por cualquier otra persona facultada para utilizar una copia del programa, o, en su nombre, por parte de una persona debidamente autorizada.
+b) Que la información necesaria para conseguir la interoperabilidad no haya sido puesta previamente y de manera fácil y rápida, a disposición de las personas a que se refiere el párrafo anterior.
+c) Que dichos actos se limiten a aquellas partes del programa original que resulten necesarias para conseguir la interoperabilidad.
+6. La excepción contemplada en el apartado 5 de este artículo será aplicable siempre que la información así obtenida:
+a) Se utilice únicamente para conseguir la interoperabilidad del programa creado de forma independiente.
+b) Sólo se comunique a terceros cuando sea necesario para la interoperabilidad del programa creado de forma independiente.
+c) No se utilice para el desarrollo, producción o comercialización de un programa sustancialmente similar en su expresión, o para cualquier otro acto que infrinja los derechos de autor.
+7. Las disposiciones contenidas en los apartados 5 y 6 del presente artículo no podrán interpretarse de manera que permitan que su aplicación perjudique de forma injustificada los legítimos intereses del titular de los derechos o sea contraria a una explotación normal del programa informático.
+
+## 102 | Artículo 102. Infracción de los derechos. | from 1996-04-23
+A efectos del presente Título y sin perjuicio de lo establecido en el artículo 100 tendrán la consideración de infractores de los derechos de autor quienes, sin autorización del titular de los mismos, realicen los actos previstos en el artículo 99 y en particular:
+a) Quienes pongan en circulación una o más copias de un programa de ordenador conociendo o pudiendo presumir su naturaleza ilegítima.
+b) Quienes tengan con fines comerciales una o más copias de un programa de ordenador, conociendo o pudiendo presumir su naturaleza ilegítima.
+c) Quienes pongan en circulación o tengan con fines comerciales cualquier instrumento cuyo único uso sea facilitar la supresión o neutralización no autorizadas de cualquier dispositivo técnico utilizado para proteger un programa de ordenador.
+
+## 106 | Artículo 106. Fijación. | from 1996-04-23
+1. Corresponde al artista intérprete o ejecutante el derecho exclusivo de autorizar la fijación de sus actuaciones.
+2. Dicha autorización deberá otorgarse por escrito.
+
+## 107 | Artículo 107. Reproducción. | from 2006-07-28
+1. Corresponde al artista intérprete o ejecutante el derecho exclusivo de autorizar la reproducción, según la definición establecida en el artículo 18, de las fijaciones de sus actuaciones.
+2. Dicha autorización deberá otorgarse por escrito.
+3. Este derecho podrá transferirse, cederse o ser objeto de la concesión de licencias contractuales.
+
+## 108 | Artículo 108. Comunicación pública. | from 2006-07-28
+1. Corresponde al artista intérprete o ejecutante el derecho exclusivo de autorizar la comunicación pública:
+a) De sus actuaciones, salvo cuando dicha actuación constituya en sí una actuación transmitida por radiodifusión o se realice a partir de una fijación previamente autorizada.
+b) En cualquier caso, de las fijaciones de sus actuaciones, mediante la puesta a disposición del público, en la forma establecida en el artículo 20.2.i).
+En ambos casos, la autorización deberá otorgarse por escrito.
+Cuando la comunicación al público se realice vía satélite o por cable y en los términos previstos, respectivamente, en los apartados 3 y 4 del artículo 20 y concordantes de esta ley, será de aplicación lo dispuesto en tales preceptos.
+2. Cuando el artista intérprete o ejecutante celebre individual o colectivamente con un productor de fonogramas o de grabaciones audiovisuales contratos relativos a la producción de éstos, se presumirá que, salvo pacto en contrario en el contrato y a salvo del derecho irrenunciable a la remuneración equitativa a que se refiere el apartado siguiente, ha transferido su derecho de puesta a disposición del público a que se refiere el apartado 1.b).
+3. El artista intérprete o ejecutante que haya transferido o cedido a un productor de fonogramas o de grabaciones audiovisuales su derecho de puesta a disposición del público a que se refiere el apartado 1.b), respecto de un fonograma o de un original o una copia de una grabación audiovisual, conservará el derecho irrenunciable a obtener una remuneración equitativa de quien realice tal puesta a disposición.
+4. Los usuarios de un fonograma publicado con fines comerciales, o de una reproducción de dicho fonograma que se utilice para cualquier forma de comunicación pública, tienen obligación de pagar una remuneración equitativa y única a los artistas intérpretes o ejecutantes y a los productores de fonogramas, entre los cuales se efectuará el reparto de aquélla. A falta de acuerdo entre ellos sobre dicho reparto, éste se realizará por partes iguales. Se excluye de dicha obligación de pago la puesta a disposición del público en la forma establecida en el artículo 20.2.i), sin perjuicio de lo establecido en el apartado 3 de este artículo.
+5. Los usuarios de las grabaciones audiovisuales que se utilicen para los actos de comunicación pública previstos en el artículo 20.2.f) y g) tienen obligación de pagar a los artistas intérpretes o ejecutantes y a los productores de grabaciones audiovisuales la remuneración que proceda, de acuerdo con las tarifas generales establecidas por la correspondiente entidad de gestión.
+Los usuarios de grabaciones audiovisuales que se utilicen para cualquier acto de comunicación al público, distinto de los señalados en el párrafo anterior y de la puesta a disposición del público prevista en el apartado 1.b), tienen asimismo la obligación de pagar una remuneración equitativa a los artistas intérpretes o ejecutantes, sin perjuicio de lo establecido en el apartado 3.
+6. El derecho a las remuneraciones a que se refieren los apartados 3, 4 y 5 se hará efectivo a través de las entidades de gestión de los derechos de propiedad intelectual. La efectividad de los derechos a través de las respectivas entidades de gestión comprenderá la negociación con los usuarios, la determinación, la recaudación y la distribución de la remuneración correspondiente, así como cualquier otra actuación necesaria para asegurar la efectividad de aquéllos.
+
+## 110 | Artículo 110. Contrato de trabajo y de arrendamiento de servicios. | from 2021-11-04
+1. Si la interpretación o ejecución se realiza en cumplimiento de un contrato de trabajo o de arrendamiento de servicios, se entenderá, salvo estipulación en contrario, que el empresario o el arrendatario adquieren sobre aquéllas los derechos exclusivos de autorizar la reproducción y la comunicación pública previstos en este título y que se deduzcan de la naturaleza y objeto del contrato.
+2. Lo establecido en el apartado anterior no será de aplicación a los derechos de remuneración reconocidos en los apartados 3, 4 y 5 del artículo 108.
+3. A la remuneración pactada por el artista, intérprete o ejecutante con el empresario o arrendatario por la cesión de sus derechos, le será aplicable lo dispuesto en el artículo 47.
+4. El derecho de revocación regulado en artículo 48 bis, y las obligaciones de información del cesionario o licenciatario de derechos de propiedad intelectual, establecidas en el artículo 75 del Real Decreto-ley 24/2021, de 2 de noviembre, de transposición de directivas de la Unión Europea en las materias de bonos garantizados, distribución transfronteriza de organismos de inversión colectiva, datos abiertos y reutilización de la información del sector público, ejercicio de derechos de autor y derechos afines aplicables a determinadas transmisiones en línea y a las retransmisiones de programas de radio y televisión, exenciones temporales a determinadas importaciones y suministros, de personas consumidoras y para la promoción de vehículos de transporte por carretera limpios y energéticamente eficientes, serán aplicables con respecto a los artistas, intérpretes o ejecutantes en los términos establecidos en el citado artículo 48 bis y en dicha legislación.
+
+## 110-bis | Artículo 110 bis. Disposiciones relativas a la cesión de derechos al productor de fonogramas. | from 2015-01-01
+1. Si, una vez transcurridos cincuenta años desde la publicación lícita del fonograma o, en caso de no haberse producido esta última, cincuenta años desde su comunicación lícita al público, no se pone a la venta un número suficiente de copias que satisfaga razonablemente las necesidades estimadas del público de acuerdo con la naturaleza y finalidad del fonograma, o no se pone a disposición del público, en la forma establecida en el artículo 20.2.i), el artista intérprete o ejecutante podrá poner fin al contrato en virtud del cual cede sus derechos con respecto a la grabación de su interpretación o ejecución al productor de fonogramas.
+El derecho a resolver el contrato de cesión podrá ejercerse si, en el plazo de un año desde la notificación fehaciente del artista intérprete o ejecutante de su intención de resolver el contrato de cesión conforme a lo dispuesto en el párrafo anterior, el productor no lleva a cabo ambos actos de explotación mencionados en dicho párrafo. Esta posibilidad de resolución no podrá ser objeto de renuncia por parte del artista intérprete o ejecutante.
+Cuando un fonograma contenga la grabación de las interpretaciones o ejecuciones de varios artistas intérpretes o ejecutantes, éstos sólo podrán resolver el contrato de cesión de conformidad con el artículo 111. Si se pone fin al contrato de cesión de conformidad con lo especificado en el presente apartado, expirarán los derechos del productor del fonograma sobre éste.
+2. Cuando un contrato de cesión otorgue al artista intérprete o ejecutante el derecho a una remuneración única, tendrá derecho a percibir una remuneración anual adicional por cada año completo una vez transcurridos cincuenta años desde la publicación lícita del fonograma o, en caso de no haberse producido esta última, cincuenta años desde su comunicación lícita al público. El derecho a obtener esa remuneración anual adicional, cuyo deudor será el productor del fonograma o, en su caso, su cesionario en exclusiva, no podrá ser objeto de renuncia por parte del artista intérprete o ejecutante, y se hará efectivo a través de las entidades de gestión de los derechos de propiedad intelectual de los artistas intérpretes o ejecutantes.
+El importe total de los fondos que el deudor deba destinar al pago de la remuneración adicional anual mencionada en el párrafo anterior será igual al 20 por ciento de los ingresos brutos que haya obtenido, en el año precedente a aquél en el que se abone la remuneración, por la reproducción, distribución y puesta a disposición del público, en la forma establecida en el artículo 20.2.i), de los fonogramas en cuestión, una vez transcurridos cincuenta años desde la publicación lícita del fonograma o, en caso de no haberse producido esta última, cincuenta años desde su comunicación lícita al público.
+Quedan excluidas del cálculo de los ingresos a que se refiere el párrafo anterior las cantidades percibidas por el deudor en concepto de compensación equitativa por copia privada y alquiler de fonogramas.
+Los deudores de la remuneración anual adicional a que se refiere este apartado estarán obligados a facilitar anualmente, previa solicitud, a la entidad de gestión correspondiente, toda la información que pueda resultar necesaria a fin de asegurar el pago de dicha remuneración.
+3. Cuando un artista intérprete o ejecutante tenga derecho a pagos periódicos, no se deducirán de los importes abonados al artista intérprete o ejecutante ningún pago anticipado ni deducciones establecidas contractualmente al cumplirse cincuenta años desde la publicación lícita del fonograma o, en caso de no haberse producido esta última, cincuenta años desde su comunicación lícita al público.
+
+## 112 | Artículo 112. Duración de los derechos de explotación. | from 2015-01-01
+Los derechos de explotación reconocidos a los artistas intérpretes o ejecutantes tendrán una duración de cincuenta años, computados desde el día 1 de enero del año siguiente al de la interpretación o ejecución.
+No obstante, si, dentro de dicho período, se publica o se comunica lícitamente al público, por un medio distinto al fonograma, una grabación de la interpretación o ejecución, los mencionados derechos expirarán a los cincuenta años computados desde el día 1 de enero del año siguiente a la fecha de la primera publicación o la primera comunicación pública, si ésta es anterior. Si la publicación o comunicación pública de la grabación de la interpretación o ejecución se produjera en un fonograma, los mencionados derechos expirarán a los setenta años computados desde el día 1 de enero del año siguiente a la fecha de la primera publicación o la primera comunicación pública, si ésta es anterior.
+
+## 113 | Artículo 113. Derechos morales. | from 2006-07-28
+1. El artista intérprete o ejecutante goza del derecho irrenunciable e inalienable al reconocimiento de su nombre sobre sus interpretaciones o ejecuciones, excepto cuando la omisión venga dictada por la manera de utilizarlas, y a oponerse a toda deformación, modificación, mutilación o cualquier atentado sobre su actuación que lesione su prestigio o reputación.
+2. Será necesaria la autorización expresa del artista, durante toda su vida, para el doblaje de su actuación en su propia lengua.
+3. Fallecido el artista, el ejercicio de los derechos mencionados en el apartado 1 corresponderá sin límite de tiempo a la persona natural o jurídica a la que el artista se lo haya confiado expresamente por disposición de última voluntad o, en su defecto, a los herederos.
+Siempre que no existan las personas a las que se refiere el párrafo anterior o se ignore su paradero, el Estado, las comunidades autónomas, las corporaciones locales y las instituciones públicas de carácter cultural estarán legitimadas para ejercer los derechos previstos en él.
+
+## 115 | Artículo 115. Reproducción. | from 2006-07-28
+Corresponde al productor de fonogramas el derecho exclusivo de autorizar su reproducción, según la definición establecida en el artículo 18.
+Este derecho podrá transferirse, cederse o ser objeto de concesión de licencias contractuales.
+
+## 116 | Artículo 116. Comunicación pública. | from 2006-07-28
+1. Corresponde al productor de fonogramas el derecho exclusivo de autorizar la comunicación pública de sus fonogramas y de las reproducciones de éstos en la forma establecida en el artículo 20.2.i).
+Cuando la comunicación al público se realice vía satélite o por cable y en los términos previstos, respectivamente, en los apartados 3 y 4 del artículo 20, será de aplicación lo dispuesto en tales preceptos.
+2. Los usuarios de un fonograma publicado con fines comerciales, o de una reproducción de dicho fonograma que se utilice para cualquier forma de comunicación pública, tienen obligación de pagar una remuneración equitativa y única a los productores de fonogramas y a los artistas intérpretes o ejecutantes, entre los cuales se efectuará el reparto de aquélla. A falta de acuerdo entre ellos sobre dicho reparto, éste se realizará por partes iguales. Se excluye de dicha obligación de pago la puesta a disposición del público en la forma establecida en el artículo 20.2.i), sin perjuicio de lo establecido en el apartado 3 del artículo 108.
+3. El derecho a la remuneración equitativa y única a que se refiere el apartado anterior se hará efectivo a través de las entidades de gestión de los derechos de propiedad intelectual. La efectividad de este derecho a través de las respectivas entidades de gestión comprenderá la negociación con los usuarios, la determinación, recaudación y distribución de la remuneración correspondiente, así como cualquier otra actuación necesaria para asegurar la efectividad de aquél.
+
+## 117 | Artículo 117. Distribución. | from 2006-07-28
+1. Corresponde al productor de fonogramas el derecho exclusivo de autorizar la distribución, según la definición establecida en el artículo 19.1 de esta Ley, de los fonogramas y la de sus copias. Este derecho podrá transferirse, cederse o ser objeto de la concesión de licencias contractuales.
+2. Cuando la distribución se efectúe mediante venta u otro título de transmisión de la propiedad, en el ámbito de la Unión Europea, por el propio titular del derecho o con su consentimiento, este derecho se agotará con la primera, si bien sólo para las ventas y transmisiones de propiedad sucesivas que se realicen en dicho ámbito territorial.
+3. Se considera comprendida en el derecho de distribución la facultad de autorizar la importación y exportación de copias del fonograma con fines de comercialización.
+4. A los efectos de este Título, se entiende por alquiler de fonogramas la puesta a disposición de los mismos para su uso por tiempo limitado y con un beneficio económico o comercial directo o indirecto.
+Quedan excluidas del concepto de alquiler la puesta a disposición con fines de exposición, de comunicación pública a partir de fonogramas o de fragmentos de éstos, y la que se realice para consulta «in situ».
+5. A los efectos de este Título se entiende por préstamo de fonogramas la puesta a disposición para su uso, por tiempo limitado, sin beneficio económico o comercial, directo ni indirecto, siempre que dicho préstamo se lleve a cabo a través de establecimientos accesibles al público.
+Se entenderá que no existe beneficio económico o comercial, directo ni indirecto, cuando el préstamo efectuado por un establecimiento accesible al público dé lugar al pago de una cantidad que no exceda de lo necesario para cubrir sus gastos de funcionamiento.
+Quedan excluidas del concepto de préstamo las operaciones mencionadas en el párrafo segundo del anterior apartado 4 y las que se efectúen entre establecimientos accesibles al público.
+
+## 119 | Artículo 119. Duración de los derechos. | from 2015-01-01
+Los derechos de los productores de fonogramas expirarán cincuenta años después de que se haya hecho la grabación. No obstante, si el fonograma se publica lícitamente durante dicho período, los derechos expirarán setenta años después de la fecha de la primera publicación lícita. Si durante el citado período no se efectúa publicación lícita alguna pero el fonograma se comunica lícitamente al público, los derechos expirarán setenta años después de la fecha de la primera comunicación lícita al público.
+Todos los plazos se computarán desde el 1 de enero del año siguiente al momento de la grabación, publicación o comunicación al público.
+
+## 125 | Artículo 125. Duración de los derechos de explotación. | from 1996-04-23
+La duración de los derechos de explotación reconocidos a los productores de la primera fijación de una grabación audiovisual será de cincuenta años, computados desde el día 1 de enero del año siguiente al de su realización.
+No obstante, si, dentro de dicho período, la grabación se divulga lícitamente, los citados derechos expirarán a los cincuenta años desde la divulgación, computados desde el día 1 de enero del año siguiente a la fecha en que ésta se produzca.
+
+## 127 | Artículo 127. Duración de los derechos de explotación. | from 1996-04-23
+Los derechos de explotación reconocidos a las entidades de radiodifusión durarán cincuenta años, computados desde el día 1 de enero del año siguiente al de la realización por vez primera de una emisión o transmisión.
+
+## 128 | Artículo 128. De las meras fotografías. | from 1996-04-23
+Quien realice una fotografía u otra reproducción obtenida por procedimiento análogo a aquélla, cuando ni una ni otra tengan el carácter de obras protegidas en el Libro I, goza del derecho exclusivo de autorizar su reproducción, distribución y comunicación pública, en los mismos términos reconocidos en la presente Ley a los autores de obras fotográficas.
+Este derecho tendrá una duración de veinticinco años computados desde el día 1 de enero del año siguiente a la fecha de realización de la fotografía o reproducción.
+
+## 129 | Artículo 129. Obras inéditas en dominio público y obras no protegidas. | from 1996-04-23
+1. Toda persona que divulgue lícitamente una obra inédita que esté en dominio público tendrá sobre ella los mismos derechos de explotación que hubieran correspondido a su autor.
+2. Del mismo modo, los editores de obras no protegidas por las disposiciones del Libro I de la presente Ley, gozarán del derecho exclusivo de autorizar la reproducción, distribución y comunicación pública de dichas ediciones siempre que puedan ser individualizadas por su composición tipográfica, presentación y demás características editoriales.
+
+## 130 | Artículo 130. Duración de los derechos. | from 2021-11-04
+1. Los derechos reconocidos en el artículo 129.1 durarán veinticinco años, computados desde el día 1 de enero del año siguiente al de la divulgación lícita de la obra.
+2. Los derechos reconocidos en el artículo 129.2 durarán veinticinco años, computados desde el día 1 de enero del año siguiente al de la publicación.
+3. Los derechos reconocidos en el artículo 129 bis durarán dos años contados desde el 1 de enero del año siguiente al de la fecha de la publicación de prensa.
+
+## 133 | Artículo 133. Objeto de protección. | from 1998-04-01
+1. El derecho «sui generis» sobre una base de datos protege la inversión sustancial, evaluada cualitativa o cuantitativamente, que realiza su fabricante ya sea de medios financieros, empleo de tiempo, esfuerzo, energía u otros de similar naturaleza, para la obtención, verificación o presentación de su contenido.
+Mediante el derecho al que se refiere el párrafo anterior, el fabricante de una base de datos, definida en el artículo 12.2 del presente texto refundido de la Ley de Propiedad Intelectual, puede prohibir la extracción y/o reutilización de la totalidad o de una parte sustancial del contenido de ésta, evaluada cualitativa o cuantitativamente, siempre que la obtención, la verificación o la presentación de dicho contenido representen una inversión sustancial desde el punto de vista cuantitativo o cualitativo. Este derecho podrá transferirse, cederse o darse en licencia contractual.
+2. No obstante lo dispuesto en el párrafo segundo del apartado anterior, no estarán autorizadas la extracción y/o reutilización repetidas o sistemáticas de partes no sustanciales del contenido de una base de datos que supongan actos contrarios a una explotación normal de dicha base o que causen un perjuicio injustificado a los intereses legítimos del fabricante de la base.
+3. A los efectos del presente Título se entenderá por:
+a) Fabricante de la base de datos, la persona natural o jurídica que toma la iniciativa y asume el riesgo de efectuar las inversiones sustanciales orientadas a la obtención, verificación o presentación de su contenido.
+b) Extracción, la transferencia permanente o temporal de la totalidad o de una parte sustancial del contenido de una base de datos a otro soporte cualquiera que sea el medio utilizado o la forma en que se realice.
+c) Reutilización, toda forma de puesta a disposición del público de la totalidad o de una parte sustancial del contenido de la base mediante la distribución de copias en forma de venta u otra transferencia de su propiedad o por alquiler, o mediante transmisión en línea o en otras formas. A la distribución de copias en forma de venta en el ámbito de la Unión Europea le será de aplicación lo dispuesto en el apartado 2 del artículo 19 de la presente Ley.
+4. El derecho contemplado en el párrafo segundo del anterior apartado 1 se aplicará con independencia de la posibilidad de que dicha base de datos o su contenido esté protegida por el derecho de autor o por otros derechos. La protección de las bases de datos por el derecho contemplado en el párrafo segundo del anterior apartado 1 se entenderá sin perjuicio de los derechos existentes sobre su contenido.
+
+## 134 | Artículo 134. Derechos y obligaciones del usuario legítimo. | from 1998-04-01
+1. El fabricante de una base de datos, sea cual fuere la forma en que haya sido puesta a disposición del público, no podrá impedir al usuario legítimo de dicha base extraer y/o reutilizar partes no sustanciales de su contenido, evaluadas de forma cualitativa o cuantitativa, con independencia del fin a que se destine.
+En los supuestos en que el usuario legítimo esté autorizado a extraer y/o reutilizar sólo parte de la base de datos, lo dispuesto en el párrafo anterior se aplicará únicamente a dicha parte.
+2. El usuario legítimo de una base de datos, sea cual fuere la forma en que haya sido puesta a disposición del público, no podrá efectuar los siguientes actos:
+a) Los que sean contrarios a una explotación normal de dicha base o lesionen injustificadamente los intereses legítimos del fabricante de la base.
+b) Los que perjudiquen al titular de un derecho de autor o de uno cualquiera de los derechos reconocidos en los Títulos I a VI del Libro II de la presente Ley que afecten a obras o prestaciones contenidas en dicha base.
+3. Cualquier pacto en contrario a lo establecido en esta disposición será nulo de pleno derecho.
+
+## 135 | Artículo 135. Excepciones al derecho «sui generis». | from 1998-04-01
+1. El usuario legítimo de una base de datos, sea cual fuere la forma en que ésta haya sido puesta a disposición del público, podrá, sin autorización del fabricante de la base, extraer y/o reutilizar una parte sustancial del contenido de la misma, en los siguientes casos:
+a) Cuando se trate de una extracción para fines privados del contenido de una base de datos no electrónica.
+b) Cuando se trate de una extracción con fines ilustrativos de enseñanza o de investigación científica en la medida justificada por el objetivo no comercial que se persiga y siempre que se indique la fuente.
+c) Cuando se trate de una extracción y/o reutilización para fines de seguridad pública o a efectos de un procedimiento administrativo o judicial.
+2. Las disposiciones del apartado anterior no podrán interpretarse de manera tal que permita su aplicación de forma que cause un perjuicio injustificado a los intereses legítimos del titular del derecho o que vaya en detrimento de la explotación normal del objeto protegido.
+
+## 136 | Artículo 136. Plazo de protección. | from 1998-04-01
+1. El derecho contemplado en el artículo 133 nacerá en el mismo momento en que se dé por finalizado el proceso de fabricación de la base de datos, y expirará quince años después del 1 de enero del año siguiente a la fecha en que haya terminado dicho proceso.
+2. En los casos de bases de datos puestas a disposición del público antes de la expiración del período previsto en el apartado anterior, el plazo de protección expirará a los quince años, contados desde el 1 de enero siguiente a la fecha en que la base de datos hubiese sido puesta a disposición del público por primera vez.
+3. Cualquier modificación sustancial, evaluada de forma cuantitativa o cualitativa del contenido de una base de datos y, en particular, cualquier modificación sustancial que resulte de la acumulación de adiciones, supresiones o cambios sucesivos que conduzcan a considerar que se trata de una nueva inversión sustancial, evaluada desde un punto de vista cuantitativo o cualitativo, permitirá atribuir a la base resultante de dicha inversión un plazo de protección propio.
+
+## 138 | Artículo 138. Acciones y medidas cautelares urgentes. | from 2015-01-01
+El titular de los derechos reconocidos en esta ley, sin perjuicio de otras acciones que le correspondan, podrá instar el cese de la actividad ilícita del infractor y exigir la indemnización de los daños materiales y morales causados, en los términos previstos en los artículos 139 y 140. También podrá instar la publicación o difusión, total o parcial, de la resolución judicial o arbitral en medios de comunicación a costa del infractor.
+Tendrá también la consideración de responsable de la infracción quien induzca a sabiendas la conducta infractora; quien coopere con la misma, conociendo la conducta infractora o contando con indicios razonables para conocerla; y quien, teniendo un interés económico directo en los resultados de la conducta infractora, cuente con una capacidad de control sobre la conducta del infractor. Lo anterior no afecta a las limitaciones de responsabilidad específicas establecidas en los artículos 14 a 17 de la Ley 34/2002, de 11 de julio, de servicios de la sociedad de la información y de comercio electrónico, en la medida en que se cumplan los requisitos legales establecidos en dicha ley para su aplicación.
+Asimismo, podrá solicitar con carácter previo la adopción de las medidas cautelares de protección urgente reguladas en el artículo 141.
+Tanto las medidas de cesación específicas contempladas en el artículo 139.1.h) como las medidas cautelares previstas en el artículo 141.6 podrán también solicitarse, cuando sean apropiadas, contra los intermediarios a cuyos servicios recurra un tercero para infringir derechos de propiedad intelectual reconocidos en esta ley, aunque los actos de dichos intermediarios no constituyan en sí mismos una infracción, sin perjuicio de lo dispuesto en la Ley 34/2002, de 11 de julio, de servicios de la sociedad de la información y de comercio electrónico. Dichas medidas habrán de ser objetivas, proporcionadas y no discriminatorias.
+
+## 140 | Artículo 140. Indemnización. | from 2006-06-07
+1. La indemnización por daños y perjuicios debida al titular del derecho infringido comprenderá no sólo el valor de la pérdida que haya sufrido, sino también el de la ganancia que haya dejado de obtener a causa de la violación de su derecho. La cuantía indemnizatoria podrá incluir, en su caso, los gastos de investigación en los que se haya incurrido para obtener pruebas razonables de la comisión de la infracción objeto del procedimiento judicial.
+2. La indemnización por daños y perjuicios se fijará, a elección del perjudicado, conforme a alguno de los criterios siguientes:
+a) Las consecuencias económicas negativas, entre ellas la pérdida de beneficios que haya sufrido la parte perjudicada y los beneficios que el infractor haya obtenido por la utilización ilícita.
+En el caso de daño moral procederá su indemnización, aun no probada la existencia de perjuicio económico. Para su valoración se atenderá a las circunstancias de la infracción, gravedad de la lesión y grado de difusión ilícita de la obra.
+b) La cantidad que como remuneración hubiera percibido el perjudicado, si el infractor hubiera pedido autorización para utilizar el derecho de propiedad intelectual en cuestión.
+3. La acción para reclamar los daños y perjuicios a que se refiere este artículo prescribirá a los cinco años desde que el legitimado pudo ejercitarla.
+
+## dt-4 | Disposición transitoria cuarta. Autores fallecidos antes del 7 de diciembre de 1987. | from 1996-04-23
+Los derechos de explotación de las obras creadas por autores fallecidos antes del 7 de diciembre de 1987 tendrán la duración prevista en la Ley de 10 de enero de 1879 sobre Propiedad Intelectual.
+
+## dt-21 | Disposición transitoria vigésima primera. Aplicación temporal de las disposiciones relativas a las composiciones musicales con letra, a las obras huérfanas y a la cesión de derechos del artista intérprete o ejecutante al productor de fonogramas. | from 2015-01-01
+1. El párrafo segundo del artículo 28.1 se aplicará sólo a las composiciones musicales con letra de las que al menos la composición musical o la letra estén protegidas en España o al menos en un Estado miembro de la Unión Europea el 1 de noviembre de 2013 y a las composiciones musicales con letra que se creen después de esta fecha.
+La protección prevista en el párrafo anterior se entenderá sin perjuicio de los actos concluidos y de los derechos adquiridos antes del 1 de noviembre de 2013.
+2. El artículo 37 bis se aplicará con respecto a todas las obras y fonogramas que estén protegidos por la legislación de los Estados miembros de la Unión Europea en materia de derechos de autor a 29 de octubre de 2014 o en fecha posterior, sin perjuicio de los actos celebrados y de los derechos adquiridos antes de dicha fecha.
+3. Los artículos 110 bis, 112 y 119 se aplicarán a la grabación de interpretaciones o ejecuciones y a los fonogramas con respecto a los cuales el artista intérprete o ejecutante y el productor de los fonogramas gocen de protección, a fecha 1 de noviembre de 2013, conforme a la legislación aplicable antes de esa fecha, y a la grabación de interpretaciones o ejecuciones y a los fonogramas posteriores a esa fecha.
+4. Salvo pacto en contrario, los contratos de cesión celebrados antes del 1 de noviembre de 2013 seguirán surtiendo efecto transcurrida la fecha en que, en virtud del artículo 112 aplicable en ese momento, el artista intérprete o ejecutante dejaría de estar protegido.
+
+## dt-22 | Disposición transitoria vigésima segunda. Publicaciones de prensa. | from 2021-11-04
+Los derechos reconocidos a las editoriales de prensa y agencias de noticias para el uso en línea de sus publicaciones por parte de prestadores de servicios de la sociedad de la información no se aplicarán a las publicaciones de prensa que se hayan publicado por vez primera antes del 6 de junio de 2019.

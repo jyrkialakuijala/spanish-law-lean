@@ -1,0 +1,11 @@
+# BOE-A-2026-7967 | Ley 1/2026, de 8 de abril, integral de impulso de la economía social.
+# as in force on 2026-12-29; last update of the source: 20260518
+
+## dt-1 | Disposición transitoria primera. Depósito provisional de los planes de igualdad. | from 2026-04-10
+1. A efectos de lo dispuesto en el artículo 83 bis.2 de la Ley 27/1999, de 16 de julio, hasta el momento en el que se habilite la posibilidad de registrar los planes de igualdad de las cooperativas de trabajo asociado, de conformidad con la normativa reguladora de los registros correspondientes, será de aplicación la disposición adicional duodécima de la Ley 11/2023, de 8 de mayo, de trasposición de Directivas de la Unión Europea en materia de accesibilidad de determinados productos y servicios, migración de personas altamente cualificadas, tributaria y digitalización de actuaciones notariales y registrales; y por la que se modifica la Ley 12/2011, de 27 de mayo, sobre responsabilidad civil por daños nucleares o producidos por materiales radiactivos.
+2. Desde que se habilite la posibilidad de registrar los planes de igualdad de las cooperativas de trabajo asociado, deberá producirse su registro en el plazo de tres meses.
+A partir de dicho momento, decaerán, para los planes no registrados, los efectos previstos en el artículo 83 bis.1, párrafo tercero.
+
+## df-5 | Disposición final quinta. Entrada en vigor. | from 2026-04-10
+1. La presente ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».
+2. No obstante lo anterior, la obligación para las cooperativas de más de quinientas personas socias de tener una página web corporativa, prevista en el nuevo artículo 3 bis 1, párrafo segundo, de la Ley 27/1999, de 16 de julio, entrará en vigor al año de la entrada en vigor de esta ley.

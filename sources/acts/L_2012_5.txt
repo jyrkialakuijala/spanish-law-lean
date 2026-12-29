@@ -1,0 +1,70 @@
+# BOE-A-2012-9112 | Ley 5/2012, de 6 de julio, de mediación en asuntos civiles y mercantiles.
+# as in force on 2026-12-29; last update of the source: 20251219
+
+## 2 | Artículo 2. Ámbito de aplicación. | from 2017-11-05
+1. Esta Ley es de aplicación a las mediaciones en asuntos civiles o mercantiles, incluidos los conflictos transfronterizos, siempre que no afecten a derechos y obligaciones que no estén a disposición de las partes en virtud de la legislación aplicable.
+En defecto de sometimiento expreso o tácito a esta Ley, la misma será aplicable cuando, al menos, una de las partes tenga su domicilio en España y la mediación se realice en territorio español.
+2. Quedan excluidos, en todo caso, del ámbito de aplicación de esta Ley:
+a) La mediación penal.
+b) La mediación con las Administraciones públicas.
+c) La mediación laboral.
+
+## 4 | Artículo 4. Efectos de la mediación sobre los plazos de prescripción y caducidad. | from 2025-04-03
+La solicitud de inicio de la mediación conforme al artículo 16 interrumpirá la prescripción o suspenderá la caducidad de acciones desde la fecha en la que conste la recepción de dicha solicitud por el mediador o el depósito ante la institución de mediación en su caso, reiniciándose o reanudándose respectivamente el cómputo de los plazos en el caso de que en el plazo de quince días naturales desde la fecha de la recepción de la solicitud por el mediador o institución mediadora no se hubiera intentado por estos la comunicación con la otra parte, así como en el caso de que en el plazo de quince días naturales desde la recepción de la propuesta por la parte requerida, o desde la fecha de intento de la comunicación si dicha recepción no se produce, no se mantenga la primera reunión dirigida a alcanzar un acuerdo o no se obtenga respuesta por escrito.
+En caso de que se abra la mediación, la interrupción o la suspensión se prolongará hasta la fecha de la firma del acuerdo de mediación o, en su defecto, la firma del acta final, o cuando se produzca la terminación de la mediación por alguna de las causas previstas en esta ley.
+
+## 6 | Artículo 6. Requisito de procedibilidad y libre disposición. | from 2025-04-03
+1. La mediación es uno de los medios adecuados de solución de controversias a los que las partes pueden acudir para intentar encontrar una solución extrajudicial a la controversia y cumplir con el requisito de procedibilidad previsto en el artículo 403.2 de la Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
+A efectos procesales, se entenderá cumplido este requisito con la celebración, al menos, de una sesión inicial ante el mediador, siempre que quede en ella constancia del objeto de la controversia y de los demás requisitos establecidos en el artículo 17. A dicha sesión habrán de asistir las partes, personalmente si se trata de personas físicas, y el representante legal o persona con facultad para transigir, si se trata de personas jurídicas.
+2. Cuando exista un pacto por escrito que exprese el compromiso de someter a mediación las controversias surgidas o que puedan surgir, se deberá intentar el procedimiento pactado de buena fe, antes de acudir a la jurisdicción o a otra solución extrajudicial. Dicha cláusula surtirá estos efectos incluso cuando la controversia verse sobre la validez o existencia del contrato en el que conste.
+3. Nadie está obligado a mantenerse en el procedimiento de mediación ni a concluir un acuerdo.
+
+## 9 | Artículo 9. Confidencialidad. | from 2025-04-03
+1. El procedimiento de mediación y la documentación utilizada en el mismo es confidencial, salvo la información relativa a si las partes acudieron o no a mediación y al objeto de la controversia. La obligación de confidencialidad se extiende al mediador, que quedará protegido por el secreto profesional, a las instituciones de mediación y a las partes intervinientes de modo que no podrán revelar la información que hubieran podido obtener derivada del procedimiento.
+2. La confidencialidad de la mediación y de su contenido impide que los mediadores o las personas que participen en el procedimiento de mediación estén obligados, en el ámbito de un procedimiento judicial o de un arbitraje, a declarar sobre la información y documentación derivada de dicho procedimiento de mediación o a aportar documentación relacionada con él, excepto:
+a) Cuando todas las partes de manera expresa y por escrito se hayan dispensado recíprocamente o al mediador del deber de confidencialidad.
+b) Cuando se esté tramitando la impugnación de la tasación de costas y su solicitud de exoneración o moderación según lo previsto en el artículo 245 de la Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil, a esos únicos efectos y sin que pueda utilizarse para otros diferentes ni en procesos posteriores.
+c) Cuando, mediante resolución judicial motivada, sea solicitada por los jueces del orden jurisdiccional penal.
+d) Cuando sea necesario por razones imperiosas de orden público, en particular cuando así lo requiera la protección del interés superior del menor o la prevención de daños a la integridad física o psicológica de una persona.
+Salvo en dichas excepciones, si se pretendiese por alguna de las partes la aportación de la información confidencial como prueba en un proceso judicial o un arbitraje no será admitida por aplicación de lo dispuesto en el artículo 183.3 de la Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
+3. La infracción del deber de confidencialidad generará responsabilidad en los términos previstos en el ordenamiento jurídico.
+
+## 10 | Artículo 10. Las partes en la mediación. | from 2012-07-27
+1. Sin perjuicio del respeto a los principios establecidos en esta Ley, la mediación se organizará del modo que las partes tengan por conveniente.
+2. Las partes sujetas a mediación actuarán entre sí conforme a los principios de lealtad, buena fe y respeto mutuo.
+Durante el tiempo en que se desarrolle la mediación las partes no podrán ejercitar contra las otras partes ninguna acción judicial o extrajudicial en relación con su objeto, con excepción de la solicitud de las medidas cautelares u otras medidas urgentes imprescindibles para evitar la pérdida irreversible de bienes y derechos.
+El compromiso de sometimiento a mediación y la iniciación de ésta impide a los tribunales conocer de las controversias sometidas a mediación durante el tiempo en que se desarrolle ésta, siempre que la parte a quien interese lo invoque mediante declinatoria.
+3. Las partes deberán prestar colaboración y apoyo permanente a la actuación del mediador, manteniendo la adecuada deferencia hacia su actividad.
+
+## 15 | Artículo 15. Coste de la mediación. | from 2012-07-27
+1. El coste de la mediación, haya concluido o no con el resultado de un acuerdo, se dividirá por igual entre las partes, salvo pacto en contrario.
+2. Tanto los mediadores como la institución de mediación podrán exigir a las partes la provisión de fondos que estimen necesaria para atender el coste de la mediación.
+Si las partes o alguna de ellas no realizaran en plazo la provisión de fondos solicitada, el mediador o la institución, podrán dar por concluida la mediación. No obstante, si alguna de las partes no hubiere realizado su provisión, el mediador o la institución, antes de acordar la conclusión, lo comunicará a las demás partes, por si tuvieren interés en suplirla dentro del plazo que hubiera sido fijado.
+
+## 17 | Artículo 17. Sesión inicial. | from 2025-04-03
+1. Recibida la solicitud y salvo pacto en contrario de las partes, el mediador o la institución de mediación citará a las partes para la celebración de la sesión inicial. En caso de inasistencia injustificada de cualquiera de las partes a dicha sesión se entenderá que rehúsan la mediación solicitada y se tendrá por cumplido el requisito de procedibilidad. La información de qué parte o partes no asistieron a la sesión no será confidencial.
+En esa sesión el mediador informará a las partes de las posibles causas que puedan afectar a su imparcialidad, de su profesión, formación y experiencia; así como de las características de la mediación, su coste, la organización del procedimiento y las consecuencias jurídicas del acuerdo que se pudiera alcanzar, y del plazo para firmar el acta de la sesión constitutiva.
+Las partes habrán de manifestar durante la sesión el objeto de la controversia para que el intento de mediación pueda entenderse como suficiente para considerar cumplido el requisito de procedibilidad previo a la interposición de la demanda.
+2. El mediador deberá expedir, a petición de cualquiera de las partes, un documento en el que deberá hacer constar:
+a) La identidad del mediador, su cualificación, colegio profesional o institución a la que pertenece.
+b) La identidad de las partes.
+c) El objeto de la controversia.
+d) La fecha de la sesión.
+e) La declaración solemne de que las dos partes han intervenido de buena fe en el proceso, para que surta efectos ante la autoridad judicial correspondiente.
+f) En su caso, la inasistencia de cualquiera de las partes.
+La certificación por el mediador de la asistencia de las partes a esta sesión inicial, o el inicio del proceso de mediación de buena fe, aun cuando posteriormente se abandone por el desistimiento de cualquiera de las partes, satisface el requisito de procedibilidad del intento negociador previo a la interposición de la demanda.
+
+## 23 | Artículo 23. El acuerdo de mediación. | from 2012-07-27
+1. El acuerdo de mediación puede versar sobre una parte o sobre la totalidad de las materias sometidas a la mediación.
+En el acuerdo de mediación deberá constar la identidad y el domicilio de las partes, el lugar y fecha en que se suscribe, las obligaciones que cada parte asume y que se ha seguido un procedimiento de mediación ajustado a las previsiones de esta Ley, con indicación del mediador o mediadores que han intervenido y, en su caso, de la institución de mediación en la cual se ha desarrollado el procedimiento.
+2. El acuerdo de mediación deberá firmarse por las partes o sus representantes.
+3. Del acuerdo de mediación se entregará un ejemplar a cada una de las partes, reservándose otro el mediador para su conservación.
+El mediador informará a las partes del carácter vinculante del acuerdo alcanzado y de que pueden instar su elevación a escritura pública al objeto de configurar su acuerdo como un título ejecutivo.
+4. Contra lo convenido en el acuerdo de mediación sólo podrá ejercitarse la acción de nulidad por las causas que invalidan los contratos.
+
+## 25 | Artículo 25. Formalización del título ejecutivo. | from 2025-04-03
+1. Las partes podrán elevar a escritura pública el acuerdo alcanzado tras un procedimiento de mediación.
+El acuerdo de mediación se presentará por cualquiera de las partes ante un notario acompañado de copia de las actas de la sesión constitutiva y final del procedimiento, sin que sea necesaria la presencia del mediador.
+2. Para llevar a cabo la elevación a escritura pública del acuerdo de mediación, el notario verificará el cumplimiento de los requisitos exigidos en esta Ley y que su contenido no es contrario a Derecho.
+3. Cuando el acuerdo de mediación haya de ejecutarse en otro Estado, además de la elevación a escritura pública, será necesario el cumplimiento de los requisitos que, en su caso, puedan exigir los convenios internacionales en que España sea parte y las normas de la Unión Europea.
+4. Cuando el acuerdo se hubiere alcanzado en una mediación desarrollada después de iniciar un proceso judicial, las partes podrán solicitar del tribunal su homologación de acuerdo con lo dispuesto en la Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.

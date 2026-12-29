@@ -1,0 +1,5 @@
+# BOE-A-2024-22138 | Orden HAC/1177/2024, de 17 de octubre, por la que se desarrollan las especificaciones técnicas, funcionales y de contenido referidas en el Reglamento que establece los requisitos que deben adoptar los sistemas y programas informáticos o electrónicos que soporten los procesos de facturación de empresarios y profesionales, y la estandarización de formatos de los registros de facturación, aprobado por el Real Decreto 1007/2023, de 5 de diciembre; y en el Reglamento por el que se regulan las obligaciones de facturación, aprobado por Real Decreto 1619/2012, de 30 de noviembre.
+# as in force on 2026-12-29; last update of the source: 20251220
+
+## df-unica | Disposición final única. Entrada en vigor. | from 2024-10-29
+La presente orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado», sin perjuicio de la aplicación de lo establecido por la disposición final cuarta del Real Decreto 1007/2023, de 5 de diciembre.
